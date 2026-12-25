@@ -1,0 +1,103 @@
+{
+  "manifest_version": "2.0.0",
+  "generated_at": "2026-10-20T15:59:15+05:30",
+  "audit_cycle": "MASTER_TRANSFORMATION_RELEASE_EVIDENCE",
+  "total_evidence_artifacts": 18,
+  "artifacts": [
+    {
+      "category": "Architecture",
+      "path": "artifacts/architecture/baseline_architecture_assessment.md",
+      "description": "Baseline assessment of components, versions, dependencies, and risks."
+    },
+    {
+      "category": "Architecture",
+      "path": "artifacts/architecture/target_architecture.md",
+      "description": "Target architecture specification with Mermaid diagrams for workflows and data flows."
+    },
+    {
+      "category": "Architecture",
+      "path": "artifacts/architecture/architecture_decision_records/ADR-001-modular-monolith-zero-cost.md",
+      "description": "ADR for Modular Monolith and Zero-Cost local execution."
+    },
+    {
+      "category": "Architecture",
+      "path": "artifacts/architecture/architecture_decision_records/ADR-002-deterministic-financial-engine.md",
+      "description": "ADR for Deterministic Decimal Financial Engine and Fact Registry."
+    },
+    {
+      "category": "Architecture",
+      "path": "artifacts/architecture/architecture_decision_records/ADR-003-hybrid-rag-provenance-abstention.md",
+      "description": "ADR for Hybrid RAG with RRF, citations, and explicit abstention."
+    },
+    {
+      "category": "Architecture",
+      "path": "artifacts/architecture/architecture_decision_records/ADR-004-multi-tenant-isolation-audit-hash-chain.md",
+      "description": "ADR for Multi-Tenant Isolation and SHA-256 Audit Chaining."
+    },
+    {
+      "category": "Architecture",
+      "path": "artifacts/architecture/architecture_decision_records/ADR-005-centralized-llm-observability-provenance.md",
+      "description": "ADR for Centralized Token Accounting and Provenance Tagging."
+    },
+    {
+      "category": "Backend",
+      "path": "artifacts/backend/backend_quality_report.md",
+      "description": "Backend quality assessment report with 9.60/10 score and performance benchmarks."
+    },
+    {
+      "category": "Backend",
+      "path": "artifacts/backend/api_contract_validation.md",
+      "description": "Comprehensive contract and schema audit across 22 API endpoints."
+    },
+    {
+      "category": "Backend",
+      "path": "artifacts/backend/security_review.md",
+      "description": "Zero-trust security audit with tenant isolation and prompt-injection defense."
+    },
+    {
+      "category": "GenAI",
+      "path": "artifacts/genai/agent_architecture.md",
+      "description": "Agent orchestration specification with typed task routing and structured output validation."
+    },
+    {
+      "category": "GenAI",
+      "path": "artifacts/genai/rag_evaluation_report.md",
+      "description": "Carrier appetite RAG evaluation report with Recall@3 96.7%, MRR 0.940, and 100% abstention."
+    },
+    {
+      "category": "GenAI",
+      "path": "artifacts/genai/agent_evaluation_report.md",
+      "description": "AI agent evaluation report with 9.55/10 quality score."
+    },
+    {
+      "category": "GenAI",
+      "path": "artifacts/genai/provider_and_fallback_verification.md",
+      "description": "Verification of Ollama probing, fallback hierarchy, and $0.00 cost mandate."
+    },
+    {
+      "category": "Verification",
+      "path": "artifacts/verification/independent_release_verification.md",
+      "description": "Independent release verification report with 48/48 test breakdown and release gates."
+    },
+    {
+      "category": "Verification",
+      "path": "artifacts/verification/verification_results.json",
+      "description": "Machine-readable verification execution results and quality scores."
+    },
+    {
+      "category": "UI/UX",
+      "path": "artifacts/ui_ux/final_ui_ux_report.md",
+      "description": "UI/UX evaluation and transformation report with 9.50/10 quality score."
+    },
+    {
+      "category": "Stakeholder Demo",
+      "path": "artifacts/stakeholder_demo/execution_checkpoint.json",
+      "description": "Persistent execution checkpoint reflecting milestone MASTER_TRANSFORMATION_COMPLETE."
+    },
+    {
+      "category": "Video Recording",
+      "path": "artifacts/stakeholder_demo/insureiq_full_walkthrough.mp4",
+      "description": "Exhaustive MP4 video recording (1087 frames, 90.5s, 1366x706 H.264) covering all 10 platform views, options, and business rules."
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 620" width="1280" height="620" font-family="Inter, Segoe UI, system-ui, sans-serif">
+  <defs>
+    <linearGradient id="bg3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B132B"/>
+      <stop offset="100%" stop-color="#131D3F"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1280" height="620" rx="24" fill="url(#bg3)"/>
+
+  <text x="44" y="50" fill="#F8FAFC" font-size="24" font-weight="800">Ethical Gamification Engine &amp; Compliance Guardrail Architecture</text>
+  <text x="44" y="74" fill="#94A3B8" font-size="13.5">Designed to reward verified accuracy, SLA stewardship, collaboration, and learning—while protecting insurance governance</text>
+
+  <!-- Left Column: Evidence-Gated Triggers -->
+  <rect x="44" y="108" width="370" height="330" rx="18" fill="#162244" stroke="#2563EB" stroke-width="2"/>
+  <text x="66" y="140" fill="#60A5FA" font-size="14" font-weight="800">1. MEANINGFUL XP TRIGGERS</text>
+  <text x="66" y="170" fill="#F8FAFC" font-size="12.5" font-weight="600">✓ Evidence-Pinned Verification (+15 XP)</text>
+  <text x="82" y="188" fill="#94A3B8" font-size="11">Requires source page + bounding box link</text>
+  <text x="66" y="216" fill="#F8FAFC" font-size="12.5" font-weight="600">✓ Reason-Coded Correction (+25 XP)</text>
+  <text x="82" y="234" fill="#94A3B8" font-size="11">Non-empty value + root-cause reason code</text>
+  <text x="66" y="262" fill="#F8FAFC" font-size="12.5" font-weight="600">✓ Zero-Defect QC Audit (+35 XP)</text>
+  <text x="82" y="280" fill="#94A3B8" font-size="11">Requires mandatory reviewer commentary</text>
+  <text x="66" y="308" fill="#F8FAFC" font-size="12.5" font-weight="600">✓ Exception Resolution (+40 XP)</text>
+  <text x="82" y="326" fill="#94A3B8" font-size="11">Resolving missing doc or cross-doc conflict</text>
+  <text x="66" y="354" fill="#F8FAFC" font-size="12.5" font-weight="600">✓ Learning &amp; Peer Assist (+20 to +50 XP)</text>
+  <text x="82" y="372" fill="#94A3B8" font-size="11">Daily caps + scenario completion checks</text>
+  <rect x="66" y="392" width="326" height="28" rx="8" fill="#EF4444" fill-opacity="0.18"/>
+  <text x="76" y="410" fill="#FCA5A5" font-size="11.5" font-weight="700">✕ ZERO XP for raw speed or unverified clicks</text>
+
+  <!-- Center Column: Progression, Streaks & Badges -->
+  <rect x="442" y="108" width="396" height="330" rx="18" fill="#162244" stroke="#6D28D9" stroke-width="2"/>
+  <text x="464" y="140" fill="#C4B5FD" font-size="14" font-weight="800">2. LEVELS, STREAKS &amp; 12 3D BADGES</text>
+  <text x="464" y="168" fill="#F8FAFC" font-size="12.5" font-weight="700">5 Engagement Levels (Craftsmanship Only):</text>
+  <text x="464" y="190" fill="#67E8F9" font-size="12">Explorer → Contributor → Specialist → Expert → Master</text>
+  <text x="464" y="222" fill="#F8FAFC" font-size="12.5" font-weight="700">Non-Punitive Streaks:</text>
+  <text x="464" y="242" fill="#CBD5E1" font-size="11.5">Protected across weekends, leave, outages &amp; queue shifts.</text>
+  <text x="464" y="274" fill="#F8FAFC" font-size="12.5" font-weight="700">12 3D Achievement Badges:</text>
+  <text x="464" y="294" fill="#CBD5E1" font-size="11.5">First Submission • Document Master • Batch Expert</text>
+  <text x="464" y="313" fill="#CBD5E1" font-size="11.5">Accuracy Champion • QC Excellence • Exception Resolver</text>
+  <text x="464" y="332" fill="#CBD5E1" font-size="11.5">SLA Hero • Collaboration Champion • AI Workflow Explorer</text>
+  <text x="464" y="351" fill="#CBD5E1" font-size="11.5">Automation Specialist • Knowledge Seeker • CI Champion</text>
+  <rect x="464" y="374" width="352" height="46" rx="10" fill="#10B981" fill-opacity="0.16"/>
+  <text x="476" y="394" fill="#34D399" font-size="11.5" font-weight="700">Team Challenges &gt; Toxic Leaderboards</text>
+  <text x="476" y="411" fill="#A7F3D0" font-size="11">Collective goals: Rework reduction, SLA &amp; AI training</text>
+
+  <!-- Right Column: Strict Compliance Guardrails -->
+  <rect x="866" y="108" width="370" height="330" rx="18" fill="#162244" stroke="#F59E0B" stroke-width="2"/>
+  <text x="888" y="140" fill="#FCD34D" font-size="14" font-weight="800">3. COMPLIANCE &amp; AUTHORITY FIREWALL</text>
+  <text x="888" y="172" fill="#F8FAFC" font-size="12.5" font-weight="600">• Separation from Risk Authority</text>
+  <text x="900" y="191" fill="#CBD5E1" font-size="11.5">Master Level never grants underwriting dollar limits.</text>
+  <text x="888" y="220" fill="#F8FAFC" font-size="12.5" font-weight="600">• Muted Decision Screens</text>
+  <text x="900" y="239" fill="#CBD5E1" font-size="11.5">Underwriting &amp; Approval Centre disable celebratory effects.</text>
+  <text x="888" y="268" fill="#F8FAFC" font-size="12.5" font-weight="600">• No Monetary / Quota Pressure</text>
+  <text x="900" y="287" fill="#CBD5E1" font-size="11.5">No cash incentives or public individual speed rankings.</text>
+  <text x="888" y="316" fill="#F8FAFC" font-size="12.5" font-weight="600">• Admin Configuration &amp; Kill-Switch</text>
+  <text x="900" y="335" fill="#CBD5E1" font-size="11.5">Admins can disable XP, badges, or confetti tenant-wide.</text>
+  <rect x="888" y="366" width="326" height="54" rx="10" fill="#2563EB" fill-opacity="0.2"/>
+  <text x="900" y="388" fill="#93C5FD" font-size="11.5" font-weight="700">Sensory &amp; Accessibility Safeguards</text>
+  <text x="900" y="407" fill="#E2E8F0" font-size="11">Reduced Motion toggle • Sound OFF by default • WCAG 2.2 AA</text>
+
+  <!-- Bottom Role Mapping -->
+  <rect x="44" y="464" width="1192" height="120" rx="18" fill="#0F172A" stroke="#334155" stroke-width="1.5"/>
+  <text x="68" y="496" fill="#F8FAFC" font-size="14" font-weight="700">Role-Scoped Gamification Modes</text>
+  <text x="68" y="524" fill="#34D399" font-size="12.5">• Friendly Progress (Customer, Broker): Renewal progress rings, upload completion milestones, zero internal operational noise.</text>
+  <text x="68" y="548" fill="#67E8F9" font-size="12.5">• Quality &amp; Collaboration (Intake Ops, Processor, QC Reviewer, Team Lead): Full Missions, Badges, Protected Streaks, Team Challenges.</text>
+  <text x="68" y="572" fill="#FCD34D" font-size="12.5">• Governance-Muted / Executive (Underwriter, Approver, Admin, Management): Audit objectivity first; management sees adoption &amp; quality ROI.</text>
+</svg>

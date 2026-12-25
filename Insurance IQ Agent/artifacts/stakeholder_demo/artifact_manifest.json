@@ -1,0 +1,41 @@
+{
+  "updated_at": "2026-10-20T13:29:00+05:30",
+  "artifacts": [
+    {
+      "path": "artifacts/stakeholder_demo/execution_checkpoint.json",
+      "creation_timestamp": "2026-10-20T13:28:00+05:30",
+      "requirement_ids": ["BR-01", "BR-02", "BR-04", "BR-05", "BR-06", "BR-07", "FR-01", "FR-02", "GATE-A"],
+      "test_ids": ["test_worked_example_discrepancy", "test_validation_duplicate_claims", "test_deterministic_analytics_decimal_precision", "test_full_loss_run_e2e_pipeline"],
+      "dataset_version": "v1.0-synthetic-seed42",
+      "verification_status": "VERIFIED_COMPLETE",
+      "description": "Primary machine-readable execution checkpoint tracking milestone state, requirements matrix, test counts, and verified commands."
+    },
+    {
+      "path": "artifacts/stakeholder_demo/handoff_S1.md",
+      "creation_timestamp": "2026-10-20T13:29:00+05:30",
+      "requirement_ids": ["GATE-A", "M1", "M2", "M3"],
+      "test_ids": ["test_full_loss_run_e2e_pipeline"],
+      "dataset_version": "v1.0-synthetic-seed42",
+      "verification_status": "VERIFIED_COMPLETE",
+      "description": "Session S1 engineering handoff report under 40 lines detailing verified functionality, exit criterion status, exact startup and test commands."
+    },
+    {
+      "path": "artifacts/requirements/requirement_traceability_matrix.csv",
+      "creation_timestamp": "2026-10-20T12:51:00+05:30",
+      "requirement_ids": ["BR-01", "BR-02", "BR-03", "BR-04", "BR-05", "BR-06", "BR-07", "GATE-A"],
+      "test_ids": ["TC-001..TC-045", "OB-01..OB-12", "test_full_loss_run_e2e_pipeline"],
+      "dataset_version": "v1.0-synthetic-seed42",
+      "verification_status": "RECONCILED",
+      "description": "Full requirement traceability matrix tracking requirements to implementation locations, test IDs, and verification statuses."
+    },
+    {
+      "path": "data/synthetic/ground_truth_manifest.json",
+      "creation_timestamp": "2026-10-20T12:50:00+05:30",
+      "requirement_ids": ["M2", "FR-02"],
+      "test_ids": ["test_synthetic_data_integrity"],
+      "dataset_version": "v1.0-synthetic-seed42",
+      "verification_status": "VERIFIED_COMPLETE",
+      "description": "Manifest tracking 67 deterministic synthetic data files with SHA-256 hashes, layout designations, and seeded validation anomalies."
+    }
+  ]
+}

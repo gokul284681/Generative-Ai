@@ -1,0 +1,64 @@
+# Archive backups (keep locally, do not commit)
+*.zip
+
+# Dependencies & local toolchains
+node_modules/
+.venv/
+venv/
+env/
+.tools/
+
+# Build outputs & caches
+.next/
+dist/
+dist-ssr/
+build/
+out/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+.coverage.*
+htmlcov/
+.turbo/
+*.tsbuildinfo
+
+# Environment variables & secrets (keep templates)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.streamlit/secrets.toml
+
+# Local SQLite databases
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Editor & OS files
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.local
+*.swp
+*.swo
+*~

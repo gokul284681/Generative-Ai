@@ -1,0 +1,88 @@
+graph TD
+    subgraph PresentationTier ["Presentation Tier (React 18 + Vite + TypeScript)"]
+        Dashboard["Overview Dashboard"]
+        Submissions["Submissions Lifecycle"]
+        LossRun["Loss Run Workspace"]
+        ReviewQueue["Human Review Queue (OCC)"]
+        CarrierRAG["Carrier Intelligence (Hybrid RAG)"]
+        Placement["Placement Studio"]
+        EvalLab["Evaluation Lab"]
+        Observability["Token Observability"]
+        AuditTrail["Audit Trail (SHA-256)"]
+        SystemHealth["System Health Diagnostics"]
+    end
+
+    subgraph APITier ["API & Application Layer (FastAPI 0.115)"]
+        AuthMiddleware["JWT Auth & Tenant Context Middleware"]
+        CorrelationMid["X-Correlation-ID Logging Middleware"]
+        RouterAuth["/v1/auth"]
+        RouterClaims["/v1/claims"]
+        RouterCarriers["/v1/carriers"]
+        RouterPlacement["/v1/placement"]
+        RouterEvaluations["/v1/evaluations"]
+        RouterAudit["/v1/audit"]
+        RouterLLMUsage["/v1/llm-usage"]
+        RouterHealth["/v1/health"]
+    end
+
+    subgraph DomainServices ["Domain Services (Modular Monolith)"]
+        DocParser["Document Processing & OCR"]
+        ValEngine["Validation Engine (BR-06)"]
+        FinEngine["Deterministic Financial Engine (BR-01 Decimal)"]
+        FactReg["Typed Fact Registry"]
+        SummVerifier["Grounded Summary Verifier"]
+        AppetiteMatch["Placement Matcher (Hard Exclusions)"]
+    end
+
+    subgraph GenAIOrchestration ["GenAI & Retrieval Orchestration"]
+        Gateway["LLMGateway (Central Dispatcher)"]
+        HybridRetriever["Hybrid Retriever (BM25 + Dense + RRF)"]
+        AbstentionGate["Explicit Abstention Filter (tau=0.35)"]
+        TokenTracker["Token Accounting & Pricing Service"]
+    end
+
+    subgraph ModelAdapters ["Zero-Cost Model Adapters ($0.00)"]
+        OllamaLocal["Local Ollama (127.0.0.1:11434)"]
+        DemoProvider["DeterministicDemoProvider (In-Process)"]
+    end
+
+    subgraph PersistenceTier ["Persistence & Storage Tier"]
+        SQLiteDB[(SQLite WAL Mode)]
+        CarrierGuides["Synthetic Guides (data/carrier_guides)"]
+        AuditChain["SHA-256 Hash Chained Ledger"]
+    end
+
+    PresentationTier --> AuthMiddleware
+    AuthMiddleware --> CorrelationMid
+    CorrelationMid --> RouterAuth
+    CorrelationMid --> RouterClaims
+    CorrelationMid --> RouterCarriers
+    CorrelationMid --> RouterPlacement
+    CorrelationMid --> RouterEvaluations
+    CorrelationMid --> RouterAudit
+    CorrelationMid --> RouterLLMUsage
+    CorrelationMid --> RouterHealth
+
+    RouterClaims --> DocParser
+    DocParser --> ValEngine
+    ValEngine --> FinEngine
+    FinEngine --> FactReg
+    FactReg --> Gateway
+    Gateway --> SummVerifier
+
+    RouterCarriers --> HybridRetriever
+    HybridRetriever --> AbstentionGate
+    AbstentionGate --> Gateway
+
+    RouterPlacement --> AppetiteMatch
+    RouterLLMUsage --> TokenTracker
+    Gateway --> TokenTracker
+
+    Gateway --> OllamaLocal
+    Gateway --> DemoProvider
+
+    RouterClaims --> SQLiteDB
+    RouterPlacement --> SQLiteDB
+    RouterAudit --> AuditChain
+    TokenTracker --> SQLiteDB
+    HybridRetriever --> CarrierGuides

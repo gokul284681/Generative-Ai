@@ -1,0 +1,2660 @@
+{
+  "version": "1.0.0",
+  "policy": "No unauthorized third-party copyrighted artwork is bundled. All slots use explicit placeholder integration points until licensed assets are supplied.",
+  "summary": {
+    "total_characters": 331,
+    "requires_authorized_asset": 331,
+    "licensed_ready": 0,
+    "pending_asset": 331
+  },
+  "entries": [
+    {
+      "character_id": "tj_001",
+      "character_name": "Tom Cat",
+      "franchise": "Tom & Jerry",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/tom-jerry/tj_001/"
+    },
+    {
+      "character_id": "tj_002",
+      "character_name": "Jerry Mouse",
+      "franchise": "Tom & Jerry",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/tom-jerry/tj_002/"
+    },
+    {
+      "character_id": "tj_003",
+      "character_name": "Spike Bulldog",
+      "franchise": "Tom & Jerry",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/tom-jerry/tj_003/"
+    },
+    {
+      "character_id": "tj_004",
+      "character_name": "Tyke Bulldog",
+      "franchise": "Tom & Jerry",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/tom-jerry/tj_004/"
+    },
+    {
+      "character_id": "tj_005",
+      "character_name": "Butch",
+      "franchise": "Tom & Jerry",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/tom-jerry/tj_005/"
+    },
+    {
+      "character_id": "tj_006",
+      "character_name": "Toodles Galore",
+      "franchise": "Tom & Jerry",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/tom-jerry/tj_006/"
+    },
+    {
+      "character_id": "tj_007",
+      "character_name": "Tuffy / Nibbles",
+      "franchise": "Tom & Jerry",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/tom-jerry/tj_007/"
+    },
+    {
+      "character_id": "tj_008",
+      "character_name": "Quacker",
+      "franchise": "Tom & Jerry",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/tom-jerry/tj_008/"
+    },
+    {
+      "character_id": "tj_009",
+      "character_name": "Lightning",
+      "franchise": "Tom & Jerry",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/tom-jerry/tj_009/"
+    },
+    {
+      "character_id": "tj_010",
+      "character_name": "Meathead",
+      "franchise": "Tom & Jerry",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/tom-jerry/tj_010/"
+    },
+    {
+      "character_id": "tj_011",
+      "character_name": "Topsy",
+      "franchise": "Tom & Jerry",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/tom-jerry/tj_011/"
+    },
+    {
+      "character_id": "tj_012",
+      "character_name": "Mammy Two Shoes",
+      "franchise": "Tom & Jerry",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/tom-jerry/tj_012/"
+    },
+    {
+      "character_id": "tj_013",
+      "character_name": "George",
+      "franchise": "Tom & Jerry",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/tom-jerry/tj_013/"
+    },
+    {
+      "character_id": "tj_014",
+      "character_name": "Joan",
+      "franchise": "Tom & Jerry",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/tom-jerry/tj_014/"
+    },
+    {
+      "character_id": "tj_015",
+      "character_name": "Jeannie",
+      "franchise": "Tom & Jerry",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/tom-jerry/tj_015/"
+    },
+    {
+      "character_id": "tj_016",
+      "character_name": "Uncle Pecos",
+      "franchise": "Tom & Jerry",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/tom-jerry/tj_016/"
+    },
+    {
+      "character_id": "tj_017",
+      "character_name": "Cousin George",
+      "franchise": "Tom & Jerry",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/tom-jerry/tj_017/"
+    },
+    {
+      "character_id": "tj_018",
+      "character_name": "Cousin Muscles",
+      "franchise": "Tom & Jerry",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/tom-jerry/tj_018/"
+    },
+    {
+      "character_id": "tj_019",
+      "character_name": "The Little Duck",
+      "franchise": "Tom & Jerry",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/tom-jerry/tj_019/"
+    },
+    {
+      "character_id": "tj_020",
+      "character_name": "The Little Orphan",
+      "franchise": "Tom & Jerry",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/tom-jerry/tj_020/"
+    },
+    {
+      "character_id": "tj_021",
+      "character_name": "The Mouse Scouts",
+      "franchise": "Tom & Jerry",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/tom-jerry/tj_021/"
+    },
+    {
+      "character_id": "tj_022",
+      "character_name": "Goldie",
+      "franchise": "Tom & Jerry",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/tom-jerry/tj_022/"
+    },
+    {
+      "character_id": "tj_023",
+      "character_name": "Red",
+      "franchise": "Tom & Jerry",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/tom-jerry/tj_023/"
+    },
+    {
+      "character_id": "tj_024",
+      "character_name": "Toots",
+      "franchise": "Tom & Jerry",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/tom-jerry/tj_024/"
+    },
+    {
+      "character_id": "tj_025",
+      "character_name": "Fifi",
+      "franchise": "Tom & Jerry",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/tom-jerry/tj_025/"
+    },
+    {
+      "character_id": "tj_026",
+      "character_name": "Pugsy",
+      "franchise": "Tom & Jerry",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/tom-jerry/tj_026/"
+    },
+    {
+      "character_id": "tj_027",
+      "character_name": "Stinker",
+      "franchise": "Tom & Jerry",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/tom-jerry/tj_027/"
+    },
+    {
+      "character_id": "tj_028",
+      "character_name": "Napoleon",
+      "franchise": "Tom & Jerry",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/tom-jerry/tj_028/"
+    },
+    {
+      "character_id": "tj_029",
+      "character_name": "The Witch",
+      "franchise": "Tom & Jerry",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/tom-jerry/tj_029/"
+    },
+    {
+      "character_id": "tj_030",
+      "character_name": "Clint Clobber",
+      "franchise": "Tom & Jerry",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/tom-jerry/tj_030/"
+    },
+    {
+      "character_id": "tj_031",
+      "character_name": "The White Mouse",
+      "franchise": "Tom & Jerry",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/tom-jerry/tj_031/"
+    },
+    {
+      "character_id": "tj_032",
+      "character_name": "Baby (The Infant)",
+      "franchise": "Tom & Jerry",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/tom-jerry/tj_032/"
+    },
+    {
+      "character_id": "tj_033",
+      "character_name": "Eagle",
+      "franchise": "Tom & Jerry",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/tom-jerry/tj_033/"
+    },
+    {
+      "character_id": "tj_034",
+      "character_name": "Mama Duck",
+      "franchise": "Tom & Jerry",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/tom-jerry/tj_034/"
+    },
+    {
+      "character_id": "tj_035",
+      "character_name": "Henry Duck",
+      "franchise": "Tom & Jerry",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/tom-jerry/tj_035/"
+    },
+    {
+      "character_id": "tj_036",
+      "character_name": "Cuckoo",
+      "franchise": "Tom & Jerry",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/tom-jerry/tj_036/"
+    },
+    {
+      "character_id": "tj_037",
+      "character_name": "Mech-Cat / Mechano",
+      "franchise": "Tom & Jerry",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/tom-jerry/tj_037/"
+    },
+    {
+      "character_id": "tj_038",
+      "character_name": "Droopy",
+      "franchise": "Tom & Jerry",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/tom-jerry/tj_038/"
+    },
+    {
+      "character_id": "tj_039",
+      "character_name": "Dripple",
+      "franchise": "Tom & Jerry",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/tom-jerry/tj_039/"
+    },
+    {
+      "character_id": "tj_040",
+      "character_name": "Barney Bear",
+      "franchise": "Tom & Jerry",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/tom-jerry/tj_040/"
+    },
+    {
+      "character_id": "tj_041",
+      "character_name": "Tom (Kid Version)",
+      "franchise": "Tom & Jerry",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/tom-jerry/tj_041/"
+    },
+    {
+      "character_id": "tj_042",
+      "character_name": "Jerry (Kid Version)",
+      "franchise": "Tom & Jerry",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/tom-jerry/tj_042/"
+    },
+    {
+      "character_id": "tj_043",
+      "character_name": "Urfo",
+      "franchise": "Tom & Jerry",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/tom-jerry/tj_043/"
+    },
+    {
+      "character_id": "tj_044",
+      "character_name": "Calaboose Cal",
+      "franchise": "Tom & Jerry",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/tom-jerry/tj_044/"
+    },
+    {
+      "character_id": "tj_045",
+      "character_name": "Miss Vavoom",
+      "franchise": "Tom & Jerry",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/tom-jerry/tj_045/"
+    },
+    {
+      "character_id": "tj_046",
+      "character_name": "McWolf",
+      "franchise": "Tom & Jerry",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/tom-jerry/tj_046/"
+    },
+    {
+      "character_id": "tj_047",
+      "character_name": "Wild Mouse",
+      "franchise": "Tom & Jerry",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/tom-jerry/tj_047/"
+    },
+    {
+      "character_id": "tj_048",
+      "character_name": "Bernie",
+      "franchise": "Tom & Jerry",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/tom-jerry/tj_048/"
+    },
+    {
+      "character_id": "tj_049",
+      "character_name": "Clyde",
+      "franchise": "Tom & Jerry",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/tom-jerry/tj_049/"
+    },
+    {
+      "character_id": "tj_050",
+      "character_name": "Kyle",
+      "franchise": "Tom & Jerry",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/tom-jerry/tj_050/"
+    },
+    {
+      "character_id": "tj_051",
+      "character_name": "Mrs. Two-Shoes",
+      "franchise": "Tom & Jerry",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/tom-jerry/tj_051/"
+    },
+    {
+      "character_id": "tj_052",
+      "character_name": "Rick",
+      "franchise": "Tom & Jerry",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/tom-jerry/tj_052/"
+    },
+    {
+      "character_id": "tj_053",
+      "character_name": "Ginger",
+      "franchise": "Tom & Jerry",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/tom-jerry/tj_053/"
+    },
+    {
+      "character_id": "tj_054",
+      "character_name": "Hildie",
+      "franchise": "Tom & Jerry",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/tom-jerry/tj_054/"
+    },
+    {
+      "character_id": "tj_055",
+      "character_name": "Beatie",
+      "franchise": "Tom & Jerry",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/tom-jerry/tj_055/"
+    },
+    {
+      "character_id": "tj_056",
+      "character_name": "Newt",
+      "franchise": "Tom & Jerry",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/tom-jerry/tj_056/"
+    },
+    {
+      "character_id": "tj_057",
+      "character_name": "Napoleon (The Rat)",
+      "franchise": "Tom & Jerry",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/tom-jerry/tj_057/"
+    },
+    {
+      "character_id": "tj_058",
+      "character_name": "Hamster (Dr. Bigby's)",
+      "franchise": "Tom & Jerry",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/tom-jerry/tj_058/"
+    },
+    {
+      "character_id": "tj_059",
+      "character_name": "Dr. Bigby",
+      "franchise": "Tom & Jerry",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/tom-jerry/tj_059/"
+    },
+    {
+      "character_id": "tj_060",
+      "character_name": "Cates",
+      "franchise": "Tom & Jerry",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/tom-jerry/tj_060/"
+    },
+    {
+      "character_id": "tj_061",
+      "character_name": "Winston",
+      "franchise": "Tom & Jerry",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/tom-jerry/tj_061/"
+    },
+    {
+      "character_id": "tj_062",
+      "character_name": "Misty",
+      "franchise": "Tom & Jerry",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/tom-jerry/tj_062/"
+    },
+    {
+      "character_id": "tj_063",
+      "character_name": "Polly",
+      "franchise": "Tom & Jerry",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/tom-jerry/tj_063/"
+    },
+    {
+      "character_id": "tj_064",
+      "character_name": "Chef (Royal Gate)",
+      "franchise": "Tom & Jerry",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/tom-jerry/tj_064/"
+    },
+    {
+      "character_id": "tj_065",
+      "character_name": "Robyn Starling",
+      "franchise": "Tom & Jerry",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/tom-jerry/tj_065/"
+    },
+    {
+      "character_id": "tj_066",
+      "character_name": "Aunt Figg",
+      "franchise": "Tom & Jerry",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/tom-jerry/tj_066/"
+    },
+    {
+      "character_id": "tj_067",
+      "character_name": "Lickboot",
+      "franchise": "Tom & Jerry",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/tom-jerry/tj_067/"
+    },
+    {
+      "character_id": "tj_068",
+      "character_name": "Puggsy",
+      "franchise": "Tom & Jerry",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/tom-jerry/tj_068/"
+    },
+    {
+      "character_id": "tj_069",
+      "character_name": "Frankie da Flea",
+      "franchise": "Tom & Jerry",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/tom-jerry/tj_069/"
+    },
+    {
+      "character_id": "tj_070",
+      "character_name": "Dr. Applecheek",
+      "franchise": "Tom & Jerry",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/tom-jerry/tj_070/"
+    },
+    {
+      "character_id": "tj_071",
+      "character_name": "Ferdinand",
+      "franchise": "Tom & Jerry",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/tom-jerry/tj_071/"
+    },
+    {
+      "character_id": "tj_072",
+      "character_name": "Captain Kiddie",
+      "franchise": "Tom & Jerry",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/tom-jerry/tj_072/"
+    },
+    {
+      "character_id": "tj_073",
+      "character_name": "Chip (The Wizard Boy)",
+      "franchise": "Tom & Jerry",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/tom-jerry/tj_073/"
+    },
+    {
+      "character_id": "tj_074",
+      "character_name": "Peep",
+      "franchise": "Tom & Jerry",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/tom-jerry/tj_074/"
+    },
+    {
+      "character_id": "tj_075",
+      "character_name": "Biff Buzzard",
+      "franchise": "Tom & Jerry",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/tom-jerry/tj_075/"
+    },
+    {
+      "character_id": "tj_076",
+      "character_name": "Nelly",
+      "franchise": "Tom & Jerry",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/tom-jerry/tj_076/"
+    },
+    {
+      "character_id": "tj_077",
+      "character_name": "Paulie",
+      "franchise": "Tom & Jerry",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/tom-jerry/tj_077/"
+    },
+    {
+      "character_id": "tj_078",
+      "character_name": "King of the Cats",
+      "franchise": "Tom & Jerry",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/tom-jerry/tj_078/"
+    },
+    {
+      "character_id": "tj_079",
+      "character_name": "Red (Sherlock Holmes)",
+      "franchise": "Tom & Jerry",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/tom-jerry/tj_079/"
+    },
+    {
+      "character_id": "tj_080",
+      "character_name": "Kayla Forester",
+      "franchise": "Tom & Jerry",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/tom-jerry/tj_080/"
+    },
+    {
+      "character_id": "tj_081",
+      "character_name": "Terence Mendoza",
+      "franchise": "Tom & Jerry",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/tom-jerry/tj_081/"
+    },
+    {
+      "character_id": "tj_082",
+      "character_name": "Preeta Mehta",
+      "franchise": "Tom & Jerry",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/tom-jerry/tj_082/"
+    },
+    {
+      "character_id": "ben_char_001",
+      "character_name": "Ben Tennyson",
+      "franchise": "Ben 10",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/ben10/ben_char_001/"
+    },
+    {
+      "character_id": "ben_char_002",
+      "character_name": "Gwen Tennyson",
+      "franchise": "Ben 10",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/ben10/ben_char_002/"
+    },
+    {
+      "character_id": "ben_char_003",
+      "character_name": "Grandpa Max (Max Tennyson)",
+      "franchise": "Ben 10",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/ben10/ben_char_003/"
+    },
+    {
+      "character_id": "ben_char_004",
+      "character_name": "Kevin Levin",
+      "franchise": "Ben 10",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/ben10/ben_char_004/"
+    },
+    {
+      "character_id": "ben_char_005",
+      "character_name": "Rook Blonko",
+      "franchise": "Ben 10",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/ben10/ben_char_005/"
+    },
+    {
+      "character_id": "ben_char_006",
+      "character_name": "Julie Yamamoto",
+      "franchise": "Ben 10",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/ben10/ben_char_006/"
+    },
+    {
+      "character_id": "ben_char_007",
+      "character_name": "Cooper Daniels",
+      "franchise": "Ben 10",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/ben10/ben_char_007/"
+    },
+    {
+      "character_id": "ben_char_008",
+      "character_name": "Kai Green",
+      "franchise": "Ben 10",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/ben10/ben_char_008/"
+    },
+    {
+      "character_id": "ben_char_009",
+      "character_name": "Ben 10,000",
+      "franchise": "Ben 10",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/ben10/ben_char_009/"
+    },
+    {
+      "character_id": "ben_char_010",
+      "character_name": "Ken Tennyson",
+      "franchise": "Ben 10",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/ben10/ben_char_010/"
+    },
+    {
+      "character_id": "ben_char_011",
+      "character_name": "Azmuth",
+      "franchise": "Ben 10",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/ben10/ben_char_011/"
+    },
+    {
+      "character_id": "ben_char_012",
+      "character_name": "Professor Paradox",
+      "franchise": "Ben 10",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/ben10/ben_char_012/"
+    },
+    {
+      "character_id": "ben_char_013",
+      "character_name": "Verdona",
+      "franchise": "Ben 10",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/ben10/ben_char_013/"
+    },
+    {
+      "character_id": "ben_char_014",
+      "character_name": "Magister Labrid",
+      "franchise": "Ben 10",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/ben10/ben_char_014/"
+    },
+    {
+      "character_id": "ben_char_015",
+      "character_name": "Magister Prior Gilhil",
+      "franchise": "Ben 10",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/ben10/ben_char_015/"
+    },
+    {
+      "character_id": "ben_char_016",
+      "character_name": "Tetrax Shard",
+      "franchise": "Ben 10",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/ben10/ben_char_016/"
+    },
+    {
+      "character_id": "ben_char_017",
+      "character_name": "Blukic",
+      "franchise": "Ben 10",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/ben10/ben_char_017/"
+    },
+    {
+      "character_id": "ben_char_018",
+      "character_name": "Driba",
+      "franchise": "Ben 10",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/ben10/ben_char_018/"
+    },
+    {
+      "character_id": "ben_char_019",
+      "character_name": "Magister Patelliday",
+      "franchise": "Ben 10",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/ben10/ben_char_019/"
+    },
+    {
+      "character_id": "ben_char_020",
+      "character_name": "Gluto",
+      "franchise": "Ben 10",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/ben10/ben_char_020/"
+    },
+    {
+      "character_id": "ben_char_021",
+      "character_name": "Ester",
+      "franchise": "Ben 10",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/ben10/ben_char_021/"
+    },
+    {
+      "character_id": "ben_char_022",
+      "character_name": "Ship",
+      "franchise": "Ben 10",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/ben10/ben_char_022/"
+    },
+    {
+      "character_id": "ben_char_023",
+      "character_name": "Skurd",
+      "franchise": "Ben 10",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/ben10/ben_char_023/"
+    },
+    {
+      "character_id": "ben_char_024",
+      "character_name": "Helen Wheels",
+      "franchise": "Ben 10",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/ben10/ben_char_024/"
+    },
+    {
+      "character_id": "ben_char_025",
+      "character_name": "Manny Armstrong",
+      "franchise": "Ben 10",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/ben10/ben_char_025/"
+    },
+    {
+      "character_id": "ben_char_026",
+      "character_name": "Alan Albright",
+      "franchise": "Ben 10",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/ben10/ben_char_026/"
+    },
+    {
+      "character_id": "ben_char_027",
+      "character_name": "Pierce Wheels",
+      "franchise": "Ben 10",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/ben10/ben_char_027/"
+    },
+    {
+      "character_id": "ben_char_028",
+      "character_name": "Rad Dudesman",
+      "franchise": "Ben 10",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/ben10/ben_char_028/"
+    },
+    {
+      "character_id": "ben_char_029",
+      "character_name": "Argit",
+      "franchise": "Ben 10",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/ben10/ben_char_029/"
+    },
+    {
+      "character_id": "ben_char_030",
+      "character_name": "Sandra Tennyson",
+      "franchise": "Ben 10",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/ben10/ben_char_030/"
+    },
+    {
+      "character_id": "ben_char_031",
+      "character_name": "Carl Tennyson",
+      "franchise": "Ben 10",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/ben10/ben_char_031/"
+    },
+    {
+      "character_id": "ben_char_032",
+      "character_name": "Phil Billings",
+      "franchise": "Ben 10",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/ben10/ben_char_032/"
+    },
+    {
+      "character_id": "ben_char_033",
+      "character_name": "Sir George",
+      "franchise": "Ben 10",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/ben10/ben_char_033/"
+    },
+    {
+      "character_id": "ben_alien_001",
+      "character_name": "Heatblast",
+      "franchise": "Ben 10",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/ben10/ben_alien_001/"
+    },
+    {
+      "character_id": "ben_alien_002",
+      "character_name": "Wildmutt",
+      "franchise": "Ben 10",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/ben10/ben_alien_002/"
+    },
+    {
+      "character_id": "ben_alien_003",
+      "character_name": "Diamondhead",
+      "franchise": "Ben 10",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/ben10/ben_alien_003/"
+    },
+    {
+      "character_id": "ben_alien_004",
+      "character_name": "XLR8",
+      "franchise": "Ben 10",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/ben10/ben_alien_004/"
+    },
+    {
+      "character_id": "ben_alien_005",
+      "character_name": "Grey Matter",
+      "franchise": "Ben 10",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/ben10/ben_alien_005/"
+    },
+    {
+      "character_id": "ben_alien_006",
+      "character_name": "Four Arms",
+      "franchise": "Ben 10",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/ben10/ben_alien_006/"
+    },
+    {
+      "character_id": "ben_alien_007",
+      "character_name": "Stinkfly",
+      "franchise": "Ben 10",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/ben10/ben_alien_007/"
+    },
+    {
+      "character_id": "ben_alien_008",
+      "character_name": "Ripjaws",
+      "franchise": "Ben 10",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/ben10/ben_alien_008/"
+    },
+    {
+      "character_id": "ben_alien_009",
+      "character_name": "Upgrade",
+      "franchise": "Ben 10",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/ben10/ben_alien_009/"
+    },
+    {
+      "character_id": "ben_alien_010",
+      "character_name": "Ghostfreak",
+      "franchise": "Ben 10",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/ben10/ben_alien_010/"
+    },
+    {
+      "character_id": "ben_alien_011",
+      "character_name": "Cannonbolt",
+      "franchise": "Ben 10",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/ben10/ben_alien_011/"
+    },
+    {
+      "character_id": "ben_alien_012",
+      "character_name": "Wildvine",
+      "franchise": "Ben 10",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/ben10/ben_alien_012/"
+    },
+    {
+      "character_id": "ben_alien_013",
+      "character_name": "Spitter",
+      "franchise": "Ben 10",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/ben10/ben_alien_013/"
+    },
+    {
+      "character_id": "ben_alien_014",
+      "character_name": "Buzzshock",
+      "franchise": "Ben 10",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/ben10/ben_alien_014/"
+    },
+    {
+      "character_id": "ben_alien_015",
+      "character_name": "Arctiguana",
+      "franchise": "Ben 10",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/ben10/ben_alien_015/"
+    },
+    {
+      "character_id": "ben_alien_016",
+      "character_name": "Upchuck",
+      "franchise": "Ben 10",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/ben10/ben_alien_016/"
+    },
+    {
+      "character_id": "ben_alien_017",
+      "character_name": "Blitzwolfer",
+      "franchise": "Ben 10",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/ben10/ben_alien_017/"
+    },
+    {
+      "character_id": "ben_alien_018",
+      "character_name": "Snare-oh",
+      "franchise": "Ben 10",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/ben10/ben_alien_018/"
+    },
+    {
+      "character_id": "ben_alien_019",
+      "character_name": "Frankenstrike",
+      "franchise": "Ben 10",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/ben10/ben_alien_019/"
+    },
+    {
+      "character_id": "ben_alien_020",
+      "character_name": "Ditto",
+      "franchise": "Ben 10",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/ben10/ben_alien_020/"
+    },
+    {
+      "character_id": "ben_alien_021",
+      "character_name": "Eye Guy",
+      "franchise": "Ben 10",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/ben10/ben_alien_021/"
+    },
+    {
+      "character_id": "ben_alien_022",
+      "character_name": "Way Big",
+      "franchise": "Ben 10",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/ben10/ben_alien_022/"
+    },
+    {
+      "character_id": "ben_alien_023",
+      "character_name": "Swampfire",
+      "franchise": "Ben 10",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/ben10/ben_alien_023/"
+    },
+    {
+      "character_id": "ben_alien_024",
+      "character_name": "Echo Echo",
+      "franchise": "Ben 10",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/ben10/ben_alien_024/"
+    },
+    {
+      "character_id": "ben_alien_025",
+      "character_name": "Humungousaur",
+      "franchise": "Ben 10",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/ben10/ben_alien_025/"
+    },
+    {
+      "character_id": "ben_alien_026",
+      "character_name": "Jetray",
+      "franchise": "Ben 10",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/ben10/ben_alien_026/"
+    },
+    {
+      "character_id": "ben_alien_027",
+      "character_name": "Big Chill",
+      "franchise": "Ben 10",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/ben10/ben_alien_027/"
+    },
+    {
+      "character_id": "ben_alien_028",
+      "character_name": "Chromastone",
+      "franchise": "Ben 10",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/ben10/ben_alien_028/"
+    },
+    {
+      "character_id": "ben_alien_029",
+      "character_name": "Brainstorm",
+      "franchise": "Ben 10",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/ben10/ben_alien_029/"
+    },
+    {
+      "character_id": "ben_alien_030",
+      "character_name": "Spidermonkey",
+      "franchise": "Ben 10",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/ben10/ben_alien_030/"
+    },
+    {
+      "character_id": "ben_alien_031",
+      "character_name": "Goop",
+      "franchise": "Ben 10",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/ben10/ben_alien_031/"
+    },
+    {
+      "character_id": "ben_alien_032",
+      "character_name": "Alien X",
+      "franchise": "Ben 10",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/ben10/ben_alien_032/"
+    },
+    {
+      "character_id": "ben_alien_033",
+      "character_name": "Nanomech",
+      "franchise": "Ben 10",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/ben10/ben_alien_033/"
+    },
+    {
+      "character_id": "ben_alien_034",
+      "character_name": "Lodestar",
+      "franchise": "Ben 10",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/ben10/ben_alien_034/"
+    },
+    {
+      "character_id": "ben_alien_035",
+      "character_name": "Rath",
+      "franchise": "Ben 10",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/ben10/ben_alien_035/"
+    },
+    {
+      "character_id": "ben_alien_036",
+      "character_name": "Water Hazard",
+      "franchise": "Ben 10",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/ben10/ben_alien_036/"
+    },
+    {
+      "character_id": "ben_alien_037",
+      "character_name": "AmpFibian",
+      "franchise": "Ben 10",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/ben10/ben_alien_037/"
+    },
+    {
+      "character_id": "ben_alien_038",
+      "character_name": "Armodrillo",
+      "franchise": "Ben 10",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/ben10/ben_alien_038/"
+    },
+    {
+      "character_id": "ben_alien_039",
+      "character_name": "Terraspin",
+      "franchise": "Ben 10",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/ben10/ben_alien_039/"
+    },
+    {
+      "character_id": "ben_alien_040",
+      "character_name": "NRG",
+      "franchise": "Ben 10",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/ben10/ben_alien_040/"
+    },
+    {
+      "character_id": "ben_alien_041",
+      "character_name": "Fasttrack",
+      "franchise": "Ben 10",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/ben10/ben_alien_041/"
+    },
+    {
+      "character_id": "ben_alien_042",
+      "character_name": "ChamAlien",
+      "franchise": "Ben 10",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/ben10/ben_alien_042/"
+    },
+    {
+      "character_id": "ben_alien_043",
+      "character_name": "Eatle",
+      "franchise": "Ben 10",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/ben10/ben_alien_043/"
+    },
+    {
+      "character_id": "ben_alien_044",
+      "character_name": "Jury Rigg",
+      "franchise": "Ben 10",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/ben10/ben_alien_044/"
+    },
+    {
+      "character_id": "ben_alien_045",
+      "character_name": "Clockwork",
+      "franchise": "Ben 10",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/ben10/ben_alien_045/"
+    },
+    {
+      "character_id": "ben_alien_046",
+      "character_name": "Shocksquatch",
+      "franchise": "Ben 10",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/ben10/ben_alien_046/"
+    },
+    {
+      "character_id": "ben_alien_047",
+      "character_name": "Feedback",
+      "franchise": "Ben 10",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/ben10/ben_alien_047/"
+    },
+    {
+      "character_id": "ben_alien_048",
+      "character_name": "Bloxx",
+      "franchise": "Ben 10",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/ben10/ben_alien_048/"
+    },
+    {
+      "character_id": "ben_alien_049",
+      "character_name": "Gravattack",
+      "franchise": "Ben 10",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/ben10/ben_alien_049/"
+    },
+    {
+      "character_id": "ben_alien_050",
+      "character_name": "Crashhopper",
+      "franchise": "Ben 10",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/ben10/ben_alien_050/"
+    },
+    {
+      "character_id": "ben_alien_051",
+      "character_name": "Ball Weevil",
+      "franchise": "Ben 10",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/ben10/ben_alien_051/"
+    },
+    {
+      "character_id": "ben_alien_052",
+      "character_name": "Walkatrout",
+      "franchise": "Ben 10",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/ben10/ben_alien_052/"
+    },
+    {
+      "character_id": "ben_alien_053",
+      "character_name": "Pesky Dust",
+      "franchise": "Ben 10",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/ben10/ben_alien_053/"
+    },
+    {
+      "character_id": "ben_alien_054",
+      "character_name": "Mole-Stache",
+      "franchise": "Ben 10",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/ben10/ben_alien_054/"
+    },
+    {
+      "character_id": "ben_alien_055",
+      "character_name": "The Worst",
+      "franchise": "Ben 10",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/ben10/ben_alien_055/"
+    },
+    {
+      "character_id": "ben_alien_056",
+      "character_name": "Kickin Hawk",
+      "franchise": "Ben 10",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/ben10/ben_alien_056/"
+    },
+    {
+      "character_id": "ben_alien_057",
+      "character_name": "Toepick",
+      "franchise": "Ben 10",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/ben10/ben_alien_057/"
+    },
+    {
+      "character_id": "ben_alien_058",
+      "character_name": "Astrodactyl",
+      "franchise": "Ben 10",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/ben10/ben_alien_058/"
+    },
+    {
+      "character_id": "ben_alien_059",
+      "character_name": "Bullfrag",
+      "franchise": "Ben 10",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/ben10/ben_alien_059/"
+    },
+    {
+      "character_id": "ben_alien_060",
+      "character_name": "Atomix",
+      "franchise": "Ben 10",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/ben10/ben_alien_060/"
+    },
+    {
+      "character_id": "ben_alien_061",
+      "character_name": "Gutrot",
+      "franchise": "Ben 10",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/ben10/ben_alien_061/"
+    },
+    {
+      "character_id": "ben_alien_062",
+      "character_name": "Whampire",
+      "franchise": "Ben 10",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/ben10/ben_alien_062/"
+    },
+    {
+      "character_id": "ben_alien_063",
+      "character_name": "Overflow",
+      "franchise": "Ben 10",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/ben10/ben_alien_063/"
+    },
+    {
+      "character_id": "ben_alien_064",
+      "character_name": "Shock Rock",
+      "franchise": "Ben 10",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/ben10/ben_alien_064/"
+    },
+    {
+      "character_id": "ben_alien_065",
+      "character_name": "Slapback",
+      "franchise": "Ben 10",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/ben10/ben_alien_065/"
+    },
+    {
+      "character_id": "ben_alien_066",
+      "character_name": "Gax",
+      "franchise": "Ben 10",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/ben10/ben_alien_066/"
+    },
+    {
+      "character_id": "ben_alien_067",
+      "character_name": "Surge",
+      "franchise": "Ben 10",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/ben10/ben_alien_067/"
+    },
+    {
+      "character_id": "ben_alien_068",
+      "character_name": "Ultimate Swampfire",
+      "franchise": "Ben 10",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/ben10/ben_alien_068/"
+    },
+    {
+      "character_id": "ben_alien_069",
+      "character_name": "Ultimate Echo Echo",
+      "franchise": "Ben 10",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/ben10/ben_alien_069/"
+    },
+    {
+      "character_id": "ben_alien_070",
+      "character_name": "Ultimate Humungousaur",
+      "franchise": "Ben 10",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/ben10/ben_alien_070/"
+    },
+    {
+      "character_id": "ben_alien_071",
+      "character_name": "Ultimate Spidermonkey",
+      "franchise": "Ben 10",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/ben10/ben_alien_071/"
+    },
+    {
+      "character_id": "ben_alien_072",
+      "character_name": "Ultimate Big Chill",
+      "franchise": "Ben 10",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/ben10/ben_alien_072/"
+    },
+    {
+      "character_id": "ben_alien_073",
+      "character_name": "Ultimate Cannonbolt",
+      "franchise": "Ben 10",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/ben10/ben_alien_073/"
+    },
+    {
+      "character_id": "ben_alien_074",
+      "character_name": "Ultimate Wildmutt",
+      "franchise": "Ben 10",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/ben10/ben_alien_074/"
+    },
+    {
+      "character_id": "ben_alien_075",
+      "character_name": "Ultimate Way Big",
+      "franchise": "Ben 10",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/ben10/ben_alien_075/"
+    },
+    {
+      "character_id": "ben_alien_076",
+      "character_name": "Ultimate Rath",
+      "franchise": "Ben 10",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/ben10/ben_alien_076/"
+    },
+    {
+      "character_id": "ben_alien_077",
+      "character_name": "Ultimate Gravattack",
+      "franchise": "Ben 10",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/ben10/ben_alien_077/"
+    },
+    {
+      "character_id": "ben_alien_078",
+      "character_name": "Ultimate Arctiguana",
+      "franchise": "Ben 10",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/ben10/ben_alien_078/"
+    },
+    {
+      "character_id": "ben_alien_079",
+      "character_name": "Ultimate Albedo (Galvan)",
+      "franchise": "Ben 10",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/ben10/ben_alien_079/"
+    },
+    {
+      "character_id": "ben_alien_080",
+      "character_name": "Ultimate Ben (Human Form)",
+      "franchise": "Ben 10",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/ben10/ben_alien_080/"
+    },
+    {
+      "character_id": "ben_vil_001",
+      "character_name": "Vilgax",
+      "franchise": "Ben 10",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/ben10/ben_vil_001/"
+    },
+    {
+      "character_id": "ben_vil_002",
+      "character_name": "Aggregor",
+      "franchise": "Ben 10",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/ben10/ben_vil_002/"
+    },
+    {
+      "character_id": "ben_vil_003",
+      "character_name": "Albedo",
+      "franchise": "Ben 10",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/ben10/ben_vil_003/"
+    },
+    {
+      "character_id": "ben_vil_004",
+      "character_name": "Zs'Skayr",
+      "franchise": "Ben 10",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/ben10/ben_vil_004/"
+    },
+    {
+      "character_id": "ben_vil_005",
+      "character_name": "Charmcaster",
+      "franchise": "Ben 10",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/ben10/ben_vil_005/"
+    },
+    {
+      "character_id": "ben_vil_006",
+      "character_name": "Hex",
+      "franchise": "Ben 10",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/ben10/ben_vil_006/"
+    },
+    {
+      "character_id": "ben_vil_007",
+      "character_name": "Dr. Animo",
+      "franchise": "Ben 10",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/ben10/ben_vil_007/"
+    },
+    {
+      "character_id": "ben_vil_008",
+      "character_name": "Kevin 11",
+      "franchise": "Ben 10",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/ben10/ben_vil_008/"
+    },
+    {
+      "character_id": "ben_vil_009",
+      "character_name": "Forever King (Driscoll / Enoch / Patrick)",
+      "franchise": "Ben 10",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/ben10/ben_vil_009/"
+    },
+    {
+      "character_id": "ben_vil_010",
+      "character_name": "Eon",
+      "franchise": "Ben 10",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/ben10/ben_vil_010/"
+    },
+    {
+      "character_id": "ben_vil_011",
+      "character_name": "Malware",
+      "franchise": "Ben 10",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/ben10/ben_vil_011/"
+    },
+    {
+      "character_id": "ben_vil_012",
+      "character_name": "Khyber",
+      "franchise": "Ben 10",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/ben10/ben_vil_012/"
+    },
+    {
+      "character_id": "ben_vil_013",
+      "character_name": "Dr. Psychobos",
+      "franchise": "Ben 10",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/ben10/ben_vil_013/"
+    },
+    {
+      "character_id": "ben_vil_014",
+      "character_name": "Psyphon",
+      "franchise": "Ben 10",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/ben10/ben_vil_014/"
+    },
+    {
+      "character_id": "ben_vil_015",
+      "character_name": "Dagon",
+      "franchise": "Ben 10",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/ben10/ben_vil_015/"
+    },
+    {
+      "character_id": "ben_vil_016",
+      "character_name": "The Highbreed (Reinrassig III / Commanders)",
+      "franchise": "Ben 10",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/ben10/ben_vil_016/"
+    },
+    {
+      "character_id": "ben_vil_017",
+      "character_name": "High Override",
+      "franchise": "Ben 10",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/ben10/ben_vil_017/"
+    },
+    {
+      "character_id": "ben_vil_018",
+      "character_name": "Maltruant",
+      "franchise": "Ben 10",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/ben10/ben_vil_018/"
+    },
+    {
+      "character_id": "ben_vil_019",
+      "character_name": "Servantis & The Rooters",
+      "franchise": "Ben 10",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/ben10/ben_vil_019/"
+    },
+    {
+      "character_id": "ben_vil_020",
+      "character_name": "Emperor Milleous & Princess Attea",
+      "franchise": "Ben 10",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/ben10/ben_vil_020/"
+    },
+    {
+      "character_id": "ben_vil_021",
+      "character_name": "Kraab",
+      "franchise": "Ben 10",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/ben10/ben_vil_021/"
+    },
+    {
+      "character_id": "ben_vil_022",
+      "character_name": "SixSix / SevenSeven / EightEight",
+      "franchise": "Ben 10",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/ben10/ben_vil_022/"
+    },
+    {
+      "character_id": "ben_vil_023",
+      "character_name": "Rojo",
+      "franchise": "Ben 10",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/ben10/ben_vil_023/"
+    },
+    {
+      "character_id": "ben_vil_024",
+      "character_name": "Vulkanus",
+      "franchise": "Ben 10",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/ben10/ben_vil_024/"
+    },
+    {
+      "character_id": "ben_vil_025",
+      "character_name": "Darkstar (Michael Morningstar)",
+      "franchise": "Ben 10",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/ben10/ben_vil_025/"
+    },
+    {
+      "character_id": "ben_vil_026",
+      "character_name": "Zombozo",
+      "franchise": "Ben 10",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/ben10/ben_vil_026/"
+    },
+    {
+      "character_id": "ben_vil_027",
+      "character_name": "Clancy",
+      "franchise": "Ben 10",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/ben10/ben_vil_027/"
+    },
+    {
+      "character_id": "ben_vil_028",
+      "character_name": "Elena Validus",
+      "franchise": "Ben 10",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/ben10/ben_vil_028/"
+    },
+    {
+      "character_id": "ben_vil_029",
+      "character_name": "Captain Nemesis",
+      "franchise": "Ben 10",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/ben10/ben_vil_029/"
+    },
+    {
+      "character_id": "ben_vil_030",
+      "character_name": "Ma Vreedle & Vreedle Brothers",
+      "franchise": "Ben 10",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/ben10/ben_vil_030/"
+    },
+    {
+      "character_id": "ben_vil_031",
+      "character_name": "Looma Red Wind",
+      "franchise": "Ben 10",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/ben10/ben_vil_031/"
+    },
+    {
+      "character_id": "ben_vil_032",
+      "character_name": "Steam Smythe",
+      "franchise": "Ben 10",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/ben10/ben_vil_032/"
+    },
+    {
+      "character_id": "ben_vil_033",
+      "character_name": "Lord Decibel",
+      "franchise": "Ben 10",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/ben10/ben_vil_033/"
+    },
+    {
+      "character_id": "ben_vil_034",
+      "character_name": "LaGrange",
+      "franchise": "Ben 10",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/ben10/ben_vil_034/"
+    },
+    {
+      "character_id": "ben_vil_035",
+      "character_name": "Antitrix Kevin (Hot Shot / Bashmouth / Crystalfist / Rush / Bootleg / Dark Matter / Quad Smack / Skunkmoth / Wreckingbolt / Thornblade / Undertow)",
+      "franchise": "Ben 10",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/ben10/ben_vil_035/"
+    },
+    {
+      "character_id": "jca_001",
+      "character_name": "Jackie Chan",
+      "franchise": "Jackie Chan Adventures",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/jackie-chan-adventures/jca_001/"
+    },
+    {
+      "character_id": "jca_002",
+      "character_name": "Jade Chan",
+      "franchise": "Jackie Chan Adventures",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/jackie-chan-adventures/jca_002/"
+    },
+    {
+      "character_id": "jca_003",
+      "character_name": "Uncle",
+      "franchise": "Jackie Chan Adventures",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/jackie-chan-adventures/jca_003/"
+    },
+    {
+      "character_id": "jca_004",
+      "character_name": "Tohru",
+      "franchise": "Jackie Chan Adventures",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/jackie-chan-adventures/jca_004/"
+    },
+    {
+      "character_id": "jca_005",
+      "character_name": "Captain Black (Augustus Black)",
+      "franchise": "Jackie Chan Adventures",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/jackie-chan-adventures/jca_005/"
+    },
+    {
+      "character_id": "jca_006",
+      "character_name": "El Toro Fuerte",
+      "franchise": "Jackie Chan Adventures",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/jackie-chan-adventures/jca_006/"
+    },
+    {
+      "character_id": "jca_007",
+      "character_name": "Paco",
+      "franchise": "Jackie Chan Adventures",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/jackie-chan-adventures/jca_007/"
+    },
+    {
+      "character_id": "jca_008",
+      "character_name": "Viper",
+      "franchise": "Jackie Chan Adventures",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/jackie-chan-adventures/jca_008/"
+    },
+    {
+      "character_id": "jca_009",
+      "character_name": "Tohru's Mother",
+      "franchise": "Jackie Chan Adventures",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/jackie-chan-adventures/jca_009/"
+    },
+    {
+      "character_id": "jca_010",
+      "character_name": "Super Moose",
+      "franchise": "Jackie Chan Adventures",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/jackie-chan-adventures/jca_010/"
+    },
+    {
+      "character_id": "jca_011",
+      "character_name": "Chi Master Fong",
+      "franchise": "Jackie Chan Adventures",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/jackie-chan-adventures/jca_011/"
+    },
+    {
+      "character_id": "jca_012",
+      "character_name": "Lo Pei",
+      "franchise": "Jackie Chan Adventures",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/jackie-chan-adventures/jca_012/"
+    },
+    {
+      "character_id": "jca_013",
+      "character_name": "Drew",
+      "franchise": "Jackie Chan Adventures",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/jackie-chan-adventures/jca_013/"
+    },
+    {
+      "character_id": "jca_014",
+      "character_name": "Miss Hardman",
+      "franchise": "Jackie Chan Adventures",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/jackie-chan-adventures/jca_014/"
+    },
+    {
+      "character_id": "jca_015",
+      "character_name": "Farmer MacDonald",
+      "franchise": "Jackie Chan Adventures",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/jackie-chan-adventures/jca_015/"
+    },
+    {
+      "character_id": "jca_016",
+      "character_name": "Vanessa Barone",
+      "franchise": "Jackie Chan Adventures",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/jackie-chan-adventures/jca_016/"
+    },
+    {
+      "character_id": "jca_017",
+      "character_name": "Peter Bailey",
+      "franchise": "Jackie Chan Adventures",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/jackie-chan-adventures/jca_017/"
+    },
+    {
+      "character_id": "jca_018",
+      "character_name": "Angus McCutcheon",
+      "franchise": "Jackie Chan Adventures",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/jackie-chan-adventures/jca_018/"
+    },
+    {
+      "character_id": "jca_019",
+      "character_name": "Haggis",
+      "franchise": "Jackie Chan Adventures",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/jackie-chan-adventures/jca_019/"
+    },
+    {
+      "character_id": "jca_020",
+      "character_name": "Bartholomew Chang",
+      "franchise": "Jackie Chan Adventures",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/jackie-chan-adventures/jca_020/"
+    },
+    {
+      "character_id": "jca_021",
+      "character_name": "Yip",
+      "franchise": "Jackie Chan Adventures",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/jackie-chan-adventures/jca_021/"
+    },
+    {
+      "character_id": "jca_022",
+      "character_name": "The Chang Gang",
+      "franchise": "Jackie Chan Adventures",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/jackie-chan-adventures/jca_022/"
+    },
+    {
+      "character_id": "jca_023",
+      "character_name": "Larry",
+      "franchise": "Jackie Chan Adventures",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/jackie-chan-adventures/jca_023/"
+    },
+    {
+      "character_id": "jca_024",
+      "character_name": "Agent Tag",
+      "franchise": "Jackie Chan Adventures",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/jackie-chan-adventures/jca_024/"
+    },
+    {
+      "character_id": "jca_025",
+      "character_name": "Shendu",
+      "franchise": "Jackie Chan Adventures",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/jackie-chan-adventures/jca_025/"
+    },
+    {
+      "character_id": "jca_026",
+      "character_name": "Valmont",
+      "franchise": "Jackie Chan Adventures",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/jackie-chan-adventures/jca_026/"
+    },
+    {
+      "character_id": "jca_027",
+      "character_name": "Finn",
+      "franchise": "Jackie Chan Adventures",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/jackie-chan-adventures/jca_027/"
+    },
+    {
+      "character_id": "jca_028",
+      "character_name": "Ratso",
+      "franchise": "Jackie Chan Adventures",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/jackie-chan-adventures/jca_028/"
+    },
+    {
+      "character_id": "jca_029",
+      "character_name": "Chow",
+      "franchise": "Jackie Chan Adventures",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/jackie-chan-adventures/jca_029/"
+    },
+    {
+      "character_id": "jca_030",
+      "character_name": "Hak Foo",
+      "franchise": "Jackie Chan Adventures",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/jackie-chan-adventures/jca_030/"
+    },
+    {
+      "character_id": "jca_031",
+      "character_name": "Daolon Wong",
+      "franchise": "Jackie Chan Adventures",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/jackie-chan-adventures/jca_031/"
+    },
+    {
+      "character_id": "jca_032",
+      "character_name": "Tarakudo",
+      "franchise": "Jackie Chan Adventures",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/jackie-chan-adventures/jca_032/"
+    },
+    {
+      "character_id": "jca_033",
+      "character_name": "Drago",
+      "franchise": "Jackie Chan Adventures",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/jackie-chan-adventures/jca_033/"
+    },
+    {
+      "character_id": "jca_034",
+      "character_name": "Po Kong",
+      "franchise": "Jackie Chan Adventures",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/jackie-chan-adventures/jca_034/"
+    },
+    {
+      "character_id": "jca_035",
+      "character_name": "Xiao Fung",
+      "franchise": "Jackie Chan Adventures",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/jackie-chan-adventures/jca_035/"
+    },
+    {
+      "character_id": "jca_036",
+      "character_name": "Tchang Zu",
+      "franchise": "Jackie Chan Adventures",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/jackie-chan-adventures/jca_036/"
+    },
+    {
+      "character_id": "jca_037",
+      "character_name": "Tso Lan",
+      "franchise": "Jackie Chan Adventures",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/jackie-chan-adventures/jca_037/"
+    },
+    {
+      "character_id": "jca_038",
+      "character_name": "Dai Gui",
+      "franchise": "Jackie Chan Adventures",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/jackie-chan-adventures/jca_038/"
+    },
+    {
+      "character_id": "jca_039",
+      "character_name": "Hsi Wu",
+      "franchise": "Jackie Chan Adventures",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/jackie-chan-adventures/jca_039/"
+    },
+    {
+      "character_id": "jca_040",
+      "character_name": "Bai Tza",
+      "franchise": "Jackie Chan Adventures",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/jackie-chan-adventures/jca_040/"
+    },
+    {
+      "character_id": "jca_041",
+      "character_name": "Lü Dongbin",
+      "franchise": "Jackie Chan Adventures",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/jackie-chan-adventures/jca_041/"
+    },
+    {
+      "character_id": "jca_042",
+      "character_name": "Han Xiangzi",
+      "franchise": "Jackie Chan Adventures",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/jackie-chan-adventures/jca_042/"
+    },
+    {
+      "character_id": "jca_043",
+      "character_name": "Cao Guojiu",
+      "franchise": "Jackie Chan Adventures",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/jackie-chan-adventures/jca_043/"
+    },
+    {
+      "character_id": "jca_044",
+      "character_name": "Lan Caihe",
+      "franchise": "Jackie Chan Adventures",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/jackie-chan-adventures/jca_044/"
+    },
+    {
+      "character_id": "jca_045",
+      "character_name": "He Xiangu",
+      "franchise": "Jackie Chan Adventures",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/jackie-chan-adventures/jca_045/"
+    },
+    {
+      "character_id": "jca_046",
+      "character_name": "Li Tieguai",
+      "franchise": "Jackie Chan Adventures",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/jackie-chan-adventures/jca_046/"
+    },
+    {
+      "character_id": "jca_047",
+      "character_name": "Zhongli Quan",
+      "franchise": "Jackie Chan Adventures",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/jackie-chan-adventures/jca_047/"
+    },
+    {
+      "character_id": "jca_048",
+      "character_name": "Zhang Guolao",
+      "franchise": "Jackie Chan Adventures",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/jackie-chan-adventures/jca_048/"
+    },
+    {
+      "character_id": "jca_049",
+      "character_name": "Ikazuki",
+      "franchise": "Jackie Chan Adventures",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/jackie-chan-adventures/jca_049/"
+    },
+    {
+      "character_id": "jca_050",
+      "character_name": "Rairakku (Ninjakhan General)",
+      "franchise": "Jackie Chan Adventures",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/jackie-chan-adventures/jca_050/"
+    },
+    {
+      "character_id": "jca_051",
+      "character_name": "Murasaki (Razorkhan General)",
+      "franchise": "Jackie Chan Adventures",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/jackie-chan-adventures/jca_051/"
+    },
+    {
+      "character_id": "jca_052",
+      "character_name": "Kiiro (Batkhan General)",
+      "franchise": "Jackie Chan Adventures",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/jackie-chan-adventures/jca_052/"
+    },
+    {
+      "character_id": "jca_053",
+      "character_name": "Midori (Sumokhan General)",
+      "franchise": "Jackie Chan Adventures",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/jackie-chan-adventures/jca_053/"
+    },
+    {
+      "character_id": "jca_054",
+      "character_name": "Orenji (Squidkhan General)",
+      "franchise": "Jackie Chan Adventures",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/jackie-chan-adventures/jca_054/"
+    },
+    {
+      "character_id": "jca_055",
+      "character_name": "Kuro (Minikhan General)",
+      "franchise": "Jackie Chan Adventures",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/jackie-chan-adventures/jca_055/"
+    },
+    {
+      "character_id": "jca_056",
+      "character_name": "Mosugurīn (Crabkhan General)",
+      "franchise": "Jackie Chan Adventures",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/jackie-chan-adventures/jca_056/"
+    },
+    {
+      "character_id": "jca_057",
+      "character_name": "Aka (Mantiskhan General)",
+      "franchise": "Jackie Chan Adventures",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/jackie-chan-adventures/jca_057/"
+    },
+    {
+      "character_id": "jca_058",
+      "character_name": "Quetzalcoatl",
+      "franchise": "Jackie Chan Adventures",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/jackie-chan-adventures/jca_058/"
+    },
+    {
+      "character_id": "jca_059",
+      "character_name": "Simon Magus",
+      "franchise": "Jackie Chan Adventures",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/jackie-chan-adventures/jca_059/"
+    },
+    {
+      "character_id": "jca_060",
+      "character_name": "Monkey King",
+      "franchise": "Jackie Chan Adventures",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/jackie-chan-adventures/jca_060/"
+    },
+    {
+      "character_id": "jca_061",
+      "character_name": "Kiang-Shi",
+      "franchise": "Jackie Chan Adventures",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/jackie-chan-adventures/jca_061/"
+    },
+    {
+      "character_id": "jca_062",
+      "character_name": "Spring-heeled Jack",
+      "franchise": "Jackie Chan Adventures",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/jackie-chan-adventures/jca_062/"
+    },
+    {
+      "character_id": "jca_063",
+      "character_name": "Gnome Kop",
+      "franchise": "Jackie Chan Adventures",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/jackie-chan-adventures/jca_063/"
+    },
+    {
+      "character_id": "jca_064",
+      "character_name": "Origami",
+      "franchise": "Jackie Chan Adventures",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/jackie-chan-adventures/jca_064/"
+    },
+    {
+      "character_id": "jca_065",
+      "character_name": "Mirror Spirits",
+      "franchise": "Jackie Chan Adventures",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/jackie-chan-adventures/jca_065/"
+    },
+    {
+      "character_id": "jca_066",
+      "character_name": "Ice Crew (Strikemaster Ice, MC Cobra, DJ Fist)",
+      "franchise": "Jackie Chan Adventures",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/jackie-chan-adventures/jca_066/"
+    },
+    {
+      "character_id": "jca_067",
+      "character_name": "Chameleon",
+      "franchise": "Jackie Chan Adventures",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/jackie-chan-adventures/jca_067/"
+    },
+    {
+      "character_id": "jca_068",
+      "character_name": "Dark Chi Warriors (Gan, Chow-Mei, etc.)",
+      "franchise": "Jackie Chan Adventures",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/jackie-chan-adventures/jca_068/"
+    },
+    {
+      "character_id": "mrv_001",
+      "character_name": "Iron Man (Tony Stark)",
+      "franchise": "Marvel",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/marvel/mrv_001/"
+    },
+    {
+      "character_id": "mrv_002",
+      "character_name": "Doctor Strange (Stephen Strange)",
+      "franchise": "Marvel",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/marvel/mrv_002/"
+    },
+    {
+      "character_id": "mrv_003",
+      "character_name": "Black Panther (T'Challa)",
+      "franchise": "Marvel",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/marvel/mrv_003/"
+    },
+    {
+      "character_id": "mrv_004",
+      "character_name": "Captain America (Steve Rogers)",
+      "franchise": "Marvel",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/marvel/mrv_004/"
+    },
+    {
+      "character_id": "mrv_005",
+      "character_name": "Spider-Man (Peter Parker)",
+      "franchise": "Marvel",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/marvel/mrv_005/"
+    },
+    {
+      "character_id": "mrv_006",
+      "character_name": "Hulk (Bruce Banner)",
+      "franchise": "Marvel",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/marvel/mrv_006/"
+    },
+    {
+      "character_id": "mrv_007",
+      "character_name": "Thor",
+      "franchise": "Marvel",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/marvel/mrv_007/"
+    },
+    {
+      "character_id": "mmf_001",
+      "character_name": "Mickey Mouse",
+      "franchise": "Mickey Mouse and Friends",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/mickey-mouse/mmf_001/"
+    },
+    {
+      "character_id": "mmf_002",
+      "character_name": "Minnie Mouse",
+      "franchise": "Mickey Mouse and Friends",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/mickey-mouse/mmf_002/"
+    },
+    {
+      "character_id": "mmf_003",
+      "character_name": "Donald Duck",
+      "franchise": "Mickey Mouse and Friends",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/mickey-mouse/mmf_003/"
+    },
+    {
+      "character_id": "mmf_004",
+      "character_name": "Goofy",
+      "franchise": "Mickey Mouse and Friends",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/mickey-mouse/mmf_004/"
+    },
+    {
+      "character_id": "mmf_005",
+      "character_name": "Pluto",
+      "franchise": "Mickey Mouse and Friends",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/mickey-mouse/mmf_005/"
+    },
+    {
+      "character_id": "pp_001",
+      "character_name": "Pink Panther",
+      "franchise": "Pink Panther",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/pink-panther/pp_001/"
+    },
+    {
+      "character_id": "pp_002",
+      "character_name": "The Inspector (Inspector Clouseau)",
+      "franchise": "Pink Panther",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/pink-panther/pp_002/"
+    },
+    {
+      "character_id": "pp_003",
+      "character_name": "The Little Man",
+      "franchise": "Pink Panther",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/pink-panther/pp_003/"
+    },
+    {
+      "character_id": "pkm_001",
+      "character_name": "Pikachu",
+      "franchise": "Pokémon",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/pokemon/pkm_001/"
+    },
+    {
+      "character_id": "pkm_002",
+      "character_name": "Eevee",
+      "franchise": "Pokémon",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/pokemon/pkm_002/"
+    },
+    {
+      "character_id": "pkm_003",
+      "character_name": "Charizard",
+      "franchise": "Pokémon",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/pokemon/pkm_003/"
+    },
+    {
+      "character_id": "pkm_004",
+      "character_name": "Bulbasaur",
+      "franchise": "Pokémon",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/pokemon/pkm_004/"
+    },
+    {
+      "character_id": "pkm_005",
+      "character_name": "Squirtle",
+      "franchise": "Pokémon",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/pokemon/pkm_005/"
+    },
+    {
+      "character_id": "pkm_006",
+      "character_name": "Jigglypuff",
+      "franchise": "Pokémon",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/pokemon/pkm_006/"
+    },
+    {
+      "character_id": "pkm_007",
+      "character_name": "Lucario",
+      "franchise": "Pokémon",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/pokemon/pkm_007/"
+    },
+    {
+      "character_id": "pkm_008",
+      "character_name": "Snorlax",
+      "franchise": "Pokémon",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/pokemon/pkm_008/"
+    },
+    {
+      "character_id": "ald_001",
+      "character_name": "Genie",
+      "franchise": "Aladdin",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/aladdin/ald_001/"
+    },
+    {
+      "character_id": "ald_002",
+      "character_name": "Aladdin",
+      "franchise": "Aladdin",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/aladdin/ald_002/"
+    },
+    {
+      "character_id": "ald_003",
+      "character_name": "Princess Jasmine",
+      "franchise": "Aladdin",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/aladdin/ald_003/"
+    },
+    {
+      "character_id": "ald_004",
+      "character_name": "Abu",
+      "franchise": "Aladdin",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/aladdin/ald_004/"
+    },
+    {
+      "character_id": "ald_005",
+      "character_name": "Carpet",
+      "franchise": "Aladdin",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/aladdin/ald_005/"
+    },
+    {
+      "character_id": "sbd_001",
+      "character_name": "Sinbad",
+      "franchise": "Sinbad: Legend of the Seven Seas",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/sinbad/sbd_001/"
+    },
+    {
+      "character_id": "sbd_002",
+      "character_name": "Marina",
+      "franchise": "Sinbad: Legend of the Seven Seas",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/sinbad/sbd_002/"
+    },
+    {
+      "character_id": "sbd_003",
+      "character_name": "Proteus",
+      "franchise": "Sinbad: Legend of the Seven Seas",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/sinbad/sbd_003/"
+    },
+    {
+      "character_id": "sbd_004",
+      "character_name": "Eris",
+      "franchise": "Sinbad: Legend of the Seven Seas",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/sinbad/sbd_004/"
+    },
+    {
+      "character_id": "sbd_005",
+      "character_name": "Spike (Sinbad's Dog)",
+      "franchise": "Sinbad: Legend of the Seven Seas",
+      "licence_status": "requires_authorized_asset",
+      "availability": "pending_asset",
+      "drop_in_path": "/shared-assets/licensed-characters/sinbad/sbd_005/"
+    }
+  ]
+}

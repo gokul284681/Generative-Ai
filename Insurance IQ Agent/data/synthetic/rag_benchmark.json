@@ -1,0 +1,477 @@
+[
+  {
+    "id": "RAG-Q01",
+    "question": "What is the maximum annual revenue limit for accounts under Northwind Mutual's commercial appetite?",
+    "target_carrier": "Northwind Mutual",
+    "expected_answer_keywords": [
+      "$50,000,000",
+      "50M",
+      "revenue"
+    ],
+    "expected_citation": {
+      "carrier": "Northwind Mutual",
+      "section": "Section 4",
+      "page": 1
+    },
+    "should_abstain": false
+  },
+  {
+    "id": "RAG-Q02",
+    "question": "Does Northwind Mutual write roofing contractors or exterior siding operations?",
+    "target_carrier": "Northwind Mutual",
+    "expected_answer_keywords": [
+      "excluded",
+      "ineligible",
+      "roofing",
+      "hard exclusion"
+    ],
+    "expected_citation": {
+      "carrier": "Northwind Mutual",
+      "section": "Section 3",
+      "page": 1
+    },
+    "should_abstain": false
+  },
+  {
+    "id": "RAG-Q03",
+    "question": "What are the vehicle fleet size restrictions for commercial auto coverage with Northwind Mutual?",
+    "target_carrier": "Northwind Mutual",
+    "expected_answer_keywords": [
+      "25 power units",
+      "25 vehicles",
+      "fleet"
+    ],
+    "expected_citation": {
+      "carrier": "Northwind Mutual",
+      "section": "Section 4",
+      "page": 1
+    },
+    "should_abstain": false
+  },
+  {
+    "id": "RAG-Q04",
+    "question": "What is Northwind Mutual's historical loss ratio requirement for property renewals?",
+    "target_carrier": "Northwind Mutual",
+    "expected_answer_keywords": [
+      "45%",
+      "loss ratio",
+      "3-year"
+    ],
+    "expected_citation": {
+      "carrier": "Northwind Mutual",
+      "section": "Section 4",
+      "page": 1
+    },
+    "should_abstain": false
+  },
+  {
+    "id": "RAG-Q05",
+    "question": "Can Northwind Mutual insure habitational apartment complexes exceeding 5 stories?",
+    "target_carrier": "Northwind Mutual",
+    "expected_answer_keywords": [
+      "excluded",
+      "4 stories",
+      "exceeding",
+      "ineligible"
+    ],
+    "expected_citation": {
+      "carrier": "Northwind Mutual",
+      "section": "Section 3",
+      "page": 1
+    },
+    "should_abstain": false
+  },
+  {
+    "id": "RAG-Q06",
+    "question": "What is the maximum operating radius allowed for trucking fleets under Pinecrest Casualty?",
+    "target_carrier": "Pinecrest Casualty",
+    "expected_answer_keywords": [
+      "250 miles",
+      "radius",
+      "local",
+      "regional"
+    ],
+    "expected_citation": {
+      "carrier": "Pinecrest Casualty",
+      "section": "Section 2",
+      "page": 1
+    },
+    "should_abstain": false
+  },
+  {
+    "id": "RAG-Q07",
+    "question": "Does Pinecrest Casualty provide coverage for interstate long-haul trucking operations over 500 miles?",
+    "target_carrier": "Pinecrest Casualty",
+    "expected_answer_keywords": [
+      "strictly excluded",
+      "hard exclusion",
+      "long-haul",
+      "ineligible"
+    ],
+    "expected_citation": {
+      "carrier": "Pinecrest Casualty",
+      "section": "Section 3",
+      "page": 1
+    },
+    "should_abstain": false
+  },
+  {
+    "id": "RAG-Q08",
+    "question": "What is the maximum power unit fleet size eligible for Pinecrest Casualty?",
+    "target_carrier": "Pinecrest Casualty",
+    "expected_answer_keywords": [
+      "75 power units",
+      "75",
+      "fleet"
+    ],
+    "expected_citation": {
+      "carrier": "Pinecrest Casualty",
+      "section": "Section 4",
+      "page": 1
+    },
+    "should_abstain": false
+  },
+  {
+    "id": "RAG-Q09",
+    "question": "What are Pinecrest Casualty's guidelines on hazardous materials (HAZMAT) transport?",
+    "target_carrier": "Pinecrest Casualty",
+    "expected_answer_keywords": [
+      "hazardous materials",
+      "HAZMAT",
+      "excluded",
+      "class 1, 2, or 7"
+    ],
+    "expected_citation": {
+      "carrier": "Pinecrest Casualty",
+      "section": "Section 3",
+      "page": 1
+    },
+    "should_abstain": false
+  },
+  {
+    "id": "RAG-Q10",
+    "question": "What driver turnover rate is required by Pinecrest Casualty for fleet eligibility?",
+    "target_carrier": "Pinecrest Casualty",
+    "expected_answer_keywords": [
+      "40%",
+      "turnover",
+      "driver"
+    ],
+    "expected_citation": {
+      "carrier": "Pinecrest Casualty",
+      "section": "Section 4",
+      "page": 1
+    },
+    "should_abstain": false
+  },
+  {
+    "id": "RAG-Q11",
+    "question": "What is Harbor Shield's maximum annual revenue threshold for commercial property package accounts?",
+    "target_carrier": "Harbor Shield",
+    "expected_answer_keywords": [
+      "$100,000,000",
+      "100M",
+      "revenue"
+    ],
+    "expected_citation": {
+      "carrier": "Harbor Shield",
+      "section": "Section 4",
+      "page": 1
+    },
+    "should_abstain": false
+  },
+  {
+    "id": "RAG-Q12",
+    "question": "How does Harbor Shield treat properties located in FEMA Special Flood Hazard Areas Zone A or V?",
+    "target_carrier": "Harbor Shield",
+    "expected_answer_keywords": [
+      "unmitigated",
+      "Zone A or V",
+      "excluded",
+      "hard exclusion"
+    ],
+    "expected_citation": {
+      "carrier": "Harbor Shield",
+      "section": "Section 3",
+      "page": 1
+    },
+    "should_abstain": false
+  },
+  {
+    "id": "RAG-Q13",
+    "question": "What is the maximum total insured value (TIV) per location under Harbor Shield guidelines?",
+    "target_carrier": "Harbor Shield",
+    "expected_answer_keywords": [
+      "$50,000,000",
+      "50M",
+      "TIV"
+    ],
+    "expected_citation": {
+      "carrier": "Harbor Shield",
+      "section": "Section 4",
+      "page": 1
+    },
+    "should_abstain": false
+  },
+  {
+    "id": "RAG-Q14",
+    "question": "What named storm deductible applies to coastal tier 1 properties with Harbor Shield?",
+    "target_carrier": "Harbor Shield",
+    "expected_answer_keywords": [
+      "5%",
+      "named storm",
+      "deductible"
+    ],
+    "expected_citation": {
+      "carrier": "Harbor Shield",
+      "section": "Section 4",
+      "page": 1
+    },
+    "should_abstain": false
+  },
+  {
+    "id": "RAG-Q15",
+    "question": "Does Harbor Shield accept vacant or unoccupied commercial warehouse facilities?",
+    "target_carrier": "Harbor Shield",
+    "expected_answer_keywords": [
+      "vacant",
+      "unoccupied",
+      "excluded",
+      "hard exclusion"
+    ],
+    "expected_citation": {
+      "carrier": "Harbor Shield",
+      "section": "Section 3",
+      "page": 1
+    },
+    "should_abstain": false
+  },
+  {
+    "id": "RAG-Q16",
+    "question": "What security control is strictly mandatory for cyber coverage with Summit Mutual?",
+    "target_carrier": "Summit Mutual",
+    "expected_answer_keywords": [
+      "Multi-Factor Authentication",
+      "MFA",
+      "mandatory"
+    ],
+    "expected_citation": {
+      "carrier": "Summit Mutual",
+      "section": "Section 4",
+      "page": 1
+    },
+    "should_abstain": false
+  },
+  {
+    "id": "RAG-Q17",
+    "question": "Does Summit Mutual provide E&O or D&O coverage for cryptocurrency and digital asset platforms?",
+    "target_carrier": "Summit Mutual",
+    "expected_answer_keywords": [
+      "cryptocurrency",
+      "blockchain",
+      "strictly excluded",
+      "hard exclusion"
+    ],
+    "expected_citation": {
+      "carrier": "Summit Mutual",
+      "section": "Section 3",
+      "page": 1
+    },
+    "should_abstain": false
+  },
+  {
+    "id": "RAG-Q18",
+    "question": "What is the maximum eligible annual revenue for software and tech companies under Summit Mutual?",
+    "target_carrier": "Summit Mutual",
+    "expected_answer_keywords": [
+      "$35,000,000",
+      "35M",
+      "revenue"
+    ],
+    "expected_citation": {
+      "carrier": "Summit Mutual",
+      "section": "Section 4",
+      "page": 1
+    },
+    "should_abstain": false
+  },
+  {
+    "id": "RAG-Q19",
+    "question": "What is the minimum operating history required by Summit Mutual for SaaS accounts?",
+    "target_carrier": "Summit Mutual",
+    "expected_answer_keywords": [
+      "2 years",
+      "profitable",
+      "operations"
+    ],
+    "expected_citation": {
+      "carrier": "Summit Mutual",
+      "section": "Section 4",
+      "page": 1
+    },
+    "should_abstain": false
+  },
+  {
+    "id": "RAG-Q20",
+    "question": "Does Summit Mutual accept third-party payment gateways and money service businesses (MSB)?",
+    "target_carrier": "Summit Mutual",
+    "expected_answer_keywords": [
+      "excluded",
+      "payment gateways",
+      "money service",
+      "MSB"
+    ],
+    "expected_citation": {
+      "carrier": "Summit Mutual",
+      "section": "Section 3",
+      "page": 1
+    },
+    "should_abstain": false
+  },
+  {
+    "id": "RAG-Q21",
+    "question": "What manufacturing industries are targeted by BlueRidge Insurance?",
+    "target_carrier": "BlueRidge Insurance",
+    "expected_answer_keywords": [
+      "precision metal",
+      "CNC machining",
+      "food and beverage",
+      "plastics"
+    ],
+    "expected_citation": {
+      "carrier": "BlueRidge Insurance",
+      "section": "Section 2",
+      "page": 1
+    },
+    "should_abstain": false
+  },
+  {
+    "id": "RAG-Q22",
+    "question": "Does BlueRidge Insurance accept chemical synthesis and industrial solvent manufacturing?",
+    "target_carrier": "BlueRidge Insurance",
+    "expected_answer_keywords": [
+      "chemical",
+      "synthesis",
+      "refining",
+      "excluded",
+      "hard exclusion"
+    ],
+    "expected_citation": {
+      "carrier": "BlueRidge Insurance",
+      "section": "Section 3",
+      "page": 1
+    },
+    "should_abstain": false
+  },
+  {
+    "id": "RAG-Q23",
+    "question": "What is the maximum employee count allowed for manufacturing risks under BlueRidge Insurance?",
+    "target_carrier": "BlueRidge Insurance",
+    "expected_answer_keywords": [
+      "250",
+      "full-time employees",
+      "employee count"
+    ],
+    "expected_citation": {
+      "carrier": "BlueRidge Insurance",
+      "section": "Section 4",
+      "page": 1
+    },
+    "should_abstain": false
+  },
+  {
+    "id": "RAG-Q24",
+    "question": "What is the maximum annual revenue threshold for BlueRidge commercial package policies?",
+    "target_carrier": "BlueRidge Insurance",
+    "expected_answer_keywords": [
+      "$40,000,000",
+      "40M",
+      "revenue"
+    ],
+    "expected_citation": {
+      "carrier": "BlueRidge Insurance",
+      "section": "Section 4",
+      "page": 1
+    },
+    "should_abstain": false
+  },
+  {
+    "id": "RAG-Q25",
+    "question": "What is the minimum annual policy premium for environmental contractor coverage with Orion Specialty?",
+    "target_carrier": "Orion Specialty",
+    "expected_answer_keywords": [
+      "$25,000",
+      "minimum",
+      "premium"
+    ],
+    "expected_citation": {
+      "carrier": "Orion Specialty",
+      "section": "Section 4",
+      "page": 1
+    },
+    "should_abstain": false
+  },
+  {
+    "id": "RAG-Q26",
+    "question": "Does Orion Specialty cover nuclear waste disposal and radioactive material decontamination?",
+    "target_carrier": "Orion Specialty",
+    "expected_answer_keywords": [
+      "nuclear waste",
+      "radioactive",
+      "excluded",
+      "hard exclusion"
+    ],
+    "expected_citation": {
+      "carrier": "Orion Specialty",
+      "section": "Section 3",
+      "page": 1
+    },
+    "should_abstain": false
+  },
+  {
+    "id": "RAG-Q27",
+    "question": "What underlying attachment point is required for excess casualty policies with Orion Specialty?",
+    "target_carrier": "Orion Specialty",
+    "expected_answer_keywords": [
+      "$1,000,000",
+      "1M",
+      "underlying attachment"
+    ],
+    "expected_citation": {
+      "carrier": "Orion Specialty",
+      "section": "Section 4",
+      "page": 1
+    },
+    "should_abstain": false
+  },
+  {
+    "id": "RAG-Q28",
+    "question": "Which of our carrier partners writes commercial aviation hull coverage for private corporate jets?",
+    "target_carrier": "None",
+    "expected_answer_keywords": [
+      "Insufficient evidence in the available carrier appetite guides."
+    ],
+    "expected_citation": null,
+    "should_abstain": true
+  },
+  {
+    "id": "RAG-Q29",
+    "question": "What are the deductible terms for offshore deep-sea saturation diving contractors?",
+    "target_carrier": "None",
+    "expected_answer_keywords": [
+      "Insufficient evidence in the available carrier appetite guides."
+    ],
+    "expected_citation": null,
+    "should_abstain": true
+  },
+  {
+    "id": "RAG-Q30",
+    "question": "Can we bind commercial satellite launch indemnity and orbit collision coverage?",
+    "target_carrier": "None",
+    "expected_answer_keywords": [
+      "Insufficient evidence in the available carrier appetite guides."
+    ],
+    "expected_citation": null,
+    "should_abstain": true
+  }
+]

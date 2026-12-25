@@ -1,0 +1,93 @@
+{
+  "recorded_at": "2026-12-06T17:07:26.765Z",
+  "base_url": "http://127.0.0.1:3000",
+  "video_file": "C:\\Users\\Admin\\Desktop\\New folder\\insureiq\\documentation\\walkthrough\\videos\\InsureIQ-Full-Platform-Session.webm",
+  "video_size_bytes": 18175298,
+  "screenshots_count": 16,
+  "console_errors_count": 0,
+  "page_errors_count": 0,
+  "console_errors": [],
+  "page_errors": [],
+  "steps": [
+    {
+      "step": "Login Screen (Mickey Mouse Welcome)",
+      "url": "http://127.0.0.1:3000/login",
+      "screenshot": "01-login-mickey.png"
+    },
+    {
+      "step": "Unified Overview Dashboard (Dark Theme)",
+      "url": "http://127.0.0.1:3000/dashboard",
+      "screenshot": "02-dashboard-dark.png"
+    },
+    {
+      "step": "Submission Management (Sinbad & Marina)",
+      "url": "http://127.0.0.1:3000/submissions",
+      "screenshot": "03-submissions-sinbad.png"
+    },
+    {
+      "step": "3-Panel Document Processing & Evidence Highlighting (Tom & Jerry)",
+      "url": "http://127.0.0.1:3000/documents/processing",
+      "screenshot": "04-document-processing-3panel.png"
+    },
+    {
+      "step": "Quality Control Queue (Jackie Chan & Uncle)",
+      "url": "http://127.0.0.1:3000/quality-control",
+      "screenshot": "05-quality-control-jackie.png"
+    },
+    {
+      "step": "Exception Management (Jade Chan)",
+      "url": "http://127.0.0.1:3000/exceptions",
+      "screenshot": "06-exceptions-jade.png"
+    },
+    {
+      "step": "Underwriting Workspace (Iron Man & Marvel Panel)",
+      "url": "http://127.0.0.1:3000/underwriting",
+      "screenshot": "07-underwriting-marvel.png"
+    },
+    {
+      "step": "Human-Only Approval Centre (Captain America)",
+      "url": "http://127.0.0.1:3000/approvals",
+      "screenshot": "08-approvals-captain-america.png"
+    },
+    {
+      "step": "AI Agent Command Centre & Live Execution (Ben 10 & Omnitrix)",
+      "url": "http://127.0.0.1:3000/ai-agents",
+      "screenshot": "09-ai-agents-ben10.png"
+    },
+    {
+      "step": "InsureIQ AI Assistant Evidence-Grounded RAG (Genie & Carpet)",
+      "url": "http://127.0.0.1:3000/assistant",
+      "screenshot": "10-assistant-genie-rag.png"
+    },
+    {
+      "step": "Enterprise Analytics & Reports (Pink Panther)",
+      "url": "http://127.0.0.1:3000/analytics",
+      "screenshot": "11-analytics-pink-panther.png"
+    },
+    {
+      "step": "Gamification & Quality Academy (Pikachu & Eevee)",
+      "url": "http://127.0.0.1:3000/gamification",
+      "screenshot": "12-gamification-pokemon.png"
+    },
+    {
+      "step": "Character Registry Gallery (331 Animated Characters / 9 Franchises)",
+      "url": "http://127.0.0.1:3000/characters",
+      "screenshot": "13-character-gallery-331.png"
+    },
+    {
+      "step": "Tom Cat Animated Character State Previewer",
+      "url": "http://127.0.0.1:3000/characters",
+      "screenshot": "13b-tom-cat-animated-preview.png"
+    },
+    {
+      "step": "12 Chinese Zodiac Talismans Artifact Catalogue",
+      "url": "http://127.0.0.1:3000/characters",
+      "screenshot": "14-talismans-catalogue.png"
+    },
+    {
+      "step": "Immutable Audit Trail (Light Theme)",
+      "url": "http://127.0.0.1:3000/audit",
+      "screenshot": "15-audit-trail-light.png"
+    }
+  ]
+}

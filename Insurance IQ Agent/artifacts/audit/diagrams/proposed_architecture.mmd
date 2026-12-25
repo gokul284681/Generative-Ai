@@ -1,0 +1,52 @@
+graph TD
+    subgraph ClientLayer ["Client Layer (React 18 / TypeScript SPA)"]
+        CDN["Enterprise CDN / Edge Cache"]
+        ReactApp["InsureIQ Web Application (10 Modular Views)"]
+    end
+
+    subgraph IngressSecurity ["API Gateway & Security Ingress"]
+        WAF["Web Application Firewall & Rate Limiter"]
+        APIGateway["Kong / Nginx Ingress Controller"]
+    end
+
+    subgraph ServiceCluster ["Containerized Application Cluster"]
+        FastAPI_Nodes["FastAPI Stateless App Nodes (Auto-Scaling)"]
+        WorkerNodes["Async Batch Document Workers (Celery / RQ)"]
+    end
+
+    subgraph DomainKernel ["Domain & Verification Services"]
+        AnalyticsKernel["Deterministic Analytics Engine (Decimal BR-01)"]
+        ValidationKernel["Accounting & Fact Registry Engine (BR-06)"]
+        VerificationKernel["Grounded Summary Verifier"]
+    end
+
+    subgraph AIInfrastructure ["Enterprise GenAI & Retrieval Cluster"]
+        LocalLLMCluster["Self-Hosted vLLM / Ollama GPU Cluster"]
+        VectorDB["PostgreSQL pgvector / Dedicated Vector Nodes"]
+        HybridEngine["Hybrid Search Service (BM25 + Dense + RRF)"]
+        CentralGateway["LLMGateway with Token Accounting & Budgets"]
+    end
+
+    subgraph PersistenceTier ["Enterprise Cloud Persistence"]
+        Postgres[(Managed PostgreSQL 16 - Multi-AZ)]
+        ObjectStore["Cloud Object Storage (S3 / GCS - Encrypted SSE)"]
+        AuditLedger["Immutable Append-Only Audit Ledger (SHA-256)"]
+        RedisCache["Redis Cluster (Sessions & Rate Limiting)"]
+    end
+
+    ClientLayer --> WAF
+    WAF --> APIGateway
+    APIGateway --> FastAPI_Nodes
+
+    FastAPI_Nodes --> DomainKernel
+    FastAPI_Nodes --> CentralGateway
+    FastAPI_Nodes --> WorkerNodes
+
+    WorkerNodes --> ObjectStore
+    CentralGateway --> LocalLLMCluster
+    CentralGateway --> HybridEngine
+    HybridEngine --> VectorDB
+
+    FastAPI_Nodes --> Postgres
+    FastAPI_Nodes --> AuditLedger
+    FastAPI_Nodes --> RedisCache

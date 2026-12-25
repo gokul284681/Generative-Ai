@@ -1,0 +1,737 @@
+{
+  "version": "1.0.0",
+  "configurable": true,
+  "screens": [
+    {
+      "screen_id": "login",
+      "route": "/login",
+      "title": "Login",
+      "franchise": "Mickey Mouse and Friends",
+      "primary_characters": [
+        "Mickey Mouse"
+      ],
+      "placement": "onboarding_hero",
+      "accent": "#2563eb"
+    },
+    {
+      "screen_id": "welcome",
+      "route": "/dashboard?welcome=1",
+      "title": "Welcome",
+      "franchise": "Mickey Mouse and Friends",
+      "primary_characters": [
+        "Mickey Mouse",
+        "Minnie Mouse"
+      ],
+      "placement": "floating_companion",
+      "accent": "#2563eb"
+    },
+    {
+      "screen_id": "dashboard",
+      "route": "/dashboard",
+      "title": "Overview Dashboard",
+      "franchise": "Mickey Mouse and Friends",
+      "primary_characters": [
+        "Mickey Mouse"
+      ],
+      "placement": "floating_companion",
+      "accent": "#2563eb"
+    },
+    {
+      "screen_id": "notifications",
+      "route": "/communications",
+      "title": "Notifications & Communications",
+      "franchise": "Mickey Mouse and Friends",
+      "primary_characters": [
+        "Donald Duck"
+      ],
+      "placement": "notification_drawer",
+      "accent": "#0284c7"
+    },
+    {
+      "screen_id": "profile",
+      "route": "/profile",
+      "title": "User Profile",
+      "franchise": "Mickey Mouse and Friends",
+      "primary_characters": [
+        "Minnie Mouse"
+      ],
+      "placement": "header_companion",
+      "accent": "#db2777"
+    },
+    {
+      "screen_id": "submissions",
+      "route": "/submissions",
+      "title": "Submission Management",
+      "franchise": "Sinbad: Legend of the Seven Seas",
+      "primary_characters": [
+        "Sinbad"
+      ],
+      "placement": "journey_header",
+      "accent": "#0ea5e9"
+    },
+    {
+      "screen_id": "submissions_create",
+      "route": "/submissions/create",
+      "title": "Create Submission",
+      "franchise": "Sinbad: Legend of the Seven Seas",
+      "primary_characters": [
+        "Sinbad"
+      ],
+      "placement": "wizard_guide",
+      "accent": "#0ea5e9"
+    },
+    {
+      "screen_id": "submission_journey",
+      "route": "/submissions",
+      "title": "Submission Journey",
+      "franchise": "Sinbad: Legend of the Seven Seas",
+      "primary_characters": [
+        "Sinbad",
+        "Marina"
+      ],
+      "placement": "milestone_rail",
+      "accent": "#0ea5e9"
+    },
+    {
+      "screen_id": "broker_info",
+      "route": "/submissions/create?step=broker",
+      "title": "Broker Information",
+      "franchise": "Mickey Mouse and Friends",
+      "primary_characters": [
+        "Goofy"
+      ],
+      "placement": "form_helper",
+      "accent": "#2563eb"
+    },
+    {
+      "screen_id": "insured_info",
+      "route": "/submissions/create?step=insured",
+      "title": "Insured Information",
+      "franchise": "Mickey Mouse and Friends",
+      "primary_characters": [
+        "Mickey Mouse"
+      ],
+      "placement": "form_helper",
+      "accent": "#2563eb"
+    },
+    {
+      "screen_id": "document_intake",
+      "route": "/documents/intake",
+      "title": "Document Intake",
+      "franchise": "Tom & Jerry",
+      "primary_characters": [
+        "Tom Cat",
+        "Jerry Mouse"
+      ],
+      "placement": "upload_assistant",
+      "accent": "#f59e0b"
+    },
+    {
+      "screen_id": "individual_upload",
+      "route": "/documents/intake?mode=single",
+      "title": "Individual Upload",
+      "franchise": "Tom & Jerry",
+      "primary_characters": [
+        "Jerry Mouse"
+      ],
+      "placement": "upload_assistant",
+      "accent": "#f59e0b"
+    },
+    {
+      "screen_id": "batch_upload",
+      "route": "/documents/batch",
+      "title": "Batch Upload",
+      "franchise": "Tom & Jerry",
+      "primary_characters": [
+        "Tom Cat"
+      ],
+      "placement": "upload_assistant",
+      "accent": "#f59e0b"
+    },
+    {
+      "screen_id": "document_classification",
+      "route": "/documents/classification",
+      "title": "Document Classification",
+      "franchise": "Tom & Jerry",
+      "primary_characters": [
+        "Tom Cat",
+        "Jerry Mouse"
+      ],
+      "placement": "side_assistant",
+      "accent": "#f59e0b"
+    },
+    {
+      "screen_id": "ocr",
+      "route": "/documents/processing?tab=ocr",
+      "title": "OCR",
+      "franchise": "Tom & Jerry",
+      "primary_characters": [
+        "Jerry Mouse"
+      ],
+      "placement": "side_assistant",
+      "accent": "#f59e0b"
+    },
+    {
+      "screen_id": "data_extraction",
+      "route": "/documents/extraction",
+      "title": "Data Extraction",
+      "franchise": "Tom & Jerry",
+      "primary_characters": [
+        "Jerry Mouse"
+      ],
+      "placement": "side_assistant",
+      "accent": "#f59e0b"
+    },
+    {
+      "screen_id": "document_verification",
+      "route": "/documents/processing",
+      "title": "Document Processing & Verification",
+      "franchise": "Tom & Jerry",
+      "primary_characters": [
+        "Tom Cat"
+      ],
+      "placement": "side_assistant",
+      "accent": "#f59e0b"
+    },
+    {
+      "screen_id": "duplicate_detection",
+      "route": "/documents/processing?tab=duplicates",
+      "title": "Duplicate Detection",
+      "franchise": "Tom & Jerry",
+      "primary_characters": [
+        "Tom Cat",
+        "Jerry Mouse"
+      ],
+      "placement": "side_assistant",
+      "accent": "#f59e0b"
+    },
+    {
+      "screen_id": "repository",
+      "route": "/repository",
+      "title": "Document Repository",
+      "franchise": "Tom & Jerry",
+      "primary_characters": [
+        "Spike Bulldog",
+        "Tyke Bulldog"
+      ],
+      "placement": "vault_guardian",
+      "accent": "#b45309"
+    },
+    {
+      "screen_id": "quality_control",
+      "route": "/quality-control",
+      "title": "Quality Control",
+      "franchise": "Jackie Chan Adventures",
+      "primary_characters": [
+        "Jackie Chan"
+      ],
+      "placement": "investigation_assistant",
+      "accent": "#dc2626"
+    },
+    {
+      "screen_id": "exceptions",
+      "route": "/exceptions",
+      "title": "Exception Management",
+      "franchise": "Jackie Chan Adventures",
+      "primary_characters": [
+        "Jade Chan"
+      ],
+      "placement": "investigation_assistant",
+      "accent": "#dc2626"
+    },
+    {
+      "screen_id": "investigation",
+      "route": "/quality-control?tab=investigation",
+      "title": "Investigation",
+      "franchise": "Jackie Chan Adventures",
+      "primary_characters": [
+        "Jackie Chan",
+        "Jade Chan"
+      ],
+      "placement": "investigation_assistant",
+      "accent": "#dc2626"
+    },
+    {
+      "screen_id": "evidence_verification",
+      "route": "/quality-control?tab=evidence",
+      "title": "Evidence Verification",
+      "franchise": "Jackie Chan Adventures",
+      "primary_characters": [
+        "Uncle"
+      ],
+      "placement": "compliance_panel",
+      "accent": "#b91c1c"
+    },
+    {
+      "screen_id": "audit_investigation",
+      "route": "/audit?mode=investigation",
+      "title": "Audit Investigation",
+      "franchise": "Jackie Chan Adventures",
+      "primary_characters": [
+        "Captain Black"
+      ],
+      "placement": "investigation_assistant",
+      "accent": "#991b1b"
+    },
+    {
+      "screen_id": "underwriting",
+      "route": "/underwriting",
+      "title": "Underwriting Workspace",
+      "franchise": "Marvel",
+      "primary_characters": [
+        "Iron Man"
+      ],
+      "placement": "intelligence_panel",
+      "accent": "#4f46e5"
+    },
+    {
+      "screen_id": "risk_assessment",
+      "route": "/underwriting?tab=risk",
+      "title": "Risk Assessment",
+      "franchise": "Marvel",
+      "primary_characters": [
+        "Doctor Strange"
+      ],
+      "placement": "intelligence_panel",
+      "accent": "#7c3aed"
+    },
+    {
+      "screen_id": "risk_intelligence",
+      "route": "/underwriting?tab=intelligence",
+      "title": "Risk Intelligence",
+      "franchise": "Marvel",
+      "primary_characters": [
+        "Black Panther"
+      ],
+      "placement": "intelligence_panel",
+      "accent": "#6366f1"
+    },
+    {
+      "screen_id": "submission_review",
+      "route": "/approvals",
+      "title": "Approval Centre & Submission Review",
+      "franchise": "Marvel",
+      "primary_characters": [
+        "Captain America"
+      ],
+      "placement": "governance_panel",
+      "accent": "#1d4ed8"
+    },
+    {
+      "screen_id": "evidence_exploration",
+      "route": "/underwriting?tab=evidence",
+      "title": "Evidence Exploration",
+      "franchise": "Marvel",
+      "primary_characters": [
+        "Spider-Man"
+      ],
+      "placement": "intelligence_panel",
+      "accent": "#e11d48"
+    },
+    {
+      "screen_id": "complex_risk_analysis",
+      "route": "/underwriting?tab=exposure",
+      "title": "Complex Risk Analysis",
+      "franchise": "Marvel",
+      "primary_characters": [
+        "Hulk"
+      ],
+      "placement": "intelligence_panel",
+      "accent": "#16a34a"
+    },
+    {
+      "screen_id": "executive_insights",
+      "route": "/underwriting?tab=executive",
+      "title": "Executive Insights",
+      "franchise": "Marvel",
+      "primary_characters": [
+        "Thor"
+      ],
+      "placement": "intelligence_panel",
+      "accent": "#0284c7"
+    },
+    {
+      "screen_id": "ai_agents",
+      "route": "/ai-agents",
+      "title": "AI Agent Command Centre",
+      "franchise": "Ben 10",
+      "primary_characters": [
+        "Ben Tennyson"
+      ],
+      "placement": "central_intelligence",
+      "accent": "#10b981"
+    },
+    {
+      "screen_id": "agent_orchestration",
+      "route": "/ai-agents?tab=orchestration",
+      "title": "Agent Orchestration",
+      "franchise": "Ben 10",
+      "primary_characters": [
+        "Ben Tennyson"
+      ],
+      "placement": "central_intelligence",
+      "accent": "#10b981"
+    },
+    {
+      "screen_id": "agent_configuration",
+      "route": "/ai-agents?tab=config",
+      "title": "Agent Configuration",
+      "franchise": "Ben 10",
+      "primary_characters": [
+        "Gwen Tennyson"
+      ],
+      "placement": "central_intelligence",
+      "accent": "#ec4899"
+    },
+    {
+      "screen_id": "workflows",
+      "route": "/workflows",
+      "title": "Workflow Designer",
+      "franchise": "Ben 10",
+      "primary_characters": [
+        "Kevin Levin"
+      ],
+      "placement": "workflow_canvas",
+      "accent": "#10b981"
+    },
+    {
+      "screen_id": "agent_monitoring",
+      "route": "/ai-agents?tab=monitoring",
+      "title": "Agent Monitoring",
+      "franchise": "Ben 10",
+      "primary_characters": [
+        "Grandpa Max"
+      ],
+      "placement": "telemetry_bar",
+      "accent": "#059669"
+    },
+    {
+      "screen_id": "agent_execution",
+      "route": "/ai-agents?tab=execution",
+      "title": "Agent Execution",
+      "franchise": "Ben 10",
+      "primary_characters": [
+        "Heatblast",
+        "Grey Matter",
+        "XLR8",
+        "Upgrade",
+        "Brainstorm",
+        "Clockwork"
+      ],
+      "placement": "agent_cards",
+      "accent": "#10b981"
+    },
+    {
+      "screen_id": "assistant",
+      "route": "/assistant",
+      "title": "InsureIQ AI Assistant",
+      "franchise": "Aladdin",
+      "primary_characters": [
+        "Genie"
+      ],
+      "placement": "conversational_companion",
+      "accent": "#06b6d4"
+    },
+    {
+      "screen_id": "rag_search",
+      "route": "/assistant?tab=rag",
+      "title": "RAG Search",
+      "franchise": "Aladdin",
+      "primary_characters": [
+        "Genie"
+      ],
+      "placement": "conversational_companion",
+      "accent": "#06b6d4"
+    },
+    {
+      "screen_id": "evidence_retrieval",
+      "route": "/assistant?tab=evidence",
+      "title": "Evidence Retrieval",
+      "franchise": "Aladdin",
+      "primary_characters": [
+        "Carpet"
+      ],
+      "placement": "evidence_tray",
+      "accent": "#8b5cf6"
+    },
+    {
+      "screen_id": "ai_explanations",
+      "route": "/assistant?tab=explain",
+      "title": "AI Explanations",
+      "franchise": "Aladdin",
+      "primary_characters": [
+        "Aladdin"
+      ],
+      "placement": "conversational_companion",
+      "accent": "#0ea5e9"
+    },
+    {
+      "screen_id": "knowledge_governance",
+      "route": "/assistant?tab=governance",
+      "title": "Knowledge Governance",
+      "franchise": "Aladdin",
+      "primary_characters": [
+        "Princess Jasmine"
+      ],
+      "placement": "governance_header",
+      "accent": "#14b8a6"
+    },
+    {
+      "screen_id": "analytics",
+      "route": "/analytics",
+      "title": "Analytics & Reports",
+      "franchise": "Pink Panther",
+      "primary_characters": [
+        "Pink Panther"
+      ],
+      "placement": "insight_companion",
+      "accent": "#f43f5e"
+    },
+    {
+      "screen_id": "kpi_dashboard",
+      "route": "/analytics?tab=kpi",
+      "title": "KPI Dashboard",
+      "franchise": "Pink Panther",
+      "primary_characters": [
+        "Pink Panther"
+      ],
+      "placement": "insight_companion",
+      "accent": "#f43f5e"
+    },
+    {
+      "screen_id": "management_reports",
+      "route": "/analytics?tab=reports",
+      "title": "Management Reports",
+      "franchise": "Pink Panther",
+      "primary_characters": [
+        "Pink Panther",
+        "The Inspector"
+      ],
+      "placement": "insight_companion",
+      "accent": "#f43f5e"
+    },
+    {
+      "screen_id": "gamification",
+      "route": "/gamification",
+      "title": "Gamification & Learning",
+      "franchise": "Pokémon",
+      "primary_characters": [
+        "Pikachu"
+      ],
+      "placement": "collection_stage",
+      "accent": "#eab308"
+    },
+    {
+      "screen_id": "learning_missions",
+      "route": "/gamification?tab=missions",
+      "title": "Learning Missions",
+      "franchise": "Pokémon",
+      "primary_characters": [
+        "Eevee"
+      ],
+      "placement": "collection_stage",
+      "accent": "#eab308"
+    },
+    {
+      "screen_id": "achievements",
+      "route": "/gamification?tab=achievements",
+      "title": "Achievements",
+      "franchise": "Pokémon",
+      "primary_characters": [
+        "Charizard"
+      ],
+      "placement": "collection_stage",
+      "accent": "#f97316"
+    },
+    {
+      "screen_id": "training",
+      "route": "/gamification?tab=training",
+      "title": "Beginner & Interactive Training",
+      "franchise": "Pokémon",
+      "primary_characters": [
+        "Bulbasaur",
+        "Squirtle"
+      ],
+      "placement": "collection_stage",
+      "accent": "#22c55e"
+    },
+    {
+      "screen_id": "team_collaboration",
+      "route": "/gamification?tab=team",
+      "title": "Team Collaboration",
+      "franchise": "Pokémon",
+      "primary_characters": [
+        "Lucario"
+      ],
+      "placement": "collection_stage",
+      "accent": "#3b82f6"
+    },
+    {
+      "screen_id": "workflow_tracking",
+      "route": "/workflows?tab=tracking",
+      "title": "Workflow Tracking",
+      "franchise": "Sinbad: Legend of the Seven Seas",
+      "primary_characters": [
+        "Marina"
+      ],
+      "placement": "milestone_rail",
+      "accent": "#0ea5e9"
+    },
+    {
+      "screen_id": "sla_monitoring",
+      "route": "/workflows?tab=sla",
+      "title": "SLA Monitoring",
+      "franchise": "Sinbad: Legend of the Seven Seas",
+      "primary_characters": [
+        "Proteus"
+      ],
+      "placement": "milestone_rail",
+      "accent": "#0284c7"
+    },
+    {
+      "screen_id": "administration",
+      "route": "/administration",
+      "title": "Administration",
+      "franchise": "Mickey Mouse and Friends",
+      "primary_characters": [
+        "Mickey Mouse"
+      ],
+      "placement": "floating_companion",
+      "accent": "#475569"
+    },
+    {
+      "screen_id": "audit",
+      "route": "/audit",
+      "title": "Audit Trail",
+      "franchise": "Jackie Chan Adventures",
+      "primary_characters": [
+        "Uncle"
+      ],
+      "placement": "compliance_panel",
+      "accent": "#991b1b"
+    },
+    {
+      "screen_id": "help_centre",
+      "route": "/profile?tab=help",
+      "title": "Help Centre",
+      "franchise": "Mickey Mouse and Friends",
+      "primary_characters": [
+        "Goofy"
+      ],
+      "placement": "floating_companion",
+      "accent": "#2563eb"
+    },
+    {
+      "screen_id": "characters",
+      "route": "/characters",
+      "title": "Character Gallery",
+      "franchise": "Ben 10",
+      "primary_characters": [
+        "Ben Tennyson",
+        "Tom Cat",
+        "Jackie Chan",
+        "Mickey Mouse"
+      ],
+      "placement": "gallery_stage",
+      "accent": "#6366f1"
+    }
+  ],
+  "events": [
+    {
+      "event": "user_logged_in",
+      "character": "Mickey Mouse",
+      "state": "welcome",
+      "message": "Welcome to InsureIQ! Your workspace and priority submissions are ready."
+    },
+    {
+      "event": "document_uploaded",
+      "character": "Jerry Mouse",
+      "state": "discovering",
+      "message": "Document received and queued for intelligent intake inspection."
+    },
+    {
+      "event": "batch_upload_started",
+      "character": "Tom Cat",
+      "state": "processing",
+      "message": "Monitoring batch upload archive and verifying file integrity."
+    },
+    {
+      "event": "classification_started",
+      "character": "Tom Cat",
+      "state": "searching",
+      "message": "Scanning document layout to classify ACORD forms, loss runs, and SOVs."
+    },
+    {
+      "event": "extraction_completed",
+      "character": "Jerry Mouse",
+      "state": "celebration",
+      "message": "Field extraction completed with source bounding boxes linked."
+    },
+    {
+      "event": "validation_failed",
+      "character": "Tom Cat",
+      "state": "warning",
+      "message": "Discrepancy or missing required commercial field detected."
+    },
+    {
+      "event": "qc_exception_detected",
+      "character": "Jackie Chan",
+      "state": "searching",
+      "message": "Investigating extracted value mismatch against source document evidence."
+    },
+    {
+      "event": "evidence_verified",
+      "character": "Uncle",
+      "state": "success",
+      "message": "One more thing—evidence verified and logged to the compliance trail."
+    },
+    {
+      "event": "agent_activated",
+      "character": "Ben Tennyson",
+      "state": "processing",
+      "message": "Activating specialized Omnitrix AI agent for autonomous pipeline execution."
+    },
+    {
+      "event": "agent_configured",
+      "character": "Gwen Tennyson",
+      "state": "assistance",
+      "message": "Agent thresholds, model routing, and governance policies updated."
+    },
+    {
+      "event": "workflow_integration_started",
+      "character": "Kevin Levin",
+      "state": "processing",
+      "message": "Connecting pipeline nodes and synchronizing orchestration state."
+    },
+    {
+      "event": "risk_analysis_started",
+      "character": "Iron Man",
+      "state": "thinking",
+      "message": "Synthesizing loss history, TIV exposure, and underwriting signals for human review."
+    },
+    {
+      "event": "ai_question_submitted",
+      "character": "Genie",
+      "state": "thinking",
+      "message": "Searching indexed submission documents to assemble an evidence-grounded answer."
+    },
+    {
+      "event": "evidence_retrieved",
+      "character": "Carpet",
+      "state": "discovering",
+      "message": "Retrieved supporting source passages and page citations."
+    },
+    {
+      "event": "learning_mission_completed",
+      "character": "Pikachu",
+      "state": "celebration",
+      "message": "Quality learning mission completed! Accuracy XP awarded."
+    },
+    {
+      "event": "submission_milestone_reached",
+      "character": "Sinbad",
+      "state": "celebration",
+      "message": "Submission charted cleanly past its SLA milestone."
+    }
+  ]
+}

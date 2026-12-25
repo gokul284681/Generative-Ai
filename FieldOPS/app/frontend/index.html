@@ -1,0 +1,554 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FieldOps AI — Forward Deployed Engineering & Agentic AI Platform</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <header class="navbar">
+    <div class="brand">
+      <div class="brand-logo">F</div>
+      <div>
+        <div class="brand-title">FieldOps AI</div>
+        <div style="font-size: 0.7rem; color: var(--text-dim); font-weight: 500;">Forward Deployed Engineering Platform</div>
+      </div>
+      <span class="brand-badge">Flagship</span>
+    </div>
+
+    <div class="nav-status">
+      <div class="status-pill">
+        <span class="status-dot"></span>
+        <span>Environment: <strong>Local Dev</strong></span>
+      </div>
+      <div class="status-pill">
+        <span>Engine: <strong style="color: var(--accent-cyan);">Deterministic Reasoner</strong></span>
+      </div>
+      <div class="status-pill">
+        <span>Gate: <strong style="color: var(--accent-emerald);">Human-in-the-Loop Active</strong></span>
+      </div>
+      <button class="btn btn-secondary" onclick="downloadDossier()" style="padding: 4px 10px; font-size: 0.75rem;">
+        Export Dossier
+      </button>
+    </div>
+  </header>
+
+  <!-- Top KPI Cards -->
+  <section class="kpi-strip">
+    <div class="kpi-card">
+      <div class="kpi-label">Cycle Time Reduction</div>
+      <div class="kpi-value" id="kpi-reduction">96.7%</div>
+      <div class="kpi-sub">45 mins &rarr; 1.5 mins per doc</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Indexed Documents</div>
+      <div class="kpi-value" id="stat-docs">0</div>
+      <div class="kpi-sub">Multi-modal PDF, CSV, JSON</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Human Approval Queue</div>
+      <div class="kpi-value" id="stat-reviews" style="color: var(--accent-rose);">0</div>
+      <div class="kpi-sub">High-value & low-confidence tasks</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Total Measured AI Cost</div>
+      <div class="kpi-value" id="stat-cost">$0.0000</div>
+      <div class="kpi-sub">Exact provider & versioned ledger</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Tokens Accounted</div>
+      <div class="kpi-value" id="stat-tokens">0</div>
+      <div class="kpi-sub">Inbound, reasoning & cached</div>
+    </div>
+  </section>
+
+  <!-- Navigation Tabs -->
+  <nav class="tabs-container">
+    <div class="nav-tabs">
+      <button class="tab-btn active" data-tab="discovery">Problem Discovery</button>
+      <button class="tab-btn" data-tab="workflow">Workflow Studio</button>
+      <button class="tab-btn" data-tab="architecture">Solution Architecture</button>
+      <button class="tab-btn" data-tab="data">Data Intelligence</button>
+      <button class="tab-btn" data-tab="rag">Hybrid RAG</button>
+      <button class="tab-btn" data-tab="agent">Agentic Engine</button>
+      <button class="tab-btn" data-tab="reviews">
+        Approval Gates <span class="badge-counter" id="badge-reviews">0</span>
+      </button>
+      <button class="tab-btn" data-tab="integration">Mock ERP</button>
+      <button class="tab-btn" data-tab="diagnostics">Diagnostics & RCA</button>
+      <button class="tab-btn" data-tab="evaluations">AI Evaluations</button>
+      <button class="tab-btn" data-tab="telemetry">Cost Observability</button>
+      <button class="tab-btn" data-tab="acceptance">Customer Acceptance</button>
+    </div>
+  </nav>
+
+  <!-- Main Workspace -->
+  <main class="main-content">
+
+    <!-- 1. Problem Discovery Panel -->
+    <div class="tab-panel active" id="panel-discovery">
+      <div class="panel-grid">
+        <div class="card" style="grid-column: span 7;">
+          <div class="card-header">
+            <div>
+              <div class="card-title" id="prob-title">Loading Problem Statement...</div>
+              <div class="card-subtitle">Domain: <span id="prob-domain">Operations</span> | Status: <span id="prob-status" style="color: var(--accent-cyan); font-weight: 600;">ACTIVE</span></div>
+            </div>
+          </div>
+          <div style="font-size: 0.9rem; color: var(--text-muted); margin-bottom: 1rem;" id="prob-desc"></div>
+          
+          <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-bottom: 1.25rem;">
+            <div style="background: rgba(255,255,255,0.02); padding: 10px; border-radius: 8px; border: 1px solid var(--border-color);">
+              <div style="font-size: 0.75rem; color: var(--text-dim); font-weight: 700; text-transform: uppercase;">Business Impact</div>
+              <div style="font-size: 0.85rem; color: #fca5a5; margin-top: 4px;" id="prob-impact"></div>
+            </div>
+            <div style="background: rgba(255,255,255,0.02); padding: 10px; border-radius: 8px; border: 1px solid var(--border-color);">
+              <div style="font-size: 0.75rem; color: var(--text-dim); font-weight: 700; text-transform: uppercase;">Technical Constraints</div>
+              <div style="font-size: 0.85rem; color: var(--accent-cyan); margin-top: 4px;" id="prob-constraints"></div>
+            </div>
+            <div style="background: rgba(255,255,255,0.02); padding: 10px; border-radius: 8px; border: 1px solid var(--border-color);">
+              <div style="font-size: 0.75rem; color: var(--text-dim); font-weight: 700; text-transform: uppercase;">Success Criteria</div>
+              <div style="font-size: 0.85rem; color: var(--accent-emerald); margin-top: 4px;" id="prob-criteria"></div>
+            </div>
+            <div style="background: rgba(255,255,255,0.02); padding: 10px; border-radius: 8px; border: 1px solid var(--border-color);">
+              <div style="font-size: 0.75rem; color: var(--text-dim); font-weight: 700; text-transform: uppercase;">Expected Outcomes</div>
+              <div style="font-size: 0.85rem; color: var(--accent-violet); margin-top: 4px;" id="prob-outcomes"></div>
+            </div>
+          </div>
+
+          <div class="card-header" style="margin-top: 1rem;">
+            <div class="card-title">Measurable Baseline vs Post-Deployment SLA</div>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Metric Name</th>
+                  <th>Current Baseline</th>
+                  <th>Target SLA</th>
+                  <th>Annual Cost Impact</th>
+                  <th>Observation</th>
+                </tr>
+              </thead>
+              <tbody id="baseline-tbody"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="card" style="grid-column: span 5;">
+          <div class="card-header">
+            <div class="card-title">Targeted Requirement Clarifications</div>
+            <div class="card-subtitle">AI-Driven Specification Gap Analysis</div>
+          </div>
+          <p style="font-size: 0.85rem; color: var(--text-muted); margin-bottom: 1rem;">
+            The agent identifies missing specifications across data volumes, ERP endpoints, and escalation thresholds.
+          </p>
+          <div id="clarif-container"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 2. Workflow Studio Panel -->
+    <div class="tab-panel" id="panel-workflow">
+      <div class="panel-grid">
+        <div class="card" style="grid-column: span 6;">
+          <div class="card-header">
+            <div>
+              <div class="card-title" style="color: #f43f5e;">AS-IS Manual Operations Workflow</div>
+              <div class="card-subtitle">Cycle: <strong id="as-is-cycle">45m</strong> | Touchpoints: <strong id="as-is-touch">6</strong> | Error Rate: <strong id="as-is-err">12.4%</strong></div>
+            </div>
+          </div>
+          <div class="mermaid-box" id="as-is-mermaid"></div>
+        </div>
+
+        <div class="card" style="grid-column: span 6;">
+          <div class="card-header">
+            <div>
+              <div class="card-title" style="color: var(--accent-emerald);">TO-BE FieldOps AI Automated Pipeline</div>
+              <div class="card-subtitle">Cycle: <strong id="to-be-cycle">1.5m</strong> | Touchpoints: <strong id="to-be-touch">1</strong> | Error Rate: <strong id="to-be-err">1.2%</strong></div>
+            </div>
+          </div>
+          <div class="mermaid-box" id="to-be-mermaid"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 3. Solution Architecture Panel -->
+    <div class="tab-panel" id="panel-architecture">
+      <div class="card-header">
+        <div class="card-title">Architectural Options Comparison & Trade-off Matrix</div>
+      </div>
+      <div class="panel-grid" id="arch-cards" style="margin-bottom: 1.5rem;"></div>
+
+      <div class="card">
+        <div class="card-header">
+          <div class="card-title">Architectural Decision Records (ADRs)</div>
+          <div class="card-subtitle">Traceable Engineering Governance</div>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>ADR ID</th>
+                <th>Title</th>
+                <th>Status</th>
+                <th>Governing Decision</th>
+              </tr>
+            </thead>
+            <tbody id="adr-tbody"></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <!-- 4. Data Intelligence Panel -->
+    <div class="tab-panel" id="panel-data">
+      <div class="panel-grid">
+        <div class="card" style="grid-column: span 4;">
+          <div class="card-header">
+            <div class="card-title">Ingest Operations Documents</div>
+          </div>
+          <form onsubmit="uploadDocument(event)">
+            <div style="margin-bottom: 1rem;">
+              <label style="font-size: 0.8rem; color: var(--text-muted); font-weight: 600;">Document Category:</label>
+              <select class="input-field" id="doc-type-select" style="margin-top: 4px;">
+                <option value="INVOICE">Commercial Invoice</option>
+                <option value="WAYBILL">Logistics Waybill</option>
+                <option value="CLAIM">Operations Claim</option>
+                <option value="COMPLIANCE">Compliance Certificate</option>
+              </select>
+            </div>
+            <div style="margin-bottom: 1.25rem;">
+              <label style="font-size: 0.8rem; color: var(--text-muted); font-weight: 600;">File (PDF, CSV, JSON, TXT, DOCX):</label>
+              <input type="file" class="input-field" id="doc-file-input" style="margin-top: 4px;" required>
+            </div>
+            <button type="submit" class="btn btn-primary" id="upload-btn" style="width: 100%;">
+              Upload & Ingest Document
+            </button>
+          </form>
+        </div>
+
+        <div class="card" style="grid-column: span 8;">
+          <div class="card-header">
+            <div class="card-title">Indexed Operations Vault</div>
+            <div class="card-subtitle">SHA-256 Checksummed & Semantic Embeddings Active</div>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Filename</th>
+                  <th>Type</th>
+                  <th>Size</th>
+                  <th>Status</th>
+                  <th>SHA-256 Hash</th>
+                  <th>Action</th>
+                </tr>
+              </thead>
+              <tbody id="docs-tbody"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 5. Hybrid RAG Panel -->
+    <div class="tab-panel" id="panel-rag">
+      <div class="card" style="margin-bottom: 1.5rem;">
+        <div class="card-header">
+          <div class="card-title">Hybrid Retrieval (BM25 + Dense Semantic RRF)</div>
+          <div class="card-subtitle">Evidence-Grounded Policy & Document Inspection</div>
+        </div>
+        <div style="display: flex; gap: 0.75rem;">
+          <input type="text" class="input-field" id="rag-query-input" placeholder="Ask questions across indexed documents (e.g. 'What are the payment terms for Apex Logistics?')..." value="What are the payment terms for Apex Logistics?">
+          <button class="btn btn-primary" onclick="runRAGQuery()">Search Evidence</button>
+        </div>
+      </div>
+
+      <div class="card" id="rag-result-box">
+        <p style="color: var(--text-dim); font-size: 0.9rem;">Submit a query above to inspect hybrid RRF ranking and citation sources.</p>
+      </div>
+    </div>
+
+    <!-- 6. Agentic Workflow Engine Panel -->
+    <div class="tab-panel" id="panel-agent">
+      <div class="card" style="margin-bottom: 1.5rem;">
+        <div class="card-header">
+          <div>
+            <div class="card-title">Agentic Workflow Controller</div>
+            <div class="card-subtitle">State Machine with Bounded Retries & Dynamic Tool Calling</div>
+          </div>
+        </div>
+        <div style="display: flex; gap: 0.75rem;">
+          <input type="text" class="input-field" id="agent-goal-input" value="Process and reconcile pending operations invoices and synchronize to ERP">
+          <button class="btn btn-primary" id="agent-run-btn" onclick="triggerAgent()">
+            Run Autonomous Agent
+          </button>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-header">
+          <div class="card-title">Real-Time State Transitions & Tool Execution Trace</div>
+        </div>
+        <div id="agent-steps-container">
+          <p style="color: var(--text-dim); font-size: 0.9rem;">Agent is idle. Click 'Run Autonomous Agent' to launch workflow.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- 7. Human Review Gates Panel -->
+    <div class="tab-panel" id="panel-reviews">
+      <div class="card-header">
+        <div>
+          <div class="card-title">Human Approval & Escalation Gates</div>
+          <div class="card-subtitle">Mandatory Review for High-Value Transactions (> $10k) and Low Confidence Extractions</div>
+        </div>
+      </div>
+      <div id="review-queue-container"></div>
+    </div>
+
+    <!-- 8. Mock ERP Panel -->
+    <div class="tab-panel" id="panel-integration">
+      <div class="panel-grid">
+        <div class="card" style="grid-column: span 8;">
+          <div class="card-header">
+            <div>
+              <div class="card-title">Enterprise Mock ERP Ledger</div>
+              <div class="card-subtitle">Synchronized Transactions Committed via REST OpenAPI 3.0</div>
+            </div>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>ERP Ref #</th>
+                  <th>Type</th>
+                  <th>Amount</th>
+                  <th>Ledger Status</th>
+                  <th>Committed Time</th>
+                </tr>
+              </thead>
+              <tbody id="erp-tbody"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="card" style="grid-column: span 4;">
+          <div class="card-header">
+            <div class="card-title">Fault Injection & Diagnostics</div>
+          </div>
+          <p style="font-size: 0.85rem; color: var(--text-muted); margin-bottom: 1rem;">
+            Test downstream reliability by simulating network timeouts, database lock failures, or schema contract violations.
+          </p>
+          <div style="display: flex; flex-direction: column; gap: 0.5rem;">
+            <button class="btn btn-secondary" onclick="setFailureSimulation(null)">Mode: Normal (HTTP 200)</button>
+            <button class="btn btn-secondary" onclick="setFailureSimulation('TIMEOUT')" style="color: #f59e0b;">Inject Timeout (HTTP 504)</button>
+            <button class="btn btn-secondary" onclick="setFailureSimulation('500_INTERNAL')" style="color: #f43f5e;">Inject Database Lock (HTTP 500)</button>
+            <button class="btn btn-secondary" onclick="setFailureSimulation('SCHEMA_MISMATCH')" style="color: #38bdf8;">Inject Schema Mismatch</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 9. Diagnostics & RCA Panel -->
+    <div class="tab-panel" id="panel-diagnostics">
+      <div class="card-header">
+        <div>
+          <div class="card-title">Engineering Diagnostics & Automated RCA Engine</div>
+          <div class="card-subtitle">Root Cause Analysis & Corrective Remediation Runbooks</div>
+        </div>
+      </div>
+      <div id="incidents-container"></div>
+    </div>
+
+    <!-- 10. AI Evaluations Panel -->
+    <div class="tab-panel" id="panel-evaluations">
+      <div class="panel-grid" style="margin-bottom: 1.5rem;">
+        <div class="card" style="grid-column: span 12;">
+          <div class="card-header">
+            <div>
+              <div class="card-title">AI Quality Evaluation & Benchmark Suite</div>
+              <div class="card-subtitle">Retrieval, Generation, Grounding & Adversarial Robustness</div>
+            </div>
+            <div style="display: flex; gap: 1rem; align-items: center;">
+              <div id="eval-gate-status"></div>
+              <button class="btn btn-primary" id="eval-run-btn" onclick="triggerBenchmark()">
+                Run Golden Evaluation Suite
+              </button>
+            </div>
+          </div>
+
+          <div style="display: grid; grid-template-columns: repeat(5, 1fr); gap: 1rem; margin-top: 1rem;">
+            <div style="background: rgba(255,255,255,0.03); padding: 12px; border-radius: 8px; text-align: center;">
+              <div style="font-size: 0.75rem; color: var(--text-muted);">Recall@K</div>
+              <div style="font-size: 1.5rem; font-weight: 700; color: #38bdf8;" id="eval-recall">0.0%</div>
+            </div>
+            <div style="background: rgba(255,255,255,0.03); padding: 12px; border-radius: 8px; text-align: center;">
+              <div style="font-size: 0.75rem; color: var(--text-muted);">Mean Reciprocal Rank</div>
+              <div style="font-size: 1.5rem; font-weight: 700; color: #10b981;" id="eval-mrr">0.000</div>
+            </div>
+            <div style="background: rgba(255,255,255,0.03); padding: 12px; border-radius: 8px; text-align: center;">
+              <div style="font-size: 0.75rem; color: var(--text-muted);">Faithfulness Score</div>
+              <div style="font-size: 1.5rem; font-weight: 700; color: #8b5cf6;" id="eval-faith">0.0%</div>
+            </div>
+            <div style="background: rgba(255,255,255,0.03); padding: 12px; border-radius: 8px; text-align: center;">
+              <div style="font-size: 0.75rem; color: var(--text-muted);">Citation Accuracy</div>
+              <div style="font-size: 1.5rem; font-weight: 700; color: #f59e0b;" id="eval-cite">0.0%</div>
+            </div>
+            <div style="background: rgba(255,255,255,0.03); padding: 12px; border-radius: 8px; text-align: center;">
+              <div style="font-size: 0.75rem; color: var(--text-muted);">p50 Latency</div>
+              <div style="font-size: 1.5rem; font-weight: 700; color: #fff;" id="eval-p50">0ms</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-header">
+          <div class="card-title">Test Sample Item Scorecard</div>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Test ID</th>
+                <th>Category</th>
+                <th>Query / Input</th>
+                <th>Expected Benchmark</th>
+                <th>Verdict</th>
+                <th>Latency</th>
+              </tr>
+            </thead>
+            <tbody id="eval-items-tbody"></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <!-- 11. Cost Observability Panel -->
+    <div class="tab-panel" id="panel-telemetry">
+      <div class="panel-grid" style="margin-bottom: 1.5rem;">
+        <div class="card" style="grid-column: span 12;">
+          <div class="card-header">
+            <div class="card-title">Token Accounting & AI Cost Ledger</div>
+            <div class="card-subtitle">Versioned Pricing Matrix (2026-Q1)</div>
+          </div>
+          <div style="display: grid; grid-template-columns: repeat(5, 1fr); gap: 1rem;">
+            <div>
+              <div class="kpi-label">Total Calls</div>
+              <div class="kpi-value" id="tel-total-calls">0</div>
+            </div>
+            <div>
+              <div class="kpi-label">Input Tokens</div>
+              <div class="kpi-value" id="tel-in-tokens">0</div>
+            </div>
+            <div>
+              <div class="kpi-label">Output Tokens</div>
+              <div class="kpi-value" id="tel-out-tokens">0</div>
+            </div>
+            <div>
+              <div class="kpi-label">Total Cost</div>
+              <div class="kpi-value" id="tel-cost" style="color: var(--accent-emerald);">$0.00</div>
+            </div>
+            <div>
+              <div class="kpi-label">Avg Duration</div>
+              <div class="kpi-value" id="tel-latency">0ms</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-header">
+          <div class="card-title">Recent Invocations Stream</div>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Workflow Stage</th>
+                <th>Model</th>
+                <th>Tokens (In / Out)</th>
+                <th>Cost (USD)</th>
+                <th>Latency</th>
+                <th>Accounting Status</th>
+              </tr>
+            </thead>
+            <tbody id="telemetry-tbody"></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <!-- 12. Customer Acceptance Panel -->
+    <div class="tab-panel" id="panel-acceptance">
+      <div class="panel-grid">
+        <div class="card" style="grid-column: span 6;">
+          <div class="card-header">
+            <div class="card-title">Executive Sign-Off & Acceptance Record</div>
+          </div>
+          <p style="font-size: 0.85rem; color: var(--text-muted); margin-bottom: 1.25rem;">
+            Customer stakeholder approval formalizing successful verification of baseline outcomes.
+          </p>
+          <div style="margin-bottom: 1rem;">
+            <label style="font-size: 0.8rem; color: var(--text-muted); font-weight: 600;">Signer Name:</label>
+            <input type="text" class="input-field" id="signer-name" value="Sarah Jenkins">
+          </div>
+          <div style="margin-bottom: 1rem;">
+            <label style="font-size: 0.8rem; color: var(--text-muted); font-weight: 600;">Signer Role / Title:</label>
+            <input type="text" class="input-field" id="signer-role" value="Director of Global Operations">
+          </div>
+          <div style="margin-bottom: 1rem;">
+            <label style="font-size: 0.8rem; color: var(--text-muted); font-weight: 600;">Customer Satisfaction Rating (1-5):</label>
+            <select class="input-field" id="signer-rating">
+              <option value="5">5 - Exceeded All Performance & Accuracy SLAs</option>
+              <option value="4">4 - Met Production Requirements</option>
+            </select>
+          </div>
+          <div style="margin-bottom: 1.25rem;">
+            <label style="font-size: 0.8rem; color: var(--text-muted); font-weight: 600;">Executive Feedback / Comments:</label>
+            <textarea class="input-field" id="signer-comments" rows="3">Approved for enterprise rollout. Cycle time reduced from 45 mins to 1.5 mins with zero ERP posting errors.</textarea>
+          </div>
+          <button class="btn btn-success" onclick="submitSignOff()" style="width: 100%;">
+            Submit Formal Acceptance Sign-Off
+          </button>
+        </div>
+
+        <div class="card" style="grid-column: span 6;">
+          <div class="card-header">
+            <div class="card-title">Deliverables & Technical Dossier</div>
+          </div>
+          <p style="font-size: 0.85rem; color: var(--text-muted); margin-bottom: 1rem;">
+            Download the comprehensive forward-deployed engineering dossier covering problem statement, AS-IS/TO-BE workflows, solution architecture, ADRs, and test results.
+          </p>
+          <div style="background: rgba(255,255,255,0.02); padding: 1rem; border-radius: 8px; border: 1px solid var(--border-color); margin-bottom: 1rem;">
+            <div style="font-weight: 600; font-size: 0.9rem; margin-bottom: 0.5rem;">Included Deliverables:</div>
+            <ul style="font-size: 0.85rem; color: var(--text-muted); padding-left: 1.25rem; line-height: 1.8;">
+              <li>Problem Statement & Clarification Matrix</li>
+              <li>AS-IS and TO-BE Mermaid Architecture Diagrams</li>
+              <li>Architecture Decision Records (ADR-001 through ADR-004)</li>
+              <li>Data Intelligence & Ingestion Specifications</li>
+              <li>AI Evaluation Benchmark Scorecards</li>
+              <li>Security Threat Model & Prompt Injection Defenses</li>
+              <li>Deployment Runbook & Docker Topology</li>
+            </ul>
+          </div>
+          <button class="btn btn-primary" onclick="downloadDossier()" style="width: 100%;">
+            View & Download Full Solution Dossier (Markdown)
+          </button>
+        </div>
+      </div>
+    </div>
+
+  </main>
+
+  <script src="/static/js/app.js"></script>
+</body>
+</html>

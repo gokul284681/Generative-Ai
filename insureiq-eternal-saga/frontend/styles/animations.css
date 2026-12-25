@@ -1,0 +1,77 @@
+/* INSUREIQ UI/UX Motion & Glassmorphism System (from Antigravity UI Kit + Eternal Saga theme sync) */
+:root {
+  --bg-primary: #060b19;
+  --accent-cyan: #00d4ff;
+  --accent-gold: #f5b731;
+  --alert-ember: #ff5722;
+}
+
+@keyframes kenBurnsSlow {
+  0% {
+    transform: scale(1) translate3d(0, 0, 0);
+  }
+  50% {
+    transform: scale(1.06) translate3d(-1.2%, -0.8%, 0);
+  }
+  100% {
+    transform: scale(1) translate3d(0, 0, 0);
+  }
+}
+
+.bg-animated-hero {
+  animation: kenBurnsSlow 22s ease-in-out infinite;
+  will-change: transform;
+}
+
+.insureiq-glass {
+  background: var(--glass-bg);
+  backdrop-filter: blur(16px) saturate(160%);
+  -webkit-backdrop-filter: blur(16px) saturate(160%);
+  border: 1px solid rgba(0, 212, 255, 0.28);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.08);
+  border-radius: 16px;
+  transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.insureiq-glass:hover {
+  transform: translateY(-2px);
+  border-color: rgba(0, 212, 255, 0.65);
+  box-shadow: 0 12px 36px rgba(0, 212, 255, 0.22);
+}
+
+[data-theme="light"] .insureiq-glass {
+  border-color: rgba(30, 50, 115, 0.22);
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.08);
+}
+
+@keyframes floatOrb {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-8px); }
+}
+
+.animate-float-orb {
+  animation: floatOrb 4.5s ease-in-out infinite;
+}
+
+@keyframes pulseRing {
+  0% { box-shadow: 0 0 0 0 rgba(0, 212, 255, 0.6); }
+  70% { box-shadow: 0 0 0 14px rgba(0, 212, 255, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(0, 212, 255, 0); }
+}
+
+.pipeline-step-active {
+  animation: pulseRing 2s cubic-bezier(0.24, 0, 0.38, 1) infinite;
+}
+
+@keyframes goldShimmer {
+  0% { background-position: -200% center; }
+  100% { background-position: 200% center; }
+}
+
+.btn-gold-shimmer {
+  background: linear-gradient(110deg, #b88014 0%, #f5b731 45%, #ffe08a 50%, #f5b731 55%, #b88014 100%);
+  background-size: 200% auto;
+  animation: goldShimmer 4s linear infinite;
+  color: #060b19 !important;
+  font-weight: 700;
+}

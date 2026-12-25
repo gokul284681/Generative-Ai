@@ -1,0 +1,182 @@
+{
+  "generator": "INSUREIQ-EternalSaga-GLB-Compiler-3.0",
+  "characters": [
+    {
+      "id": "rama",
+      "glb": "/assets/exports/characters/rama.glb",
+      "rig_nodes": [
+        "head",
+        "jaw",
+        "left_eye",
+        "right_eye",
+        "left_eyelid",
+        "right_eyelid",
+        "left_eyebrow",
+        "right_eyebrow",
+        "left_shoulder",
+        "right_shoulder",
+        "kodanda_bow_node"
+      ]
+    },
+    {
+      "id": "sita",
+      "glb": "/assets/exports/characters/sita.glb",
+      "rig_nodes": [
+        "head",
+        "jaw",
+        "left_eye",
+        "right_eye",
+        "left_eyelid",
+        "right_eyelid",
+        "gold_pallu",
+        "lotus_lamp",
+        "left_shoulder",
+        "right_shoulder"
+      ]
+    },
+    {
+      "id": "hanuman",
+      "glb": "/assets/exports/characters/hanuman.glb",
+      "rig_nodes": [
+        "head",
+        "jaw",
+        "left_eye",
+        "right_eye",
+        "tail_base",
+        "tail_tip",
+        "gada_mace",
+        "left_shoulder",
+        "right_shoulder"
+      ]
+    },
+    {
+      "id": "lakshmana",
+      "glb": "/assets/exports/characters/lakshmana.glb",
+      "rig_nodes": [
+        "head",
+        "jaw",
+        "left_eye",
+        "right_eye",
+        "truth_shield",
+        "calibrator_scroll",
+        "left_shoulder",
+        "right_shoulder"
+      ]
+    },
+    {
+      "id": "bharata",
+      "glb": "/assets/exports/characters/bharata.glb",
+      "rig_nodes": [
+        "head",
+        "jaw",
+        "left_eye",
+        "right_eye",
+        "paduka_cushion",
+        "left_shoulder",
+        "right_shoulder"
+      ]
+    },
+    {
+      "id": "vibhishana",
+      "glb": "/assets/exports/characters/vibhishana.glb",
+      "rig_nodes": [
+        "head",
+        "jaw",
+        "left_eye",
+        "right_eye",
+        "truth_orb",
+        "left_shoulder",
+        "right_shoulder"
+      ]
+    },
+    {
+      "id": "sugriva",
+      "glb": "/assets/exports/characters/sugriva.glb",
+      "rig_nodes": [
+        "head",
+        "jaw",
+        "left_eye",
+        "right_eye",
+        "tail_base",
+        "arch_staff",
+        "left_shoulder",
+        "right_shoulder"
+      ]
+    },
+    {
+      "id": "ravana",
+      "glb": "/assets/exports/characters/ravana.glb",
+      "rig_nodes": [
+        "head",
+        "jaw",
+        "left_eye",
+        "right_eye",
+        "gold_pallu",
+        "chandrahasa_blade",
+        "left_shoulder",
+        "right_shoulder"
+      ]
+    },
+    {
+      "id": "jatayu",
+      "glb": "/assets/exports/characters/jatayu.glb",
+      "rig_nodes": [
+        "head",
+        "jaw",
+        "left_eye",
+        "right_eye",
+        "left_wing",
+        "left_wing_outer",
+        "right_wing",
+        "right_wing_outer",
+        "beak_upper_node"
+      ]
+    },
+    {
+      "id": "jambavan",
+      "glb": "/assets/exports/characters/jambavan.glb",
+      "rig_nodes": [
+        "head",
+        "jaw",
+        "left_eye",
+        "right_eye",
+        "archive_staff",
+        "astrolabe_ring",
+        "left_shoulder",
+        "right_shoulder"
+      ]
+    },
+    {
+      "id": "vanara_sena",
+      "glb": "/assets/exports/characters/vanara_sena.glb",
+      "rig_nodes": [
+        "head",
+        "jaw",
+        "left_eye",
+        "right_eye",
+        "tail_base",
+        "data_slate",
+        "left_shoulder",
+        "right_shoulder"
+      ]
+    }
+  ],
+  "environments": [
+    {
+      "id": "sanctuary_diorama_hall",
+      "glb": "/assets/exports/environments/sanctuary_diorama_hall.glb"
+    },
+    {
+      "id": "ayodhya_mandapa",
+      "glb": "/assets/exports/environments/ayodhya_mandapa.glb"
+    },
+    {
+      "id": "ram_setu_arch",
+      "glb": "/assets/exports/environments/ram_setu_arch.glb"
+    },
+    {
+      "id": "celestial_astrolabe",
+      "glb": "/assets/exports/environments/celestial_astrolabe.glb"
+    }
+  ]
+}

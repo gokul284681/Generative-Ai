@@ -1,0 +1,23 @@
+{
+  "summary_window": "All Time",
+  "total_requests": 5,
+  "total_tokens": 2127,
+  "prompt_tokens": 1737,
+  "completion_tokens": 390,
+  "average_latency_ms": 17.66,
+  "total_cost_usd": "0.000000",
+  "currency": "USD",
+  "active_provider": "deterministic_demo",
+  "active_model": "insureiq-deterministic-demo-v1",
+  "provenance_breakdown": {
+    "provider_reported": 1,
+    "locally_counted": 4,
+    "estimated": 0
+  },
+  "workflow_breakdown": {
+    "carrier_rag": { "requests": 2, "tokens": 537, "cost_usd": "0.000000" },
+    "claims_summary": { "requests": 1, "tokens": 570, "cost_usd": "0.000000" },
+    "placement": { "requests": 1, "tokens": 665, "cost_usd": "0.000000" },
+    "evaluations": { "requests": 1, "tokens": 355, "cost_usd": "0.000000" }
+  }
+}

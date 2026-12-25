@@ -1,0 +1,134 @@
+[
+  {
+    "talisman_id": "jca_talisman_01",
+    "name": "Rat Talisman",
+    "zodiac_animal": "Rat",
+    "power": "Animation / Motion to the Still",
+    "description": "Gives inanimate objects life and motion",
+    "associated_characters": "Lo Pei / Jade / Shendu",
+    "classification": "Mystical Artifact (Not a Character)",
+    "franchise": "Jackie Chan Adventures",
+    "insureiq_metaphor": "Quality/Evidence Badge — Animation / Motion to the Still"
+  },
+  {
+    "talisman_id": "jca_talisman_02",
+    "name": "Ox Talisman",
+    "zodiac_animal": "Ox",
+    "power": "Superhuman Strength",
+    "description": "Grants immense physical strength and durability",
+    "associated_characters": "El Toro Fuerte / Shendu",
+    "classification": "Mystical Artifact (Not a Character)",
+    "franchise": "Jackie Chan Adventures",
+    "insureiq_metaphor": "Quality/Evidence Badge — Superhuman Strength"
+  },
+  {
+    "talisman_id": "jca_talisman_03",
+    "name": "Tiger Talisman",
+    "zodiac_animal": "Tiger",
+    "power": "Balance (Yin & Yang)",
+    "description": "Splits or harmonizes conflicting spiritual halves",
+    "associated_characters": "Jackie Chan / Shendu",
+    "classification": "Mystical Artifact (Not a Character)",
+    "franchise": "Jackie Chan Adventures",
+    "insureiq_metaphor": "Quality/Evidence Badge — Balance (Yin & Yang)"
+  },
+  {
+    "talisman_id": "jca_talisman_04",
+    "name": "Rabbit Talisman",
+    "zodiac_animal": "Rabbit",
+    "power": "Super Speed",
+    "description": "Grants supersonic velocity",
+    "associated_characters": "Jackie Chan / Jade / Shendu",
+    "classification": "Mystical Artifact (Not a Character)",
+    "franchise": "Jackie Chan Adventures",
+    "insureiq_metaphor": "Quality/Evidence Badge — Super Speed"
+  },
+  {
+    "talisman_id": "jca_talisman_05",
+    "name": "Dragon Talisman",
+    "zodiac_animal": "Dragon",
+    "power": "Combustion",
+    "description": "Fires explosive plasma blasts",
+    "associated_characters": "Shendu / Valmont",
+    "classification": "Mystical Artifact (Not a Character)",
+    "franchise": "Jackie Chan Adventures",
+    "insureiq_metaphor": "Quality/Evidence Badge — Combustion"
+  },
+  {
+    "talisman_id": "jca_talisman_06",
+    "name": "Snake Talisman",
+    "zodiac_animal": "Snake",
+    "power": "Invisibility",
+    "description": "Grants complete optical invisibility",
+    "associated_characters": "Viper / Jade / Shendu",
+    "classification": "Mystical Artifact (Not a Character)",
+    "franchise": "Jackie Chan Adventures",
+    "insureiq_metaphor": "Quality/Evidence Badge — Invisibility"
+  },
+  {
+    "talisman_id": "jca_talisman_07",
+    "name": "Horse Talisman",
+    "zodiac_animal": "Horse",
+    "power": "Healing / Renewal",
+    "description": "Expels ailments, curses, and repairs damage",
+    "associated_characters": "Uncle / Jackie / Shendu",
+    "classification": "Mystical Artifact (Not a Character)",
+    "franchise": "Jackie Chan Adventures",
+    "insureiq_metaphor": "Quality/Evidence Badge — Healing / Renewal"
+  },
+  {
+    "talisman_id": "jca_talisman_08",
+    "name": "Sheep Talisman",
+    "zodiac_animal": "Sheep",
+    "power": "Astral Projection",
+    "description": "Separates spirit/soul from physical body",
+    "associated_characters": "Jade / Jackie / Shendu",
+    "classification": "Mystical Artifact (Not a Character)",
+    "franchise": "Jackie Chan Adventures",
+    "insureiq_metaphor": "Quality/Evidence Badge — Astral Projection"
+  },
+  {
+    "talisman_id": "jca_talisman_09",
+    "name": "Monkey Talisman",
+    "zodiac_animal": "Monkey",
+    "power": "Shapeshifting",
+    "description": "Transforms the holder or targets into animals",
+    "associated_characters": "Jade / Monkey King / Shendu",
+    "classification": "Mystical Artifact (Not a Character)",
+    "franchise": "Jackie Chan Adventures",
+    "insureiq_metaphor": "Quality/Evidence Badge — Shapeshifting"
+  },
+  {
+    "talisman_id": "jca_talisman_10",
+    "name": "Rooster Talisman",
+    "zodiac_animal": "Rooster",
+    "power": "Levitation & Telekinesis",
+    "description": "Grants flight and telekinetic object control",
+    "associated_characters": "Jackie / Jade / Shendu",
+    "classification": "Mystical Artifact (Not a Character)",
+    "franchise": "Jackie Chan Adventures",
+    "insureiq_metaphor": "Quality/Evidence Badge — Levitation & Telekinesis"
+  },
+  {
+    "talisman_id": "jca_talisman_11",
+    "name": "Dog Talisman",
+    "zodiac_animal": "Dog",
+    "power": "Immortality & Youthful Vitality",
+    "description": "Prevents aging and grants fatal-wound resilience",
+    "associated_characters": "Uncle / Shendu",
+    "classification": "Mystical Artifact (Not a Character)",
+    "franchise": "Jackie Chan Adventures",
+    "insureiq_metaphor": "Quality/Evidence Badge — Immortality & Youthful Vitality"
+  },
+  {
+    "talisman_id": "jca_talisman_12",
+    "name": "Pig Talisman",
+    "zodiac_animal": "Pig",
+    "power": "Thermal Vision",
+    "description": "Projects intense heat beams from the eyes",
+    "associated_characters": "Tohru / Jackie / Shendu",
+    "classification": "Mystical Artifact (Not a Character)",
+    "franchise": "Jackie Chan Adventures",
+    "insureiq_metaphor": "Quality/Evidence Badge — Thermal Vision"
+  }
+]

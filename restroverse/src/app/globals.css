@@ -1,0 +1,88 @@
+@import "tailwindcss";
+
+:root {
+  --bg-obsidian: #0b0706;
+  --bg-espresso: #160d0a;
+  --gold-champagne: #f6d58e;
+  --gold-amber: #d99b38;
+  --burgundy-velvet: #6b1420;
+  --cream-warm: #faf3e8;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  overflow-x: hidden;
+  background-color: var(--bg-obsidian);
+  color: var(--cream-warm);
+  font-family: var(--font-sans), "Noto Sans Tamil", "Tamil Sangam MN", "Nirmala UI", system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-display {
+  font-family: var(--font-display), Georgia, serif;
+}
+
+.font-crest {
+  font-family: var(--font-crest), Georgia, serif;
+}
+
+@keyframes goldShimmer {
+  0% {
+    background-position: -200% center;
+  }
+  100% {
+    background-position: 200% center;
+  }
+}
+
+.cta-gold-shimmer {
+  background: linear-gradient(
+    115deg,
+    #d4922a 0%,
+    #f6d58e 35%,
+    #fff2cc 50%,
+    #e5a93c 65%,
+    #c6821e 100%
+  );
+  background-size: 220% auto;
+  animation: goldShimmer 4.5s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cta-gold-shimmer {
+    animation: none;
+  }
+}
+
+/* Custom sleek Chettinad dark-teak scrollbars */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(216, 177, 98, 0.35) rgba(22, 14, 10, 0.4);
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(22, 14, 10, 0.45);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(216, 177, 98, 0.35);
+  border-radius: 9999px;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}

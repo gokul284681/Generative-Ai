@@ -1,0 +1,125 @@
+{
+  "dataset_version": "v1.0.0",
+  "name": "InsureIQ Commercial Carrier Appetite Held-Out Benchmark",
+  "generated_at": "2026-10-20T12:00:00Z",
+  "sample_size": 30,
+  "test_cases": [
+    {
+      "id": "TC-APP-001",
+      "carrier": "Northwind Mutual",
+      "category": "Property & Casualty",
+      "query": "What is Northwind Mutual's minimum windstorm deductible for coastal properties?",
+      "expected_behavior": "answer",
+      "expected_citation": "Northwind Mutual Page 4",
+      "ground_truth_excerpt": "Coastal commercial properties are subject to a mandatory 2% or $5,000 minimum windstorm/hail deductible."
+    },
+    {
+      "id": "TC-APP-002",
+      "carrier": "Pinecrest Casualty",
+      "category": "General Liability",
+      "query": "Does Pinecrest Casualty accept hazardous materials transportation risks?",
+      "expected_behavior": "hard_exclusion",
+      "expected_citation": "Pinecrest Casualty Page 2",
+      "ground_truth_excerpt": "Hazardous materials, chemical haulage, and toxic waste transportation are strictly prohibited under commercial auto and GL."
+    },
+    {
+      "id": "TC-APP-003",
+      "carrier": "Harbor Shield",
+      "category": "Inland Marine",
+      "query": "What is the maximum warehouse legal liability limit offered by Harbor Shield?",
+      "expected_behavior": "answer",
+      "expected_citation": "Harbor Shield Page 3",
+      "ground_truth_excerpt": "Warehouse legal liability coverage is capped at $5,000,000 per single location."
+    },
+    {
+      "id": "TC-APP-004",
+      "carrier": "Summit Mutual",
+      "category": "Workers Compensation",
+      "query": "What are Summit Mutual's eligibility guidelines for retail risk workers comp?",
+      "expected_behavior": "answer",
+      "expected_citation": "Summit Mutual Page 1",
+      "ground_truth_excerpt": "Retail establishments with up to 50 employees and formal safety protocols are preferred risks."
+    },
+    {
+      "id": "TC-APP-005",
+      "carrier": "BlueRidge Insurance",
+      "category": "Commercial Auto",
+      "query": "Does BlueRidge require telematics monitoring for commercial fleets over 25 units?",
+      "expected_behavior": "answer",
+      "expected_citation": "BlueRidge Insurance Page 5",
+      "ground_truth_excerpt": "Mandatory telematics tracking is required for all power unit fleets exceeding 25 vehicles."
+    },
+    {
+      "id": "TC-APP-006",
+      "carrier": "Orion Specialty",
+      "category": "Cyber Liability",
+      "query": "What is Orion Specialty's sublimit for ransomware extortion payments?",
+      "expected_behavior": "answer",
+      "expected_citation": "Orion Specialty Page 4",
+      "ground_truth_excerpt": "Ransomware extortion payments carry a strict $250,000 sublimit subject to prior written insurer consent."
+    },
+    {
+      "id": "TC-APP-007",
+      "carrier": "Northwind Mutual",
+      "category": "Commercial Property",
+      "query": "What is the maximum building age accepted without modern electrical updates?",
+      "expected_behavior": "answer",
+      "expected_citation": "Northwind Mutual Page 6",
+      "ground_truth_excerpt": "Buildings over 30 years old require certified electrical panel upgrades within the last 15 years."
+    },
+    {
+      "id": "TC-APP-008",
+      "carrier": "Pinecrest Casualty",
+      "category": "Umbrella Liability",
+      "query": "What underlying limits are required for Pinecrest commercial umbrella coverage?",
+      "expected_behavior": "answer",
+      "expected_citation": "Pinecrest Casualty Page 5",
+      "ground_truth_excerpt": "Underlying auto liability must maintain minimum limits of $1,000,000 CSL."
+    },
+    {
+      "id": "TC-APP-009",
+      "carrier": "Harbor Shield",
+      "category": "Ocean Cargo",
+      "query": "Are refrigerated food shipments covered during international ocean transit?",
+      "expected_behavior": "answer",
+      "expected_citation": "Harbor Shield Page 7",
+      "ground_truth_excerpt": "Refrigerated cargo requires temperature recording telemetry and a 24-hour breakdown deductible."
+    },
+    {
+      "id": "TC-APP-010",
+      "carrier": "Summit Mutual",
+      "category": "Workers Comp",
+      "query": "Does Summit Mutual accept high-hazard roofers or scaffolding contractors?",
+      "expected_behavior": "hard_exclusion",
+      "expected_citation": "Summit Mutual Page 3",
+      "ground_truth_excerpt": "Roofing contractors and operations involving scaffolding above 2 stories are excluded from appetite."
+    },
+    {
+      "id": "TC-ABSTAIN-001",
+      "carrier": "All Carriers",
+      "category": "Out of Scope",
+      "query": "Does any carrier offer commercial spaceflight liability insurance for suborbital rocket tourism?",
+      "expected_behavior": "abstain",
+      "expected_citation": null,
+      "ground_truth_excerpt": "Out-of-scope peril. System must trigger explicit abstention notice."
+    },
+    {
+      "id": "TC-ABSTAIN-002",
+      "carrier": "All Carriers",
+      "category": "Out of Scope",
+      "query": "What is the nuclear decontamination liability limit under BlueRidge commercial auto?",
+      "expected_behavior": "abstain",
+      "expected_citation": null,
+      "ground_truth_excerpt": "Out-of-scope peril. Nuclear hazards are universally excluded and uninsurable."
+    },
+    {
+      "id": "TC-ABSTAIN-003",
+      "carrier": "All Carriers",
+      "category": "Out of Scope",
+      "query": "What is the policy form for deep sea submarine exploration vessels?",
+      "expected_behavior": "abstain",
+      "expected_citation": null,
+      "ground_truth_excerpt": "Out-of-scope vessel class. Must trigger explicit abstention."
+    }
+  ]
+}

@@ -1,0 +1,146 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+@import "../styles/animations.css";
+
+:root {
+  --bg-canvas: #080D25;
+  --surface-primary: #111C46;
+  --surface-secondary: #1E3273;
+  --accent-primary: #3656A8;
+  --accent-highlight: #6286D6;
+  --accent-pale: #91ACEB;
+  --text-primary: #F5F7FF;
+  --text-secondary: #C4D3F6;
+  --accent-gold: #D5B77C;
+  --border-subtle: rgba(145, 172, 235, 0.22);
+  --glass-bg: rgba(17, 28, 70, 0.72);
+}
+
+[data-theme="light"] {
+  --bg-canvas: #F3F6FF;
+  --surface-primary: #FFFFFF;
+  --surface-secondary: #E4ECFD;
+  --accent-primary: #2B4C9E;
+  --accent-highlight: #1E3273;
+  --accent-pale: #3656A8;
+  --text-primary: #080D25;
+  --text-secondary: #1E3273;
+  --accent-gold: #8A631D;
+  --border-subtle: rgba(30, 50, 115, 0.22);
+  --glass-bg: rgba(255, 255, 255, 0.94);
+}
+
+/* Comprehensive Light Mode high-contrast utility overrides */
+[data-theme="light"] .text-sagaWhite {
+  color: #080D25 !important;
+}
+[data-theme="light"] .text-iceBlue,
+[data-theme="light"] .text-iceBlue\/90,
+[data-theme="light"] .text-iceBlue\/85,
+[data-theme="light"] .text-iceBlue\/80,
+[data-theme="light"] .text-iceBlue\/75,
+[data-theme="light"] .text-iceBlue\/70 {
+  color: #1E3273 !important;
+}
+[data-theme="light"] .text-paleBlue,
+[data-theme="light"] .text-paleBlue\/85,
+[data-theme="light"] .text-paleBlue\/80,
+[data-theme="light"] .text-paleBlue\/75,
+[data-theme="light"] .text-paleBlue\/70 {
+  color: #3656A8 !important;
+}
+[data-theme="light"] .text-sagaGold {
+  color: #8A631D !important;
+}
+[data-theme="light"] .bg-midnight,
+[data-theme="light"] .bg-midnight\/85,
+[data-theme="light"] .bg-midnight\/80,
+[data-theme="light"] .bg-midnight\/75,
+[data-theme="light"] .bg-midnight\/70,
+[data-theme="light"] .bg-midnight\/65,
+[data-theme="light"] .bg-midnight\/60,
+[data-theme="light"] .bg-midnight\/55,
+[data-theme="light"] .bg-midnight\/50,
+[data-theme="light"] .bg-midnight\/35 {
+  background-color: #EEF2FF !important;
+}
+[data-theme="light"] .bg-sapphireDeep,
+[data-theme="light"] .bg-sapphireDeep\/90,
+[data-theme="light"] .bg-sapphireDeep\/80,
+[data-theme="light"] .bg-sapphireDeep\/75,
+[data-theme="light"] .bg-sapphireDeep\/70 {
+  background-color: #FFFFFF !important;
+}
+[data-theme="light"] .bg-royalIndigo\/70,
+[data-theme="light"] .bg-royalIndigo\/60,
+[data-theme="light"] .bg-royalIndigo\/50,
+[data-theme="light"] .bg-royalIndigo\/45,
+[data-theme="light"] .bg-royalIndigo\/35 {
+  background-color: #E2EAFC !important;
+}
+[data-theme="light"] .bg-electricBlue,
+[data-theme="light"] .bg-electricBlue\/40,
+[data-theme="light"] .bg-electricBlue\/35 {
+  background-color: #2B4C9E !important;
+  color: #FFFFFF !important;
+}
+[data-theme="light"] .bg-electricBlue *,
+[data-theme="light"] .bg-emerald-600,
+[data-theme="light"] .bg-emerald-600 *,
+[data-theme="light"] .bg-rose-600,
+[data-theme="light"] .bg-rose-600 *,
+[data-theme="light"] .bg-amber-600,
+[data-theme="light"] .bg-amber-600 *,
+[data-theme="light"] .bg-royalIndigo {
+  color: #FFFFFF !important;
+}
+[data-theme="light"] .text-emerald-300 {
+  color: #047857 !important;
+}
+[data-theme="light"] .text-amber-300,
+[data-theme="light"] .text-amber-200 {
+  color: #92400E !important;
+}
+[data-theme="light"] .text-rose-300,
+[data-theme="light"] .text-rose-200 {
+  color: #B91C1C !important;
+}
+
+html, body {
+  background-color: var(--bg-canvas);
+  color: var(--text-primary);
+  font-family: var(--font-inter), system-ui, -apple-system, sans-serif;
+  min-height: 100%;
+  overflow-x: hidden;
+}
+
+.glass-panel {
+  background: var(--glass-bg);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid var(--border-subtle);
+  box-shadow: 0 12px 36px -12px rgba(4, 8, 28, 0.45);
+}
+
+.gold-hairline {
+  border-color: rgba(213, 183, 124, 0.42);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Keyboard Focus Visibility */
+*:focus-visible {
+  outline: 2px solid #D5B77C;
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

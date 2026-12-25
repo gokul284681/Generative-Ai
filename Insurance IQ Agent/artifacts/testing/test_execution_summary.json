@@ -1,0 +1,26 @@
+{
+  "test_execution_timestamp": "2026-10-20T17:50:59Z",
+  "command": "uv run pytest -v",
+  "runner": "pytest 9.1.1",
+  "python_version": "3.12.10",
+  "summary": {
+    "total": 48,
+    "passed": 48,
+    "failed": 0,
+    "skipped": 0,
+    "xfailed": 0,
+    "warnings": 1,
+    "duration_seconds": 21.41,
+    "pass_rate_percentage": 100.0
+  },
+  "modules": {
+    "tests/integration/test_api_auth.py": { "total": 8, "passed": 8, "failed": 0 },
+    "tests/integration/test_api_endpoints.py": { "total": 8, "passed": 8, "failed": 0 },
+    "tests/integration/test_llm_usage_api.py": { "total": 8, "passed": 8, "failed": 0 },
+    "tests/unit/test_config.py": { "total": 5, "passed": 5, "failed": 0 },
+    "tests/unit/test_loss_run_analyzer.py": { "total": 6, "passed": 6, "failed": 0 },
+    "tests/unit/test_security.py": { "total": 5, "passed": 5, "failed": 0 },
+    "tests/unit/test_synthetic_data.py": { "total": 1, "passed": 1, "failed": 0 },
+    "tests/unit/test_token_accounting.py": { "total": 7, "passed": 7, "failed": 0 }
+  }
+}

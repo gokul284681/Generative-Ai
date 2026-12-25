@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" font-family="Inter, Segoe UI, system-ui, sans-serif">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B132B"/>
+      <stop offset="100%" stop-color="#111B3A"/>
+    </linearGradient>
+    <linearGradient id="blueGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2563EB"/>
+      <stop offset="100%" stop-color="#06B6D4"/>
+    </linearGradient>
+    <linearGradient id="purpleGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6D28D9"/>
+      <stop offset="100%" stop-color="#2563EB"/>
+    </linearGradient>
+    <linearGradient id="mintGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10B981"/>
+      <stop offset="100%" stop-color="#06B6D4"/>
+    </linearGradient>
+    <marker id="arrowCyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#06B6D4"/>
+    </marker>
+    <marker id="arrowMint" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#10B981"/>
+    </marker>
+    <marker id="arrowAmber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#F59E0B"/>
+    </marker>
+  </defs>
+
+  <rect width="1280" height="720" rx="24" fill="url(#bgGrad)"/>
+
+  <!-- Header -->
+  <text x="48" y="54" fill="#F8FAFC" font-size="26" font-weight="800">Insurance Intelligence Universe — End-to-End Commercial Lifecycle</text>
+  <text x="48" y="80" fill="#94A3B8" font-size="14">19 Enterprise Capabilities across Intake, 3D Batch AI, Evidence-Pinned Extraction, QC, Underwriting, Governance &amp; Ethical Gamification</text>
+
+  <!-- Stage 1: Intake & Onboarding -->
+  <rect x="48" y="120" width="215" height="230" rx="18" fill="#162244" stroke="#2563EB" stroke-width="2"/>
+  <rect x="64" y="136" width="110" height="24" rx="12" fill="url(#blueGrad)"/>
+  <text x="78" y="152" fill="#FFFFFF" font-size="11" font-weight="700">1. INTAKE &amp; PORTAL</text>
+  <text x="64" y="186" fill="#F8FAFC" font-size="15" font-weight="700">Customer &amp; Broker</text>
+  <text x="64" y="210" fill="#CBD5E1" font-size="12">• Guided 4-Step Submission</text>
+  <text x="64" y="232" fill="#CBD5E1" font-size="12">• Individual &amp; Bulk Upload</text>
+  <text x="64" y="254" fill="#CBD5E1" font-size="12">• 3D Cloud &amp; Doc Stack</text>
+  <text x="64" y="276" fill="#CBD5E1" font-size="12">• SHA-256 Duplicate Gate</text>
+  <text x="64" y="298" fill="#CBD5E1" font-size="12">• SLA &amp; Team Assignment</text>
+  <rect x="64" y="314" width="183" height="24" rx="8" fill="#10B981" fill-opacity="0.18"/>
+  <text x="74" y="330" fill="#34D399" font-size="11" font-weight="600">+30 Intake XP • First-Time-Right</text>
+
+  <!-- Arrow 1->2 -->
+  <line x1="263" y1="235" x2="298" y2="235" stroke="#06B6D4" stroke-width="2.5" marker-end="url(#arrowCyan)"/>
+
+  <!-- Stage 2: 7-Stage Batch AI Engine -->
+  <rect x="302" y="120" width="245" height="230" rx="18" fill="#162244" stroke="#06B6D4" stroke-width="2"/>
+  <rect x="318" y="136" width="136" height="24" rx="12" fill="url(#blueGrad)"/>
+  <text x="330" y="152" fill="#FFFFFF" font-size="11" font-weight="700">2. BATCH AI ENGINE</text>
+  <text x="318" y="186" fill="#F8FAFC" font-size="15" font-weight="700">7-Stage Pipeline Core</text>
+  <text x="318" y="210" fill="#38BDF8" font-size="12" font-weight="600">Upload → Classify → OCR →</text>
+  <text x="318" y="229" fill="#38BDF8" font-size="12" font-weight="600">Extract → Validate → QC → Done</text>
+  <text x="318" y="256" fill="#CBD5E1" font-size="12">• Independent Per-Doc States</text>
+  <text x="318" y="278" fill="#CBD5E1" font-size="12">• ACORD / Loss Run / SOV</text>
+  <text x="318" y="300" fill="#CBD5E1" font-size="12">• 88% Confidence Auto-Gate</text>
+  <rect x="318" y="314" width="213" height="24" rx="8" fill="#06B6D4" fill-opacity="0.18"/>
+  <text x="328" y="330" fill="#67E8F9" font-size="11" font-weight="600">3D Processing Core • 42 docs/min</text>
+
+  <!-- Arrow 2->3 -->
+  <line x1="547" y1="235" x2="582" y2="235" stroke="#06B6D4" stroke-width="2.5" marker-end="url(#arrowCyan)"/>
+
+  <!-- Stage 3: AI Doc Workspace & HITL -->
+  <rect x="586" y="120" width="235" height="230" rx="18" fill="#162244" stroke="#6D28D9" stroke-width="2"/>
+  <rect x="602" y="136" width="150" height="24" rx="12" fill="url(#purpleGrad)"/>
+  <text x="614" y="152" fill="#FFFFFF" font-size="11" font-weight="700">3. 3-PANEL WORKSPACE</text>
+  <text x="602" y="186" fill="#F8FAFC" font-size="15" font-weight="700">Extraction &amp; Compare</text>
+  <text x="602" y="210" fill="#CBD5E1" font-size="12">• Doc List | PDF | Fields</text>
+  <text x="602" y="232" fill="#CBD5E1" font-size="12">• Bounding-Box Evidence Pins</text>
+  <text x="602" y="254" fill="#CBD5E1" font-size="12">• Cross-Document Compare</text>
+  <text x="602" y="276" fill="#CBD5E1" font-size="12">• Reason-Coded Corrections</text>
+  <text x="602" y="298" fill="#CBD5E1" font-size="12">• Aria AI Field Explanations</text>
+  <rect x="602" y="314" width="203" height="24" rx="8" fill="#6D28D9" fill-opacity="0.24"/>
+  <text x="612" y="330" fill="#C4B5FD" font-size="11" font-weight="600">+15 Verify / +25 Correct XP</text>
+
+  <!-- Arrow 3->4 -->
+  <line x1="821" y1="235" x2="856" y2="235" stroke="#10B981" stroke-width="2.5" marker-end="url(#arrowMint)"/>
+
+  <!-- Stage 4: QC & Exceptions -->
+  <rect x="860" y="120" width="185" height="230" rx="18" fill="#162244" stroke="#10B981" stroke-width="2"/>
+  <rect x="874" y="136" width="124" height="24" rx="12" fill="url(#mintGrad)"/>
+  <text x="886" y="152" fill="#FFFFFF" font-size="11" font-weight="700">4. QC &amp; EXCEPTIONS</text>
+  <text x="874" y="186" fill="#F8FAFC" font-size="15" font-weight="700">Quality Assurance</text>
+  <text x="874" y="210" fill="#CBD5E1" font-size="12">• Original vs AI Values</text>
+  <text x="874" y="232" fill="#CBD5E1" font-size="12">• Mandatory Audit Notes</text>
+  <text x="874" y="254" fill="#CBD5E1" font-size="12">• Missing &amp; Conflict Triage</text>
+  <text x="874" y="276" fill="#CBD5E1" font-size="12">• Return / Reject Controls</text>
+  <text x="874" y="298" fill="#CBD5E1" font-size="12">• Non-Punitive Streak</text>
+  <rect x="874" y="314" width="157" height="24" rx="8" fill="#10B981" fill-opacity="0.18"/>
+  <text x="882" y="330" fill="#34D399" font-size="11" font-weight="600">+35 QC / +40 Exc XP</text>
+
+  <!-- Arrow 4->5 -->
+  <line x1="1045" y1="235" x2="1075" y2="235" stroke="#F59E0B" stroke-width="2.5" marker-end="url(#arrowAmber)"/>
+
+  <!-- Stage 5: Underwriting & Approval (Gamification Muted) -->
+  <rect x="1079" y="120" width="156" height="230" rx="18" fill="#162244" stroke="#F59E0B" stroke-width="2"/>
+  <rect x="1091" y="136" width="132" height="24" rx="12" fill="#B45309"/>
+  <text x="1101" y="152" fill="#FFFFFF" font-size="11" font-weight="700">5. UW &amp; APPROVAL</text>
+  <text x="1091" y="186" fill="#F8FAFC" font-size="15" font-weight="700">Risk Authority</text>
+  <text x="1091" y="210" fill="#CBD5E1" font-size="12">• AI Risk Summary</text>
+  <text x="1091" y="232" fill="#CBD5E1" font-size="12">• Info Requests</text>
+  <text x="1091" y="254" fill="#CBD5E1" font-size="12">• Tiered Referrals</text>
+  <text x="1091" y="276" fill="#CBD5E1" font-size="12">• Formal Sign-Off</text>
+  <text x="1091" y="298" fill="#CBD5E1" font-size="12">• Immutable Audit</text>
+  <rect x="1091" y="314" width="132" height="24" rx="8" fill="#F59E0B" fill-opacity="0.22"/>
+  <text x="1098" y="330" fill="#FCD34D" font-size="10.5" font-weight="700">Celebrations Muted</text>
+
+  <!-- Cross-Cutting Layer 1: Aria AI & Agentic Workflow Automation -->
+  <rect x="48" y="390" width="582" height="145" rx="18" fill="#101935" stroke="#6D28D9" stroke-width="1.8"/>
+  <text x="72" y="422" fill="#A78BFA" font-size="14" font-weight="800">CROSS-CUTTING INTELLIGENCE: ARIA 3D AI &amp; 11-NODE WORKFLOW AUTOMATION</text>
+  <text x="72" y="448" fill="#E2E8F0" font-size="12.5">• Interactive 3D WebGL Companion ("Aria") with evidence-cited Q&amp;A and document-level RBAC enforcement</text>
+  <text x="72" y="472" fill="#E2E8F0" font-size="12.5">• Visual Workflow Designer: Upload, Classify, OCR, Extract, Validate, Decision, Human Review, Approval, AI Agent, Notify, Archive</text>
+  <text x="72" y="496" fill="#E2E8F0" font-size="12.5">• Live pipeline simulation, version control, retry/dead-letter handling, and automated discrepancy alerts</text>
+  <text x="72" y="520" fill="#94A3B8" font-size="11.5">Every AI inference writes rule ID + confidence score + source page citation to Audit Ledger</text>
+
+  <!-- Cross-Cutting Layer 2: Ethical Gamification & Analytics -->
+  <rect x="650" y="390" width="585" height="145" rx="18" fill="#101935" stroke="#10B981" stroke-width="1.8"/>
+  <text x="674" y="422" fill="#34D399" font-size="14" font-weight="800">ETHICAL GAMIFICATION, ANALYTICS &amp; ENTERPRISE GOVERNANCE</text>
+  <text x="674" y="448" fill="#E2E8F0" font-size="12.5">• 5 Levels (Explorer → Contributor → Specialist → Expert → Master) + 12 3D Achievement Badges</text>
+  <text x="674" y="472" fill="#E2E8F0" font-size="12.5">• Evidence-gated XP, Leave/Weekend-Protected Streaks, Daily Missions &amp; Collaborative Team Challenges</text>
+  <text x="674" y="496" fill="#E2E8F0" font-size="12.5">• 10 Role-Based Experiences + Management ROI Analytics (Accuracy &amp; Rework, never raw click speed)</text>
+  <text x="674" y="520" fill="#94A3B8" font-size="11.5">WCAG 2.2 AA • Light &amp; Dark Themes • Reduced Motion Toggle • Sound OFF by Default • Admin Kill-Switch</text>
+
+  <!-- Bottom Governance Strip -->
+  <rect x="48" y="562" width="1187" height="114" rx="18" fill="#0F172A" stroke="#334155" stroke-width="1.5"/>
+  <text x="72" y="594" fill="#F8FAFC" font-size="14" font-weight="700">10 Role-Based Workspaces &amp; Security Boundaries</text>
+  <text x="72" y="620" fill="#38BDF8" font-size="12.5">External: [1] Customer / Insured   [2] Broker / Agent</text>
+  <text x="72" y="644" fill="#C4B5FD" font-size="12.5">Operations &amp; Quality: [3] Intake Ops Exec   [4] Document Processor   [5] QC Reviewer   [8] Team Lead</text>
+  <text x="72" y="666" fill="#FCD34D" font-size="12.5">Risk Authority &amp; Governance: [6] Underwriter   [7] Underwriting Approver   [9] Administrator   [10] Management</text>
+</svg>

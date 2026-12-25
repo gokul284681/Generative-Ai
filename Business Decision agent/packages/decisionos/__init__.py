@@ -1,0 +1,6 @@
+"""
+DecisionOS AI - Core Package
+Evidence-Driven Business Decision Intelligence
+"""
+
+__version__ = "1.0.0"

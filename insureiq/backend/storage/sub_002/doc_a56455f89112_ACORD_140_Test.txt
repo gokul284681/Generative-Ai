@@ -1,0 +1,4 @@
+ACORD 140 Property Section
+Named Insured: Pacific Precision Robotics Inc.
+Total Insured Value: $12,800,000.00
+Sprinkler: 100% NFPA-13

@@ -1,0 +1,56 @@
+sequenceDiagram
+    autonumber
+    actor Broker as Commercial Broker
+    actor Underwriter as Senior Underwriter
+    participant UI as InsureIQ React UI
+    participant API as FastAPI Application Tier
+    participant Parser as Document & OCR Parser
+    participant Analytics as Deterministic Engine (BR-01)
+    participant Validator as Accounting Validator (BR-06)
+    participant FactReg as Typed Fact Registry
+    participant RAG as Hybrid RAG (BM25+Dense)
+    participant Gateway as Central LLM Gateway
+    participant Verifier as Grounded Summary Verifier
+    participant DB as SQLite Relational DB
+    participant Audit as SHA-256 Audit Chain
+
+    Broker->>UI: Upload Loss Run Document (PDF/CSV/XLSX)
+    UI->>API: POST /v1/claims/upload (JWT Authenticated)
+    API->>Parser: Parse claims & extract metadata with bounding boxes
+    Parser-->>API: Normalized Claims List
+    API->>Analytics: Compute Financial Metrics (Decimal Precision)
+    Analytics-->>API: Incurred, Loss Ratio, Frequency, Severity
+    API->>Validator: Validate BR-06 (Paid + Reserve == Incurred)
+    alt Discrepancy Found (e.g. Incurred != Paid + Reserve)
+        Validator-->>API: Emit Non-Blocking Variance Flag ($100.00 Variance)
+    end
+    API->>FactReg: Register Authoritative Mathematical Facts
+    API->>Gateway: Request Narrative Renewal Summary
+    Gateway->>Gateway: Synthesize Draft Summary using Fact Registry
+    Gateway->>Verifier: Validate Draft Narrative vs Fact Registry
+    alt Narrative Matches Fact Registry Exactly
+        Verifier-->>API: Verified Summary Approved
+    else Discrepant Figures Detected
+        Verifier-->>API: Flag Narrative Hallucination (Halt Approval)
+    end
+    API->>Audit: Append Event (CLAIMS_INGESTED)
+    API-->>UI: Return Claims Ledger, Metrics & Discrepancy Flags
+
+    Note over Broker,Underwriter: Carrier Intelligence & Placement Workflow
+
+    Underwriter->>UI: Query Carrier Appetite / Run Placement Matcher
+    UI->>API: POST /v1/carriers/rag/query
+    API->>RAG: Hybrid Search (BM25 + Vectors + RRF k=60)
+    alt Top Candidate Score >= 0.35
+        RAG-->>Gateway: In-Scope Chunks + Page Citations
+        Gateway-->>API: Grounded Answer + Citations [Northwind Page 4]
+    else Out-of-Scope Peril / Low Confidence
+        RAG-->>API: Trigger Explicit Abstention (tau < 0.35)
+        API-->>UI: Anti-Hallucination Abstention Banner
+    end
+
+    Underwriter->>UI: Review Ranked Carriers & Click "Approve Placement"
+    UI->>API: POST /v1/placement/approve (BR-03 Enforced)
+    API->>DB: Update Submission Status (APPROVED)
+    API->>Audit: Append SHA-256 Block (PLACEMENT_APPROVED)
+    API-->>UI: Placement Package Approved & Finalized

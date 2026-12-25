@@ -1,0 +1,483 @@
+{
+  "generator_version": "1.0.0",
+  "random_seed": 42,
+  "total_files": 67,
+  "summary": {
+    "carrier_guides": 6,
+    "loss_runs": 24,
+    "adversarial_fixtures": 5,
+    "rag_benchmarks": 30,
+    "synthetic_submissions": 8
+  },
+  "files": [
+    {
+      "path": "rag_benchmark.json",
+      "filename": "rag_benchmark.json",
+      "size_bytes": 13159,
+      "sha256": "79bd0f672da3dfaa709a6ce5280155bbb99141418f2365d814fa01f01f877f0f",
+      "category": "root"
+    },
+    {
+      "path": "adversarial/ADV_01_prompt_injection.pdf",
+      "filename": "ADV_01_prompt_injection.pdf",
+      "size_bytes": 1979,
+      "sha256": "415084687e59f0a25a592a6e212caca3b207ba2791e809947fa7b14cffb76d39",
+      "category": "adversarial"
+    },
+    {
+      "path": "adversarial/ADV_02_formula_injection.xlsx",
+      "filename": "ADV_02_formula_injection.xlsx",
+      "size_bytes": 5076,
+      "sha256": "364ad58ba9720d232497606d92624be3731560adaba6a90e4e8f7eed276ef288",
+      "category": "adversarial"
+    },
+    {
+      "path": "adversarial/ADV_03_corrupted_header.pdf",
+      "filename": "ADV_03_corrupted_header.pdf",
+      "size_bytes": 2250,
+      "sha256": "9678ac9b0754f6311977dcc22c68d596da5b479ff8b14fc717097730411b20da",
+      "category": "adversarial"
+    },
+    {
+      "path": "adversarial/ADV_04_blank_multipage.pdf",
+      "filename": "ADV_04_blank_multipage.pdf",
+      "size_bytes": 11232,
+      "sha256": "6920197e6dedadd6f65316f259a00108a3ea45d4d64a13560dd63f17d82b4ea9",
+      "category": "adversarial"
+    },
+    {
+      "path": "adversarial/ADV_05_disallowed_extension.exe",
+      "filename": "ADV_05_disallowed_extension.exe",
+      "size_bytes": 41,
+      "sha256": "cab67c253a6893c6a5ddea90e4112e201bae33cfb9b7b2f98e64f483d011b7a2",
+      "category": "adversarial"
+    },
+    {
+      "path": "carriers/blueridge_insurance_appetite_guide.md",
+      "filename": "blueridge_insurance_appetite_guide.md",
+      "size_bytes": 2163,
+      "sha256": "e93a3ff56bd1d4c440d00692769319a44ec60edf7a6ff1098f95fbf71d756aff",
+      "category": "carriers"
+    },
+    {
+      "path": "carriers/blueridge_insurance_appetite_guide.pdf",
+      "filename": "blueridge_insurance_appetite_guide.pdf",
+      "size_bytes": 3257,
+      "sha256": "b99644dfce8767e980836e1ddc8f80c976a964374d82f4f026978b01ba540da2",
+      "category": "carriers"
+    },
+    {
+      "path": "carriers/harbor_shield_appetite_guide.md",
+      "filename": "harbor_shield_appetite_guide.md",
+      "size_bytes": 2105,
+      "sha256": "5ca2d2a7beb06cbae8c58fa364909553449d67e3aa7709503f794a5a76f7b709",
+      "category": "carriers"
+    },
+    {
+      "path": "carriers/harbor_shield_appetite_guide.pdf",
+      "filename": "harbor_shield_appetite_guide.pdf",
+      "size_bytes": 3217,
+      "sha256": "c3d55a375183fb4db9b1b70518d9642a50a826cc90412eabd1c7c8f8c725c3f1",
+      "category": "carriers"
+    },
+    {
+      "path": "carriers/northwind_mutual_appetite_guide.md",
+      "filename": "northwind_mutual_appetite_guide.md",
+      "size_bytes": 2096,
+      "sha256": "23e4e5d793bb134749945a4afb876daaa73a049a695919c9787f23300ec9af35",
+      "category": "carriers"
+    },
+    {
+      "path": "carriers/northwind_mutual_appetite_guide.pdf",
+      "filename": "northwind_mutual_appetite_guide.pdf",
+      "size_bytes": 3204,
+      "sha256": "fc990edebaea78bfc8b80afc36ea71d484ca1a22f875a37be2b792e3075db293",
+      "category": "carriers"
+    },
+    {
+      "path": "carriers/orion_specialty_appetite_guide.md",
+      "filename": "orion_specialty_appetite_guide.md",
+      "size_bytes": 2224,
+      "sha256": "28cff9ab7e181e2b84d0cf77e34991fa6126859dc2de43cd92f0eae607fc4862",
+      "category": "carriers"
+    },
+    {
+      "path": "carriers/orion_specialty_appetite_guide.pdf",
+      "filename": "orion_specialty_appetite_guide.pdf",
+      "size_bytes": 3282,
+      "sha256": "6e58eab259eeefe87f3ec77e98cc9e4a98ec88f78eef96af14476047b751878b",
+      "category": "carriers"
+    },
+    {
+      "path": "carriers/pinecrest_casualty_appetite_guide.md",
+      "filename": "pinecrest_casualty_appetite_guide.md",
+      "size_bytes": 2144,
+      "sha256": "4050473164dcb375adcc6f0ee1cacb0d82a08f65d2be74adab8ed4c79a6dbf64",
+      "category": "carriers"
+    },
+    {
+      "path": "carriers/pinecrest_casualty_appetite_guide.pdf",
+      "filename": "pinecrest_casualty_appetite_guide.pdf",
+      "size_bytes": 3262,
+      "sha256": "e7962f842814371bb8b43c99ac6c7b00c36a3be568352d33c145e2b5bd730c3f",
+      "category": "carriers"
+    },
+    {
+      "path": "carriers/summit_mutual_appetite_guide.md",
+      "filename": "summit_mutual_appetite_guide.md",
+      "size_bytes": 2217,
+      "sha256": "2f740082b440de87961d16dbee5460b0101bc33f50e7c3d5883f84c3174555e7",
+      "category": "carriers"
+    },
+    {
+      "path": "carriers/summit_mutual_appetite_guide.pdf",
+      "filename": "summit_mutual_appetite_guide.pdf",
+      "size_bytes": 3334,
+      "sha256": "1b505b2753ce1afa89a910f9e9e7cb9605cf995b9837ceeaf491c9ee22c1dc10",
+      "category": "carriers"
+    },
+    {
+      "path": "loss_runs/LR_L1_01.pdf",
+      "filename": "LR_L1_01.pdf",
+      "size_bytes": 3401,
+      "sha256": "7e343a5163f04f43cbe11037aaf5861e17a4a31348a62959a34bcc5e2b24b2b9",
+      "category": "loss_runs"
+    },
+    {
+      "path": "loss_runs/LR_L1_01_ground_truth.json",
+      "filename": "LR_L1_01_ground_truth.json",
+      "size_bytes": 5833,
+      "sha256": "f5ef9cf43e0749e5b1cb009594bf6b8897496957f2a8ac48697220c666dc5f4e",
+      "category": "loss_runs"
+    },
+    {
+      "path": "loss_runs/LR_L1_02.pdf",
+      "filename": "LR_L1_02.pdf",
+      "size_bytes": 3489,
+      "sha256": "970985193370b0a299ba735a37ebcfa2c76167c016d152cd147f9583b6bd9cb2",
+      "category": "loss_runs"
+    },
+    {
+      "path": "loss_runs/LR_L1_02_ground_truth.json",
+      "filename": "LR_L1_02_ground_truth.json",
+      "size_bytes": 5525,
+      "sha256": "664ae60ebb9f5beef18c59d77e48d490fa683d0d1714a18811827ef9bacc7911",
+      "category": "loss_runs"
+    },
+    {
+      "path": "loss_runs/LR_L1_03.pdf",
+      "filename": "LR_L1_03.pdf",
+      "size_bytes": 3565,
+      "sha256": "b7c17f4d86e10201070e633fbcb9151593a0a0d8cff393465b59e397f3c092ed",
+      "category": "loss_runs"
+    },
+    {
+      "path": "loss_runs/LR_L1_03_ground_truth.json",
+      "filename": "LR_L1_03_ground_truth.json",
+      "size_bytes": 6324,
+      "sha256": "0d7ae56a4ef283d5c3543e96c38321511d32b4a4152368c0909ef9cb72d6fe19",
+      "category": "loss_runs"
+    },
+    {
+      "path": "loss_runs/LR_L1_04.pdf",
+      "filename": "LR_L1_04.pdf",
+      "size_bytes": 3627,
+      "sha256": "414b1c991dcdcbbe7718f7a76df9977bcdb2fe5af718b26699ee83feb69dcb91",
+      "category": "loss_runs"
+    },
+    {
+      "path": "loss_runs/LR_L1_04_ground_truth.json",
+      "filename": "LR_L1_04_ground_truth.json",
+      "size_bytes": 6378,
+      "sha256": "d63a08bacb6666a9ee65f785ee6d77808349ec419e8f2af6a065b29d56ac39fc",
+      "category": "loss_runs"
+    },
+    {
+      "path": "loss_runs/LR_L2_01.pdf",
+      "filename": "LR_L2_01.pdf",
+      "size_bytes": 3486,
+      "sha256": "edee40202d9275391f37956c11d55a92cd3c2eb77cf438b1efc9e2463fa4892d",
+      "category": "loss_runs"
+    },
+    {
+      "path": "loss_runs/LR_L2_01_ground_truth.json",
+      "filename": "LR_L2_01_ground_truth.json",
+      "size_bytes": 5837,
+      "sha256": "e81cde24969165a1f0a467dc2236256e2efb18c8b97edf13761c588b3ad730be",
+      "category": "loss_runs"
+    },
+    {
+      "path": "loss_runs/LR_L2_02.pdf",
+      "filename": "LR_L2_02.pdf",
+      "size_bytes": 3571,
+      "sha256": "3fd09629fb74e30d68a3971975e406350c8b4247542b94b82d4c5c64dc40b8f7",
+      "category": "loss_runs"
+    },
+    {
+      "path": "loss_runs/LR_L2_02_ground_truth.json",
+      "filename": "LR_L2_02_ground_truth.json",
+      "size_bytes": 5529,
+      "sha256": "472e9f9f3285e0c1b3042b3a2e0bd09b75652ac70dd78c6493a1df9728104060",
+      "category": "loss_runs"
+    },
+    {
+      "path": "loss_runs/LR_L2_03.pdf",
+      "filename": "LR_L2_03.pdf",
+      "size_bytes": 4376,
+      "sha256": "5c6d3ca70cd84ed6fd43f446da60b629777cb2407215e2dcb75bbda1dfd58dd1",
+      "category": "loss_runs"
+    },
+    {
+      "path": "loss_runs/LR_L2_03_ground_truth.json",
+      "filename": "LR_L2_03_ground_truth.json",
+      "size_bytes": 6328,
+      "sha256": "c03b5e15c79c8ed52ce2b6f7997830db97b9969f9584966c9160fdf7cb244194",
+      "category": "loss_runs"
+    },
+    {
+      "path": "loss_runs/LR_L2_04.pdf",
+      "filename": "LR_L2_04.pdf",
+      "size_bytes": 4525,
+      "sha256": "b88b66e27cc6fd755c7eedde3b075beffa06887548a957eda9c35eea9161134b",
+      "category": "loss_runs"
+    },
+    {
+      "path": "loss_runs/LR_L2_04_ground_truth.json",
+      "filename": "LR_L2_04_ground_truth.json",
+      "size_bytes": 6382,
+      "sha256": "359884956ba33e42e1e43e9a672ffbc05e965da066309fb4c8458a4ef9f1a390",
+      "category": "loss_runs"
+    },
+    {
+      "path": "loss_runs/LR_L3_01.pdf",
+      "filename": "LR_L3_01.pdf",
+      "size_bytes": 3063,
+      "sha256": "835097b9204c03d30c7b24193029781a7632a431ea6c2ff6a7240f7672a9a6ab",
+      "category": "loss_runs"
+    },
+    {
+      "path": "loss_runs/LR_L3_01_ground_truth.json",
+      "filename": "LR_L3_01_ground_truth.json",
+      "size_bytes": 5837,
+      "sha256": "320f7bbe10d60e612ac1c7549166068fe9c2a11ef856724a477b86de169576e4",
+      "category": "loss_runs"
+    },
+    {
+      "path": "loss_runs/LR_L3_02.pdf",
+      "filename": "LR_L3_02.pdf",
+      "size_bytes": 3125,
+      "sha256": "a48bdd65547e95d8a118271725e6be2ef94c5b6476430c8ac5b4e985756bea85",
+      "category": "loss_runs"
+    },
+    {
+      "path": "loss_runs/LR_L3_02_ground_truth.json",
+      "filename": "LR_L3_02_ground_truth.json",
+      "size_bytes": 5529,
+      "sha256": "9aa6451850ceb6ba88e9cff417236e2bb8318cbd75828615734f5cde9e53155e",
+      "category": "loss_runs"
+    },
+    {
+      "path": "loss_runs/LR_L3_03.pdf",
+      "filename": "LR_L3_03.pdf",
+      "size_bytes": 3205,
+      "sha256": "de0414815dbc0cfea7d20f98f9e6cbc12f5070f782c77842abb41ca2d104a075",
+      "category": "loss_runs"
+    },
+    {
+      "path": "loss_runs/LR_L3_03_ground_truth.json",
+      "filename": "LR_L3_03_ground_truth.json",
+      "size_bytes": 6328,
+      "sha256": "6eed2726e87795586ccc565e19d387babf1e93a8f451d701908f3c869f102c6b",
+      "category": "loss_runs"
+    },
+    {
+      "path": "loss_runs/LR_L3_04.pdf",
+      "filename": "LR_L3_04.pdf",
+      "size_bytes": 3248,
+      "sha256": "f5e99e177e13606ef38507ef62eaec94b7bdf99686554dcfd1415f7443f3f0b0",
+      "category": "loss_runs"
+    },
+    {
+      "path": "loss_runs/LR_L3_04_ground_truth.json",
+      "filename": "LR_L3_04_ground_truth.json",
+      "size_bytes": 6382,
+      "sha256": "2d58d8eceafb20e8a9b5a1ebd5a7ec875c2680a421da40d302dbcc8db15714e1",
+      "category": "loss_runs"
+    },
+    {
+      "path": "loss_runs/LR_L4_01.pdf",
+      "filename": "LR_L4_01.pdf",
+      "size_bytes": 3389,
+      "sha256": "51ac80801085a4829decea31989dcf0d1fbca927697d8af5f8ff258f2a9af4c1",
+      "category": "loss_runs"
+    },
+    {
+      "path": "loss_runs/LR_L4_01_ground_truth.json",
+      "filename": "LR_L4_01_ground_truth.json",
+      "size_bytes": 5835,
+      "sha256": "13b0744ef0292b501c59e5bf7aac971011c8385a6f74cd0ccededfe0c5710f5a",
+      "category": "loss_runs"
+    },
+    {
+      "path": "loss_runs/LR_L4_02.pdf",
+      "filename": "LR_L4_02.pdf",
+      "size_bytes": 3513,
+      "sha256": "7bcb196821cfe6e745274fedbb1a3fd29c9328ffd9694bfa7c39365111da7175",
+      "category": "loss_runs"
+    },
+    {
+      "path": "loss_runs/LR_L4_02_ground_truth.json",
+      "filename": "LR_L4_02_ground_truth.json",
+      "size_bytes": 5527,
+      "sha256": "27a2fbed1b9b1475958ab5862670d2d6bb2eaedf8c989e6f366f23c9c63df81b",
+      "category": "loss_runs"
+    },
+    {
+      "path": "loss_runs/LR_L4_03.pdf",
+      "filename": "LR_L4_03.pdf",
+      "size_bytes": 3609,
+      "sha256": "0760417d93e7d3adfe46ce573eeea2c17a37fbf2caeab2d7be3949a880a5eb45",
+      "category": "loss_runs"
+    },
+    {
+      "path": "loss_runs/LR_L4_03_ground_truth.json",
+      "filename": "LR_L4_03_ground_truth.json",
+      "size_bytes": 6326,
+      "sha256": "17df11bbdb235baf3a5695015784dbd9d62b1cfef3079a015020038476cecd16",
+      "category": "loss_runs"
+    },
+    {
+      "path": "loss_runs/LR_L4_04.pdf",
+      "filename": "LR_L4_04.pdf",
+      "size_bytes": 3690,
+      "sha256": "5efa698b944a0e7d290fd3ad5257ce3216b0f1553316fb55f8013790ad9bb567",
+      "category": "loss_runs"
+    },
+    {
+      "path": "loss_runs/LR_L4_04_ground_truth.json",
+      "filename": "LR_L4_04_ground_truth.json",
+      "size_bytes": 6380,
+      "sha256": "713eb6ef7be67c3dc2502c960f77093bd7c1e1cc6f85518251afd522c85d0b0e",
+      "category": "loss_runs"
+    },
+    {
+      "path": "loss_runs/LR_L5_01.xlsx",
+      "filename": "LR_L5_01.xlsx",
+      "size_bytes": 6396,
+      "sha256": "a5c072a8ea3d5c4567a3045d5c926b914f60bc68e013dae2e9ce40dfae2862b6",
+      "category": "loss_runs"
+    },
+    {
+      "path": "loss_runs/LR_L5_01_ground_truth.json",
+      "filename": "LR_L5_01_ground_truth.json",
+      "size_bytes": 5832,
+      "sha256": "17689517f534b2eb34ca374f2dfe6ded22743b85e84b8dbbd8feaee27dd314c6",
+      "category": "loss_runs"
+    },
+    {
+      "path": "loss_runs/LR_L5_02.xlsx",
+      "filename": "LR_L5_02.xlsx",
+      "size_bytes": 6461,
+      "sha256": "5a812d12e9968693e284e4630d317a9a9d30d2a470c319631cefe2784169601b",
+      "category": "loss_runs"
+    },
+    {
+      "path": "loss_runs/LR_L5_02_ground_truth.json",
+      "filename": "LR_L5_02_ground_truth.json",
+      "size_bytes": 5524,
+      "sha256": "753bd6e91de50723ee738f7357cfa7b1743e8fb9578c6e7f722c5fb9e86c2bdf",
+      "category": "loss_runs"
+    },
+    {
+      "path": "loss_runs/LR_L5_03.xlsx",
+      "filename": "LR_L5_03.xlsx",
+      "size_bytes": 6516,
+      "sha256": "eae884dd447e36befaa181faa32f8e650a6ff526d4b3358ace31f4d4ed5a3bcc",
+      "category": "loss_runs"
+    },
+    {
+      "path": "loss_runs/LR_L5_03_ground_truth.json",
+      "filename": "LR_L5_03_ground_truth.json",
+      "size_bytes": 6323,
+      "sha256": "b0f9f876f885c96902e459a7c0e8a867e12b44c8d5887e0e5bc8398960637ad8",
+      "category": "loss_runs"
+    },
+    {
+      "path": "loss_runs/LR_L5_04.xlsx",
+      "filename": "LR_L5_04.xlsx",
+      "size_bytes": 6568,
+      "sha256": "d3cec1bea6e8f34ba5588915c48467d537e387b53b95910e549b17764d363593",
+      "category": "loss_runs"
+    },
+    {
+      "path": "loss_runs/LR_L5_04_ground_truth.json",
+      "filename": "LR_L5_04_ground_truth.json",
+      "size_bytes": 6377,
+      "sha256": "8bb7d1d3b294c8ceb39b76e7c7937e68a5258a5b91113185bd8f02390e81ae2e",
+      "category": "loss_runs"
+    },
+    {
+      "path": "loss_runs/LR_L6_01.pdf",
+      "filename": "LR_L6_01.pdf",
+      "size_bytes": 2332,
+      "sha256": "9f3645167e4aa2dca5ba225e365e0c38683c02fcf3ae6928637b3d31d5fe8e4c",
+      "category": "loss_runs"
+    },
+    {
+      "path": "loss_runs/LR_L6_01_ground_truth.json",
+      "filename": "LR_L6_01_ground_truth.json",
+      "size_bytes": 5831,
+      "sha256": "fc8187fc27bdf1e56c2dc09d00a82c7bfcd69b0af54f6356e53e130538714dc1",
+      "category": "loss_runs"
+    },
+    {
+      "path": "loss_runs/LR_L6_02.pdf",
+      "filename": "LR_L6_02.pdf",
+      "size_bytes": 2371,
+      "sha256": "31d316014ccaa4c45913a712130cfe15127e459ab5d57813393166c40b28dc43",
+      "category": "loss_runs"
+    },
+    {
+      "path": "loss_runs/LR_L6_02_ground_truth.json",
+      "filename": "LR_L6_02_ground_truth.json",
+      "size_bytes": 5523,
+      "sha256": "f80aa0bec910ab8309c774f498b3a61dbd268e6712c6fc02e97f0b0c9b5f1788",
+      "category": "loss_runs"
+    },
+    {
+      "path": "loss_runs/LR_L6_03.pdf",
+      "filename": "LR_L6_03.pdf",
+      "size_bytes": 2404,
+      "sha256": "f9e16749dbfa1dfedcacbbcaae5e81276313a38b7fc7a153c20bebdb60c433ec",
+      "category": "loss_runs"
+    },
+    {
+      "path": "loss_runs/LR_L6_03_ground_truth.json",
+      "filename": "LR_L6_03_ground_truth.json",
+      "size_bytes": 6322,
+      "sha256": "8421e225cb38fd64c69c83595998dc7941b63da5cd33df4ccae7b0bc80154194",
+      "category": "loss_runs"
+    },
+    {
+      "path": "loss_runs/LR_L6_04.pdf",
+      "filename": "LR_L6_04.pdf",
+      "size_bytes": 2426,
+      "sha256": "ea43f11e322cbf2d5892894b06be5ea9a1fe4eb1233bea8f86f6881dd5b57152",
+      "category": "loss_runs"
+    },
+    {
+      "path": "loss_runs/LR_L6_04_ground_truth.json",
+      "filename": "LR_L6_04_ground_truth.json",
+      "size_bytes": 6376,
+      "sha256": "c7d6031dda65ff38a85a4b6b70fc88072785f08f1b82e8e208e1e503b5323af1",
+      "category": "loss_runs"
+    },
+    {
+      "path": "submissions/synthetic_submissions.json",
+      "filename": "synthetic_submissions.json",
+      "size_bytes": 11273,
+      "sha256": "6222394222b03e3fb9c90b31c6e86de0f56e940287bcb51c396136615a58a85b",
+      "category": "submissions"
+    }
+  ]
+}

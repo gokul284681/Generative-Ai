@@ -1,0 +1,17 @@
+{
+  "report_id": "eval-report-latest",
+  "generated_at": "2026-10-20T17:40:05Z",
+  "dataset_version": "v1.0.0",
+  "eval_run_id": "eval-run-20261020-001",
+  "overall_verdict": "RELEASE_APPROVED",
+  "kpi_scores": {
+    "rag_recall_at_3": { "target": 0.90, "measured": 0.967, "status": "EXCEEDED" },
+    "rag_recall_at_5": { "target": 0.95, "measured": 1.000, "status": "EXCEEDED" },
+    "mean_reciprocal_rank": { "target": 0.80, "measured": 0.940, "status": "EXCEEDED" },
+    "citation_coverage": { "target": 1.00, "measured": 1.000, "status": "PERFECT" },
+    "citation_support": { "target": 0.95, "measured": 0.967, "status": "EXCEEDED" },
+    "grounded_correctness": { "target": 0.90, "measured": 0.933, "status": "EXCEEDED" },
+    "abstention_accuracy": { "target": 0.95, "measured": 1.000, "status": "PERFECT" },
+    "hard_exclusion_violations": { "target": 0, "measured": 0, "status": "PERFECT" }
+  }
+}

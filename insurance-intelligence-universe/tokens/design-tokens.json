@@ -1,0 +1,87 @@
+{
+  "$schema": "https://tr.designtokens.org/format/1.0.0",
+  "brand": "Insurance Intelligence Universe",
+  "version": "1.0.0",
+  "color": {
+    "primary": {
+      "deepNavy": { "value": "#0B132B", "description": "Primary anchor dark ink & dark mode canvas" },
+      "midnightNavy": { "value": "#111B3A", "description": "Elevated dark surface & sidebar anchor" },
+      "electricBlue": { "value": "#2563EB", "description": "Primary interactive CTA & focus ring" },
+      "royalPurple": { "value": "#6D28D9", "description": "AI-powered intelligence & gamification accent" },
+      "cyan": { "value": "#06B6D4", "description": "Active data pipeline & telemetry accent" },
+      "mintGreen": { "value": "#10B981", "description": "Verified processing & healthy SLA" }
+    },
+    "supporting": {
+      "softLavender": { "value": "#EDE9FE" },
+      "skyBlue": { "value": "#E0F2FE" },
+      "lightGrey": { "value": "#F1F5F9" },
+      "offWhite": { "value": "#F8FAFC" },
+      "warmNeutral": { "value": "#FBF9F6" }
+    },
+    "semantic": {
+      "success": { "light": "#059669", "dark": "#34D399", "surfaceLight": "#ECFDF5", "surfaceDark": "rgba(16, 185, 129, 0.14)" },
+      "warning": { "light": "#D97706", "dark": "#FBBF24", "surfaceLight": "#FFFBEB", "surfaceDark": "rgba(245, 158, 11, 0.14)" },
+      "critical": { "light": "#DC2626", "dark": "#F87171", "surfaceLight": "#FEF2F2", "surfaceDark": "rgba(239, 68, 68, 0.15)" },
+      "info": { "light": "#2563EB", "dark": "#60A5FA", "surfaceLight": "#EFF6FF", "surfaceDark": "rgba(59, 130, 246, 0.15)" },
+      "ai": { "light": "#6D28D9", "dark": "#A78BFA", "surfaceLight": "#F5F3FF", "surfaceDark": "rgba(139, 92, 246, 0.16)" }
+    },
+    "themes": {
+      "light": {
+        "bgCanvas": "#F8FAFC",
+        "bgWarm": "#FBF9F6",
+        "bgSurface": "#FFFFFF",
+        "bgGlass": "rgba(255, 255, 255, 0.78)",
+        "bgSubtle": "#F1F5F9",
+        "border": "rgba(15, 23, 42, 0.09)",
+        "borderStrong": "rgba(15, 23, 42, 0.16)",
+        "textPrimary": "#0B132B",
+        "textSecondary": "#334155",
+        "textMuted": "#64748B"
+      },
+      "dark": {
+        "bgCanvas": "#070C1B",
+        "bgWarm": "#0B132B",
+        "bgSurface": "#101935",
+        "bgGlass": "rgba(16, 25, 53, 0.78)",
+        "bgSubtle": "#162244",
+        "border": "rgba(148, 163, 184, 0.16)",
+        "borderStrong": "rgba(148, 163, 184, 0.28)",
+        "textPrimary": "#F8FAFC",
+        "textSecondary": "#CBD5E1",
+        "textMuted": "#94A3B8"
+      }
+    }
+  },
+  "typography": {
+    "fontDisplay": "'Plus Jakarta Sans', 'Inter', system-ui, sans-serif",
+    "fontSans": "'Inter', system-ui, -apple-system, sans-serif",
+    "fontMono": "'JetBrains Mono', ui-monospace, monospace",
+    "scale": {
+      "hero": { "size": "2rem", "lineHeight": "1.2", "weight": 700 },
+      "h1": { "size": "1.5rem", "lineHeight": "1.25", "weight": 700 },
+      "h2": { "size": "1.125rem", "lineHeight": "1.35", "weight": 600 },
+      "body": { "size": "0.875rem", "lineHeight": "1.5", "weight": 400 },
+      "caption": { "size": "0.75rem", "lineHeight": "1.4", "weight": 500 },
+      "mono": { "size": "0.8125rem", "lineHeight": "1.45", "weight": 500 }
+    }
+  },
+  "elevation": {
+    "bentoRest": "0 8px 24px -8px rgba(11, 19, 43, 0.08), 0 1px 3px rgba(11, 19, 43, 0.04)",
+    "bentoHover": "0 20px 40px -12px rgba(37, 99, 235, 0.16), 0 4px 12px rgba(109, 40, 217, 0.08)",
+    "floating3D": "0 24px 48px -16px rgba(11, 19, 43, 0.22), inset 0 1px 0 rgba(255, 255, 255, 0.45)",
+    "neumorphicSoft": "6px 6px 14px rgba(11, 19, 43, 0.06), -4px -4px 12px rgba(255, 255, 255, 0.8)"
+  },
+  "radius": {
+    "card": "20px",
+    "panel": "16px",
+    "control": "12px",
+    "pill": "9999px"
+  },
+  "motion": {
+    "fastMs": 160,
+    "normalMs": 260,
+    "slowMs": 420,
+    "springSnappy": { "stiffness": 380, "damping": 30 },
+    "springFloat": { "stiffness": 180, "damping": 22 }
+  }
+}

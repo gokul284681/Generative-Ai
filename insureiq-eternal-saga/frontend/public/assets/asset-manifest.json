@@ -1,0 +1,61 @@
+{
+  "project": "INSUREIQ Web UI/UX",
+  "recommended_formats": {
+    "static_backgrounds": "WebP / AVIF (1920x1080 & 3840x2160 4K)",
+    "animated_backgrounds": "MP4 (H.264) & WebM (VP9) seamless 6-8s loops, muted, < 4MB",
+    "icons": "SVG + WebP 3D transparent PNGs (256x256)",
+    "micro_animations": "Lottie JSON (.json) or Rive (.riv)"
+  },
+  "screens": [
+    {
+      "route": "/login",
+      "name": "Login Portal",
+      "background_image": "public/assets/backgrounds/01_login_rama_hero.png",
+      "animated_loop": "public/assets/animations/01_login_rama_hero.mp4",
+      "layout": "Left-weighted hero art; right-aligned glassmorphic login card"
+    },
+    {
+      "route": "/dashboard",
+      "name": "Ayodhya \u2014 Command Center",
+      "background_image": "public/assets/backgrounds/02_ayodhya_dashboard.png",
+      "animated_loop": "public/assets/animations/02_ayodhya_dashboard.mp4",
+      "layout": "Left sidebar, top hero banner, Document Processing Journey stepper, KPI cards, AI Agent Command Centre, Ask Hanuman widget"
+    },
+    {
+      "route": "/classification",
+      "name": "Dandakaranya \u2014 Classification Engine",
+      "background_image": "public/assets/backgrounds/03_dandakaranya_classification.png",
+      "animated_loop": "public/assets/animations/03_dandakaranya_classification.mp4",
+      "layout": "Center sacred tree with floating interactive Health, Life, Auto, Property category nodes"
+    },
+    {
+      "route": "/exceptions",
+      "name": "Lanka \u2014 Exception Management",
+      "background_image": "public/assets/backgrounds/04_lanka_exceptions.png",
+      "animated_loop": "public/assets/animations/04_lanka_exceptions.mp4",
+      "layout": "Left dark negative space for Pending Exceptions queue, policy mismatch & missing docs drawer"
+    },
+    {
+      "route": "/command-centre",
+      "name": "AI Command Centre \u2014 Live Monitoring",
+      "background_image": "public/assets/backgrounds/05_ai_command_centre.png",
+      "animated_loop": "public/assets/animations/05_ai_command_centre.mp4",
+      "layout": "Holographic globe center, live agent telemetry cards (Active Agents, Processing, Completed, Exceptions)"
+    },
+    {
+      "route": "/assistant",
+      "name": "Ask Hanuman AI Assistant Widget",
+      "avatar_image": "public/assets/characters/06_hanuman_assistant_avatar.png",
+      "layout": "Floating bottom-right conversational widget with voice & chat input"
+    }
+  ],
+  "additional_assets_needed": [
+    "Hanuman's Mission (Data Extraction) 16:9 background",
+    "Ram Setu (Processing Pipeline) 16:9 background",
+    "Return to Ayodhya (Completion Celebration) 16:9 background",
+    "Login Successful (Arrow Bullseye) transition animation / Lottie",
+    "Character avatars: Lord Rama (Orchestrator), Sita (Strength/Compliance), Lakshmana (Validator), Jatayu (Quality Guard), Jambavan (Knowledge), Ravana (Exception/Challenger)",
+    "Transparent 3D UI Icon Pack (Upload, OCR, Extraction, Classification, Validation, Analytics, AI Agent, Workflow)",
+    "INSUREIQ Vector Logo (SVG) + Favicon set (16x16, 32x32, 180x180, 512x512)"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "insureiq-unified-platform",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Unified Character-Driven AI Commercial Insurance Application",
+  "scripts": {
+    "dev:frontend": "cd frontend && npm run dev",
+    "dev:backend": "uvicorn backend.main:app --reload --port 8000",
+    "build:frontend": "cd frontend && npm run build",
+    "test:backend": "pytest tests -v",
+    "build:inventory": "python character-data/build_inventory.py"
+  }
+}

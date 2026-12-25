@@ -1,0 +1,189 @@
+{
+  "started_at": "2026-12-10T09:32:58.345791+00:00",
+  "base_url": "http://127.0.0.1:3010",
+  "api_base": "http://127.0.0.1:8010/api/v1",
+  "browser_executable": "C:\\Program Files (x86)\\Google\\Chrome\\Application\\chrome.exe",
+  "steps": [
+    {
+      "step": "01_sanctuary_loading_and_arcs",
+      "status": "PASS",
+      "duration_sec": 6.85,
+      "detail": "Loaded / Sanctuary Diorama, triggered Sita & Hanuman Character Arcs + 3D Hall .glb"
+    },
+    {
+      "step": "02_login_victory_and_dashboard",
+      "status": "PASS",
+      "duration_sec": 7.35,
+      "detail": "Arrow struck enemy gate in victory & entered /dashboard"
+    },
+    {
+      "step": "03_single_upload_and_extract",
+      "status": "PASS",
+      "duration_sec": 6.81,
+      "detail": "Uploaded E2E_Live_Apex_Renewal_2026.pdf -> id=e98cf635-55a1-42ee-8b29-2c57cb87e3fd"
+    },
+    {
+      "step": "04_three_panel_pdf_workspace",
+      "status": "PASS",
+      "duration_sec": 6.19,
+      "detail": "Opened 3-panel workspace (3 canvas rendered, field highlighted, audited_edit=True)"
+    },
+    {
+      "step": "05_bulk_upload",
+      "status": "PASS",
+      "duration_sec": 1.58,
+      "detail": "Visited /bulk-upload cleanly"
+    },
+    {
+      "step": "06_repository",
+      "status": "PASS",
+      "duration_sec": 1.38,
+      "detail": "Visited /repository cleanly"
+    },
+    {
+      "step": "07_classification",
+      "status": "PASS",
+      "duration_sec": 2.0,
+      "detail": "Visited /classification cleanly"
+    },
+    {
+      "step": "08_ocr_scanner",
+      "status": "PASS",
+      "duration_sec": 1.37,
+      "detail": "Visited /ocr cleanly"
+    },
+    {
+      "step": "09_extraction_chamber",
+      "status": "PASS",
+      "duration_sec": 1.59,
+      "detail": "Visited /extraction cleanly"
+    },
+    {
+      "step": "10_comparison",
+      "status": "PASS",
+      "duration_sec": 1.66,
+      "detail": "Visited /comparison cleanly"
+    },
+    {
+      "step": "11_validation",
+      "status": "PASS",
+      "duration_sec": 1.48,
+      "detail": "Visited /validation cleanly"
+    },
+    {
+      "step": "12_completeness",
+      "status": "PASS",
+      "duration_sec": 1.39,
+      "detail": "Visited /completeness cleanly"
+    },
+    {
+      "step": "13_duplicates",
+      "status": "PASS",
+      "duration_sec": 1.33,
+      "detail": "Visited /duplicates cleanly"
+    },
+    {
+      "step": "14_quality_control",
+      "status": "PASS",
+      "duration_sec": 1.19,
+      "detail": "Visited /quality-control cleanly"
+    },
+    {
+      "step": "15_exceptions",
+      "status": "PASS",
+      "duration_sec": 1.57,
+      "detail": "Executed Exception action in Lanka (triggered Jatayu Character Arc)"
+    },
+    {
+      "step": "16_human_review",
+      "status": "PASS",
+      "duration_sec": 1.45,
+      "detail": "Visited /human-review cleanly"
+    },
+    {
+      "step": "17_knowledge_rag",
+      "status": "PASS",
+      "duration_sec": 2.58,
+      "detail": "Executed RAG query with verified citations"
+    },
+    {
+      "step": "18_ai_agents_execute",
+      "status": "PASS",
+      "duration_sec": 1.6,
+      "detail": "Executed typed AI agent telemetry step on /agents"
+    },
+    {
+      "step": "19_command_centre",
+      "status": "PASS",
+      "duration_sec": 1.75,
+      "detail": "Visited Live Agent Command Centre (/command-centre)"
+    },
+    {
+      "step": "20_ram_setu_workflows",
+      "status": "PASS",
+      "duration_sec": 3.17,
+      "detail": "Executed Ram Setu 13-stage bridge workflow"
+    },
+    {
+      "step": "21_underwriting_human_decision",
+      "status": "PASS",
+      "duration_sec": 2.85,
+      "detail": "Recorded human underwriting approval with rationale"
+    },
+    {
+      "step": "22_analytics",
+      "status": "PASS",
+      "duration_sec": 1.52,
+      "detail": "Visited /analytics cleanly"
+    },
+    {
+      "step": "22b_royal_reports_certificates",
+      "status": "PASS",
+      "duration_sec": 1.61,
+      "detail": "Visited /reports cleanly"
+    },
+    {
+      "step": "23_audit_trail",
+      "status": "PASS",
+      "duration_sec": 1.79,
+      "detail": "Visited /audit cleanly"
+    },
+    {
+      "step": "24_admin_governance",
+      "status": "PASS",
+      "duration_sec": 1.51,
+      "detail": "Visited /admin cleanly"
+    },
+    {
+      "step": "25_world_map",
+      "status": "PASS",
+      "duration_sec": 1.54,
+      "detail": "Visited /world-map cleanly"
+    },
+    {
+      "step": "26_storyboard_and_modes",
+      "status": "PASS",
+      "duration_sec": 7.09,
+      "detail": "Verified 7 Kandas, 10 Characters, 15 Sacred Places & Professional/Epic mode toggle"
+    }
+  ],
+  "console_errors": [],
+  "page_errors": [],
+  "http_errors": [],
+  "created_document": {
+    "id": "e98cf635-55a1-42ee-8b29-2c57cb87e3fd",
+    "filename": "E2E_Live_Apex_Renewal_2026.pdf"
+  },
+  "video_webm": "C:\\Users\\Admin\\Desktop\\New folder\\insureiq-eternal-saga\\artifacts\\insureiq_e2e_lifecycle.webm",
+  "video_mp4": "C:\\Users\\Admin\\Desktop\\New folder\\insureiq-eternal-saga\\artifacts\\insureiq_e2e_lifecycle.mp4",
+  "artifact_mp4": "C:\\Users\\Admin\\.gemini\\antigravity\\brain\\6bf08323-695c-4233-8ee7-0d8e0b6d3442\\insureiq_e2e_lifecycle.mp4",
+  "finished_at": "2026-12-10T09:35:16.860584+00:00",
+  "summary": {
+    "total_steps": 27,
+    "passed_steps": 27,
+    "failed_steps": 0,
+    "console_error_count": 0,
+    "page_error_count": 0,
+    "http_error_count": 0
+  }
+}

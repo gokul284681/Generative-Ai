@@ -1,0 +1,25 @@
+{
+  "evaluation_suite_name": "InsureIQ Commercial RAG & Agent Evaluation",
+  "version": "1.0.0",
+  "parameters": {
+    "dense_embedding_model": "all-MiniLM-L6-v2",
+    "sparse_algorithm": "BM25",
+    "fusion_algorithm": "Reciprocal Rank Fusion (RRF)",
+    "rrf_k_parameter": 60,
+    "confidence_abstention_threshold": 0.35,
+    "max_context_chunks": 3,
+    "max_completion_tokens": 500,
+    "temperature": 0.0,
+    "random_seed": 42
+  },
+  "acceptance_thresholds": {
+    "recall_at_3": 0.90,
+    "recall_at_5": 0.95,
+    "mean_reciprocal_rank": 0.80,
+    "citation_coverage": 1.00,
+    "citation_support": 0.95,
+    "grounded_correctness": 0.90,
+    "abstention_accuracy": 0.95,
+    "hard_exclusion_violations": 0
+  }
+}

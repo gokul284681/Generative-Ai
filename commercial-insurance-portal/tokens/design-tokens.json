@@ -1,0 +1,97 @@
+{
+  "$schema": "https://tr.designtokens.org/format/",
+  "meta": {
+    "name": "Commercial Insurance Document Processing Portal",
+    "version": "1.0.0",
+    "designDirection": ["Enterprise Minimalism", "Swiss Grid", "Bento Grid"],
+    "accessibilityTarget": "WCAG 2.2 AA"
+  },
+  "color": {
+    "light": {
+      "primary": { "$value": "#555ED6", "$type": "color", "$description": "Primary interactive brand accent (Light)" },
+      "primaryHover": { "$value": "#444CC0", "$type": "color" },
+      "primarySubtle": { "$value": "#EEF0FC", "$type": "color" },
+      "appBackground": { "$value": "#F6F7FB", "$type": "color" },
+      "surface": { "$value": "#FFFFFF", "$type": "color" },
+      "secondarySurface": { "$value": "#EEF1F7", "$type": "color" },
+      "mainText": { "$value": "#20243A", "$type": "color" },
+      "secondaryText": { "$value": "#667085", "$type": "color" },
+      "border": { "$value": "#E2E6EF", "$type": "color" },
+      "borderStrong": { "$value": "#CBD2E1", "$type": "color" }
+    },
+    "dark": {
+      "primary": { "$value": "#858BFF", "$type": "color", "$description": "Primary interactive brand accent (Dark)" },
+      "primaryHover": { "$value": "#9AA0FF", "$type": "color" },
+      "primarySubtle": { "$value": "#242A4A", "$type": "color" },
+      "appBackground": { "$value": "#111522", "$type": "color" },
+      "surface": { "$value": "#191F30", "$type": "color" },
+      "secondarySurface": { "$value": "#222A3D", "$type": "color" },
+      "mainText": { "$value": "#EDF0FA", "$type": "color" },
+      "secondaryText": { "$value": "#A4ADC1", "$type": "color" },
+      "border": { "$value": "#303A50", "$type": "color" },
+      "borderStrong": { "$value": "#43506C", "$type": "color" }
+    },
+    "semantic": {
+      "success": { "$value": "#16865B", "$type": "color" },
+      "successBgLight": { "$value": "#E9F7F1", "$type": "color" },
+      "successBgDark": { "$value": "#123529", "$type": "color" },
+      "warning": { "$value": "#C78B20", "$type": "color" },
+      "warningBgLight": { "$value": "#FDF5E6", "$type": "color" },
+      "warningBgDark": { "$value": "#362B14", "$type": "color" },
+      "error": { "$value": "#CF4545", "$type": "color" },
+      "errorBgLight": { "$value": "#FCECEC", "$type": "color" },
+      "errorBgDark": { "$value": "#3B1B20", "$type": "color" },
+      "info": { "$value": "#3678C8", "$type": "color" },
+      "infoBgLight": { "$value": "#EAF2FC", "$type": "color" },
+      "infoBgDark": { "$value": "#162A45", "$type": "color" }
+    }
+  },
+  "typography": {
+    "fontFamily": {
+      "heading": { "$value": "'Manrope', system-ui, -apple-system, sans-serif", "$type": "fontFamily" },
+      "body": { "$value": "'DM Sans', system-ui, -apple-system, sans-serif", "$type": "fontFamily" },
+      "mono": { "$value": "'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace", "$type": "fontFamily" }
+    },
+    "fontFeature": {
+      "numeric": { "$value": "tabular-nums", "$type": "other" }
+    },
+    "scale": {
+      "display": { "fontSize": "28px", "lineHeight": "36px", "fontWeight": "700", "letterSpacing": "-0.02em" },
+      "h1": { "fontSize": "22px", "lineHeight": "30px", "fontWeight": "700", "letterSpacing": "-0.015em" },
+      "h2": { "fontSize": "18px", "lineHeight": "26px", "fontWeight": "600", "letterSpacing": "-0.01em" },
+      "h3": { "fontSize": "15px", "lineHeight": "22px", "fontWeight": "600" },
+      "body": { "fontSize": "14px", "lineHeight": "20px", "fontWeight": "400" },
+      "bodyMedium": { "fontSize": "14px", "lineHeight": "20px", "fontWeight": "500" },
+      "caption": { "fontSize": "12px", "lineHeight": "16px", "fontWeight": "500" },
+      "micro": { "fontSize": "11px", "lineHeight": "14px", "fontWeight": "600", "letterSpacing": "0.04em" }
+    }
+  },
+  "spacing": {
+    "base": { "$value": "8px", "$type": "dimension" },
+    "xs": { "$value": "4px", "$type": "dimension", "$description": "Compact internal spacing" },
+    "sm": { "$value": "8px", "$type": "dimension", "$description": "Standard spacing" },
+    "md": { "$value": "16px", "$type": "dimension", "$description": "Component spacing" },
+    "lg": { "$value": "24px", "$type": "dimension", "$description": "Card and section spacing" },
+    "xl": { "$value": "32px", "$type": "dimension", "$description": "Major section spacing" },
+    "2xl": { "$value": "48px", "$type": "dimension", "$description": "Page-level separation" }
+  },
+  "radius": {
+    "sm": { "$value": "6px", "$type": "dimension" },
+    "md": { "$value": "8px", "$type": "dimension" },
+    "lg": { "$value": "12px", "$type": "dimension" },
+    "pill": { "$value": "9999px", "$type": "dimension" }
+  },
+  "layout": {
+    "sidebarExpanded": { "$value": "248px", "$type": "dimension" },
+    "sidebarCollapsed": { "$value": "72px", "$type": "dimension" },
+    "headerHeight": { "$value": "64px", "$type": "dimension" },
+    "contentPadding": { "$value": "24px", "$type": "dimension" },
+    "tableRowMinHeight": { "$value": "48px", "$type": "dimension" },
+    "tableRowMaxHeight": { "$value": "56px", "$type": "dimension" },
+    "docWorkspaceSplit": {
+      "leftPanel": { "$value": "22%", "$type": "other" },
+      "centrePanel": { "$value": "53%", "$type": "other" },
+      "rightPanel": { "$value": "25%", "$type": "other" }
+    }
+  }
+}

@@ -1,0 +1,465 @@
+{
+  "meta": {
+    "title": "INSUREIQ x Ramayana Interactive Storyboard",
+    "subtitle": "Ancient Wisdom. Modern Insurance.",
+    "version": "3.0.0-final",
+    "totalKandas": 7,
+    "totalCharacters": 10,
+    "totalPlaces": 15,
+    "totalIcons": 10,
+    "formatsIncluded": [
+      "PNG",
+      "WebP",
+      "ICO/Favicons"
+    ]
+  },
+  "brand": {
+    "logoEmblemPng": "/assets/brand/insureiq_logo_emblem.png",
+    "logoEmblemWebp": "/assets/brand/insureiq_logo_emblem.webp",
+    "holographicDocPng": "/assets/ui/holographic_document.png",
+    "holographicDocWebp": "/assets/ui/holographic_document.webp",
+    "loginSuccessHeroPng": "/assets/backgrounds/01b_login_success_bullseye.png",
+    "loginSuccessHeroWebp": "/assets/backgrounds/01b_login_success_bullseye.webp",
+    "sanjeevaniMissionPng": "/assets/backgrounds/05b_hanuman_sanjeevani_mission.png",
+    "sanjeevaniMissionWebp": "/assets/backgrounds/05b_hanuman_sanjeevani_mission.webp"
+  },
+  "icons": {
+    "upload": {
+      "png": "/assets/icons/icon_upload.png",
+      "webp": "/assets/icons/icon_upload.webp"
+    },
+    "ocr": {
+      "png": "/assets/icons/icon_ocr.png",
+      "webp": "/assets/icons/icon_ocr.webp"
+    },
+    "extraction": {
+      "png": "/assets/icons/icon_extraction.png",
+      "webp": "/assets/icons/icon_extraction.webp"
+    },
+    "classification": {
+      "png": "/assets/icons/icon_classification.png",
+      "webp": "/assets/icons/icon_classification.webp"
+    },
+    "validation": {
+      "png": "/assets/icons/icon_validation.png",
+      "webp": "/assets/icons/icon_validation.webp"
+    },
+    "analytics": {
+      "png": "/assets/icons/icon_analytics.png",
+      "webp": "/assets/icons/icon_analytics.webp"
+    },
+    "aiAgent": {
+      "png": "/assets/icons/icon_ai_agent.png",
+      "webp": "/assets/icons/icon_ai_agent.webp"
+    },
+    "workflow": {
+      "png": "/assets/icons/icon_workflow.png",
+      "webp": "/assets/icons/icon_workflow.webp"
+    },
+    "qualityCheck": {
+      "png": "/assets/icons/icon_quality_check.png",
+      "webp": "/assets/icons/icon_quality_check.webp"
+    },
+    "exception": {
+      "png": "/assets/icons/icon_exception.png",
+      "webp": "/assets/icons/icon_exception.webp"
+    }
+  },
+  "kandas": [
+    {
+      "id": 1,
+      "slug": "bala-kanda",
+      "name": "Bala Kanda",
+      "englishTitle": "The Book of Youth",
+      "insureiqStage": "Onboarding & Authentication",
+      "route": "/login",
+      "themeColor": "#00D4FF",
+      "heroImage": "/assets/backgrounds/kanda_01_mithila_bow.png",
+      "heroWebp": "/assets/backgrounds/kanda_01_mithila_bow.webp",
+      "summary": "Divine birth of Rama and his brothers in Ayodhya, Sage Vishwamitra's training, slaying of Tataka, breaking Shiva's bow Pinaka in Mithila, and marriage to Sita.",
+      "keyMilestones": [
+        "Putrakameshti Yajna & Birth of the four princes",
+        "Protection of Vishwamitra's Yajna at Siddhashrama",
+        "Liberation of Ahalya",
+        "Breaking of Pinaka & Royal Wedding in Mithila"
+      ]
+    },
+    {
+      "id": 2,
+      "slug": "ayodhya-kanda",
+      "name": "Ayodhya Kanda",
+      "englishTitle": "The Book of Ayodhya",
+      "insureiqStage": "Command Center & Governance",
+      "route": "/dashboard",
+      "themeColor": "#F5B731",
+      "heroImage": "/assets/backgrounds/02_ayodhya_dashboard.png",
+      "heroWebp": "/assets/backgrounds/02_ayodhya_dashboard.webp",
+      "summary": "Kaikeyi invokes two boons exiling Rama for 14 years. Sita and Lakshmana join him; Dasharatha passes away; Bharata rules as regent from Nandigram using Rama's padukas.",
+      "keyMilestones": [
+        "Coronation announcement & Kaikeyi's two boons",
+        "Departure of Rama, Sita, and Lakshmana",
+        "Crossing the Ganga with Guha at Shringaverapura",
+        "Bharata's reunion at Chitrakoot & Paduka regency"
+      ]
+    },
+    {
+      "id": 3,
+      "slug": "aranya-kanda",
+      "name": "Aranya Kanda",
+      "englishTitle": "The Book of the Forest",
+      "insureiqStage": "Classification Engine (Dandakaranya)",
+      "route": "/classification",
+      "themeColor": "#10B981",
+      "heroImage": "/assets/backgrounds/03_dandakaranya_classification.png",
+      "heroWebp": "/assets/backgrounds/03_dandakaranya_classification.webp",
+      "summary": "Years in Dandakaranya and Panchavati, Shurpanakha's confrontation, Maricha's golden deer illusion, Ravana's abduction of Sita, and Jatayu's heroic sacrifice.",
+      "keyMilestones": [
+        "Hermitage life at Panchavati by the Godavari",
+        "Golden deer (Maricha) illusion",
+        "Abduction of Sita by Ravana",
+        "Jatayu's sacrifice & Shabari's devotion"
+      ]
+    },
+    {
+      "id": 4,
+      "slug": "kishkindha-kanda",
+      "name": "Kishkindha Kanda",
+      "englishTitle": "The Book of the Monkey Kingdom",
+      "insureiqStage": "AI Agent Orchestration & Search",
+      "route": "/command-centre",
+      "themeColor": "#3B82F6",
+      "heroImage": "/assets/locations/loc_10_kishkindha_pampa.png",
+      "heroWebp": "/assets/locations/loc_10_kishkindha_pampa.webp",
+      "summary": "Rama allies with Hanuman and Sugriva, defeats Vali, and dispatches four Vanara search parties; Sampati locates Sita in Lanka and Jambavan awakens Hanuman's power.",
+      "keyMilestones": [
+        "Meeting Hanuman & Alliance with Sugriva",
+        "Duel and fall of Vali",
+        "Mobilization of four cardinal search parties",
+        "Sampati's sighting & Awakening of Hanuman"
+      ]
+    },
+    {
+      "id": 5,
+      "slug": "sundara-kanda",
+      "name": "Sundara Kanda",
+      "englishTitle": "The Book of Beauty",
+      "insureiqStage": "Data Extraction (Hanuman's Mission)",
+      "route": "/extraction",
+      "themeColor": "#F97316",
+      "heroImage": "/assets/backgrounds/kanda_05_sundara_leap.png",
+      "heroWebp": "/assets/backgrounds/kanda_05_sundara_leap.webp",
+      "summary": "Hanuman leaps across the ocean to Lanka, locates Sita in Ashoka Vatika, delivers Rama's ring, receives her Chudamani, and sets Lanka ablaze before returning.",
+      "keyMilestones": [
+        "100-yojana leap from Mahendragiri",
+        "Discovery of Sita in Ashoka Vatika",
+        "Exchange of signet ring & Chudamani",
+        "Lanka Dahan (Burning of Lanka)"
+      ]
+    },
+    {
+      "id": 6,
+      "slug": "yuddha-kanda",
+      "name": "Yuddha Kanda",
+      "englishTitle": "The Book of War",
+      "insureiqStage": "Processing Pipeline & Exception Resolution",
+      "route": "/exceptions",
+      "themeColor": "#EF4444",
+      "heroImage": "/assets/backgrounds/kanda_06_ram_setu.png",
+      "heroWebp": "/assets/backgrounds/kanda_06_ram_setu.webp",
+      "summary": "Vibhishana joins Rama; Nala and Nila build Ram Setu; epic siege of Lanka, Sanjeevani rescue, defeat of Kumbhakarna, Indrajit, and Ravana; triumphant return to Ayodhya.",
+      "keyMilestones": [
+        "Vibhishana's refuge & Construction of Ram Setu",
+        "Hanuman brings Dronagiri (Sanjeevani) to save Lakshmana",
+        "Slaying of Ravana with the Brahmastra",
+        "Agni Pariksha & Deepavali Return to Ayodhya"
+      ]
+    },
+    {
+      "id": 7,
+      "slug": "uttara-kanda",
+      "name": "Uttara Kanda",
+      "englishTitle": "The Final Book",
+      "insureiqStage": "Completion, Audit & Governance Legacy",
+      "route": "/reports",
+      "themeColor": "#A855F7",
+      "heroImage": "/assets/backgrounds/kanda_07_return_ayodhya.png",
+      "heroWebp": "/assets/backgrounds/kanda_07_return_ayodhya.webp",
+      "summary": "Rama Rajya, Sita's shelter at Valmiki's ashram, birth and epic recitation of twins Lava and Kusha, Sita's return to Bhumi Devi, and Rama's final departure into the Sarayu.",
+      "keyMilestones": [
+        "Inauguration of Rama Rajya",
+        "Birth of Lava and Kusha at Valmiki Ashram",
+        "Recitation of the Ramayana at the Ashvamedha Yajna",
+        "Sita's return to Earth & Rama's ascent via Sarayu"
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "id": "rama",
+      "name": "Lord Rama",
+      "title": "The Protector",
+      "insureiqRole": "Master Orchestrator Agent",
+      "avatar": "/assets/characters/avatar_rama.png",
+      "avatarWebp": "/assets/characters/avatar_rama.webp",
+      "alignment": "Dharma",
+      "arc": "Obedient prince -> composed exile -> grieving seeker -> coalition strategist -> victorious king -> ruler balancing personal love with Rajadharma."
+    },
+    {
+      "id": "sita",
+      "name": "Goddess Sita",
+      "title": "The Strength",
+      "insureiqRole": "Compliance & Integrity Guard",
+      "avatar": "/assets/characters/avatar_sita.png",
+      "avatarWebp": "/assets/characters/avatar_sita.webp",
+      "alignment": "Dharma",
+      "arc": "Cherished Mithila princess -> voluntary exile -> unshakable captive dismantling Ravana's pride -> dignified sovereign returning to Mother Earth on her own terms."
+    },
+    {
+      "id": "hanuman",
+      "name": "Lord Hanuman",
+      "title": "The Devotee",
+      "insureiqRole": "AI Assistant & Data Extractor",
+      "avatar": "/assets/characters/06_hanuman_assistant_avatar.png",
+      "avatarWebp": "/assets/characters/06_hanuman_assistant_avatar.webp",
+      "alignment": "Dharma",
+      "arc": "Humble minister unaware of his power -> awakened upon meeting Rama -> unstoppable force of intellect, courage, and selfless Bhakti."
+    },
+    {
+      "id": "lakshmana",
+      "name": "Lakshmana",
+      "title": "The Loyal",
+      "insureiqRole": "Strict Validation Agent",
+      "avatar": "/assets/characters/avatar_lakshmana.png",
+      "avatarWebp": "/assets/characters/avatar_lakshmana.webp",
+      "alignment": "Dharma",
+      "arc": "Fierce protective brother -> renounces comfort and sleep for 14 years -> channels passion into disciplined mastery, slaying Indrajit."
+    },
+    {
+      "id": "bharata",
+      "name": "Bharata",
+      "title": "The Regent",
+      "insureiqRole": "Governance & Audit Trustee",
+      "avatar": "/assets/characters/avatar_bharata.png",
+      "avatarWebp": "/assets/characters/avatar_bharata.webp",
+      "alignment": "Dharma",
+      "arc": "Rejects an illegitimate throne -> begs Rama to return -> governs Ayodhya for 14 years as an ascetic trustee for Rama's padukas."
+    },
+    {
+      "id": "ravana",
+      "name": "Ravana",
+      "title": "The Challenger",
+      "insureiqRole": "Anomaly & Exception Stress-Tester",
+      "avatar": "/assets/characters/avatar_ravana.png",
+      "avatarWebp": "/assets/characters/avatar_ravana.webp",
+      "alignment": "Adharma",
+      "arc": "Brilliant scholar and Shiva devotee -> blinded by unchecked ego and hubris -> ignores all wise counsel -> loses his golden kingdom and lineage."
+    },
+    {
+      "id": "jatayu",
+      "name": "Jatayu",
+      "title": "The Quality Guard",
+      "insureiqRole": "Real-Time Quality & Fraud Sentinel",
+      "avatar": "/assets/characters/avatar_jatayu.png",
+      "avatarWebp": "/assets/characters/avatar_jatayu.webp",
+      "alignment": "Dharma",
+      "arc": "Aged vulture-king who redeems his youth by fighting Ravana midair to defend Sita, sacrificing his life to pass vital intelligence to Rama."
+    },
+    {
+      "id": "vibhishana",
+      "name": "Vibhishana",
+      "title": "The Conscience",
+      "insureiqRole": "Risk Intelligence Advisor",
+      "avatar": "/assets/characters/avatar_vibhishana.png",
+      "avatarWebp": "/assets/characters/avatar_vibhishana.webp",
+      "alignment": "Dharma",
+      "arc": "Chooses universal dharma over blood loyalty -> exiled by Ravana -> provides decisive intelligence to Rama -> crowned righteous king of Lanka."
+    },
+    {
+      "id": "sugriva",
+      "name": "Sugriva",
+      "title": "The Ally",
+      "insureiqRole": "Distributed Search Coordinator",
+      "avatar": "/assets/characters/avatar_sugriva.png",
+      "avatarWebp": "/assets/characters/avatar_sugriva.webp",
+      "alignment": "Dharma",
+      "arc": "Exiled Vanara prince paralyzed by fear of Vali -> regains kingdom with Rama's help -> matures into a decisive war commander."
+    },
+    {
+      "id": "jambavan",
+      "name": "Jambavan",
+      "title": "The Knowledge Keeper",
+      "insureiqRole": "Knowledge Assist & RAG Engine",
+      "avatar": "/assets/characters/avatar_jambavan.png",
+      "avatarWebp": "/assets/characters/avatar_jambavan.webp",
+      "alignment": "Dharma",
+      "arc": "Ancient wise bear-king who preserves institutional memory and awakens Hanuman to his forgotten divine potential."
+    }
+  ],
+  "places": [
+    {
+      "order": 1,
+      "name": "Ayodhya",
+      "kanda": "Bala / Ayodhya / Yuddha / Uttara",
+      "modernLocation": "Ayodhya, Uttar Pradesh",
+      "lat": 26.7922,
+      "lng": 82.1998,
+      "image": "/assets/backgrounds/02_ayodhya_dashboard.png",
+      "webp": "/assets/backgrounds/02_ayodhya_dashboard.webp",
+      "significance": "Capital of Kosala; Rama's birthplace, exile decree, Deepavali return, and Rama Rajya."
+    },
+    {
+      "order": 2,
+      "name": "Siddhashrama",
+      "kanda": "Bala",
+      "modernLocation": "Buxar, Bihar",
+      "lat": 25.5647,
+      "lng": 83.9777,
+      "image": "/assets/locations/loc_02_siddhashrama.png",
+      "webp": "/assets/locations/loc_02_siddhashrama.webp",
+      "significance": "Sage Vishwamitra's hermitage where Rama defeated Tataka and Subahu."
+    },
+    {
+      "order": 3,
+      "name": "Mithila (Janakpur)",
+      "kanda": "Bala",
+      "modernLocation": "Janakpur, Nepal",
+      "lat": 26.7271,
+      "lng": 85.9407,
+      "image": "/assets/backgrounds/kanda_01_mithila_bow.png",
+      "webp": "/assets/backgrounds/kanda_01_mithila_bow.webp",
+      "significance": "King Janaka's kingdom; breaking of Pinaka and wedding of Rama and Sita."
+    },
+    {
+      "order": 4,
+      "name": "Shringaverapura",
+      "kanda": "Ayodhya",
+      "modernLocation": "Prayagraj district, UP",
+      "lat": 25.5861,
+      "lng": 81.635,
+      "image": "/assets/locations/loc_04_shringaverapura.png",
+      "webp": "/assets/locations/loc_04_shringaverapura.webp",
+      "significance": "Guha's Nishada kingdom where the exiles crossed the Ganga."
+    },
+    {
+      "order": 5,
+      "name": "Prayaga",
+      "kanda": "Ayodhya",
+      "modernLocation": "Prayagraj, Uttar Pradesh",
+      "lat": 25.4358,
+      "lng": 81.8463,
+      "image": "/assets/locations/loc_05_prayaga.png",
+      "webp": "/assets/locations/loc_05_prayaga.webp",
+      "significance": "Bharadwaja Ashram at the Triveni Sangam."
+    },
+    {
+      "order": 6,
+      "name": "Chitrakoot",
+      "kanda": "Ayodhya",
+      "modernLocation": "Chitrakoot, UP / MP",
+      "lat": 25.1788,
+      "lng": 80.8655,
+      "image": "/assets/locations/loc_06_chitrakoot.png",
+      "webp": "/assets/locations/loc_06_chitrakoot.webp",
+      "significance": "First forest home; emotional reunion with Bharata and Paduka handover."
+    },
+    {
+      "order": 7,
+      "name": "Dandakaranya",
+      "kanda": "Aranya",
+      "modernLocation": "Central India (CG / MH / OD / TS)",
+      "lat": 19.3,
+      "lng": 81.8,
+      "image": "/assets/backgrounds/03_dandakaranya_classification.png",
+      "webp": "/assets/backgrounds/03_dandakaranya_classification.webp",
+      "significance": "Vast wilderness where Rama protected sages for over a decade."
+    },
+    {
+      "order": 8,
+      "name": "Panchavati",
+      "kanda": "Aranya",
+      "modernLocation": "Nashik, Maharashtra",
+      "lat": 20.0063,
+      "lng": 73.7905,
+      "image": "/assets/locations/loc_08_panchavati.png",
+      "webp": "/assets/locations/loc_08_panchavati.webp",
+      "significance": "Hermitage by the Godavari; golden deer illusion and Sita's abduction."
+    },
+    {
+      "order": 9,
+      "name": "Lepakshi / Jatayu's Fall",
+      "kanda": "Aranya",
+      "modernLocation": "Anantapur, AP / Chadayamangalam, KL",
+      "lat": 13.804,
+      "lng": 77.6094,
+      "image": "/assets/locations/loc_09_lepakshi_jatayu.png",
+      "webp": "/assets/locations/loc_09_lepakshi_jatayu.webp",
+      "significance": "Site of Jatayu's brave midair battle against Ravana."
+    },
+    {
+      "order": 10,
+      "name": "Kishkindha & Pampa Sarovar",
+      "kanda": "Kishkindha",
+      "modernLocation": "Hampi / Koppal, Karnataka",
+      "lat": 15.335,
+      "lng": 76.46,
+      "image": "/assets/locations/loc_10_kishkindha_pampa.png",
+      "webp": "/assets/locations/loc_10_kishkindha_pampa.webp",
+      "significance": "Vanara kingdom; meeting of Rama, Hanuman, and Sugriva."
+    },
+    {
+      "order": 11,
+      "name": "Mahendragiri",
+      "kanda": "Kishkindha / Sundara",
+      "modernLocation": "Southern coast / Eastern Ghats",
+      "lat": 8.396,
+      "lng": 77.523,
+      "image": "/assets/locations/loc_11_mahendragiri.png",
+      "webp": "/assets/locations/loc_11_mahendragiri.webp",
+      "significance": "Launch point of Hanuman's legendary leap to Lanka."
+    },
+    {
+      "order": 12,
+      "name": "Rameshwaram & Dhanushkodi",
+      "kanda": "Yuddha",
+      "modernLocation": "Rameswaram, Tamil Nadu",
+      "lat": 9.2876,
+      "lng": 79.3129,
+      "image": "/assets/locations/loc_12_rameshwaram_dhanushkodi.png",
+      "webp": "/assets/locations/loc_12_rameshwaram_dhanushkodi.webp",
+      "significance": "Shiva worship by Rama and starting point of Ram Setu."
+    },
+    {
+      "order": 13,
+      "name": "Lanka & Ashoka Vatika",
+      "kanda": "Sundara / Yuddha",
+      "modernLocation": "Sri Lanka (Hakgala / Nuwara Eliya)",
+      "lat": 6.9271,
+      "lng": 80.8214,
+      "image": "/assets/locations/loc_13_ashoka_vatika.png",
+      "webp": "/assets/locations/loc_13_ashoka_vatika.webp",
+      "significance": "Ravana's golden fortress, Sita's captivity, and the Great War."
+    },
+    {
+      "order": 14,
+      "name": "Nandigram",
+      "kanda": "Ayodhya / Yuddha",
+      "modernLocation": "Near Ayodhya, UP",
+      "lat": 26.647,
+      "lng": 82.138,
+      "image": "/assets/locations/loc_14_nandigram.png",
+      "webp": "/assets/locations/loc_14_nandigram.webp",
+      "significance": "Village where Bharata ruled as ascetic regent for 14 years."
+    },
+    {
+      "order": 15,
+      "name": "Valmiki Ashram",
+      "kanda": "Uttara",
+      "modernLocation": "Bithoor, Uttar Pradesh",
+      "lat": 26.6126,
+      "lng": 80.2719,
+      "image": "/assets/locations/loc_15_valmiki_ashram.png",
+      "webp": "/assets/locations/loc_15_valmiki_ashram.webp",
+      "significance": "Hermitage where Sita raised Lava and Kusha and Valmiki composed the epic."
+    }
+  ]
+}

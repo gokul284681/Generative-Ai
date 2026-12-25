@@ -1,0 +1,146 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1320 560" width="1320" height="560" font-family="DM Sans, Segoe UI, Arial, sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#555ED6" />
+    </marker>
+    <marker id="arrow-warn" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#C78B20" />
+    </marker>
+    <marker id="arrow-err" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#CF4545" />
+    </marker>
+    <marker id="arrow-ok" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#16865B" />
+    </marker>
+  </defs>
+
+  <!-- Canvas Background -->
+  <rect width="1320" height="560" fill="#F6F7FB" rx="16" />
+
+  <!-- Header Band -->
+  <rect x="24" y="20" width="1272" height="72" rx="12" fill="#FFFFFF" stroke="#E2E6EF" />
+  <text x="48" y="50" font-size="20" font-weight="700" fill="#20243A">AegisDocs — End-to-End Commercial Insurance Document Processing Lifecycle</text>
+  <text x="48" y="74" font-size="13" fill="#667085">Swiss-Grid Workflow Architecture · Individual &amp; Batch Ingestion · Explainable AI + Human-in-the-Loop Governance</text>
+
+  <!-- Legend -->
+  <rect x="890" y="38" width="12" height="12" rx="3" fill="#555ED6" />
+  <text x="908" y="49" font-size="12" fill="#20243A">Core Flow</text>
+  <rect x="985" y="38" width="12" height="12" rx="3" fill="#C78B20" />
+  <text x="1003" y="49" font-size="12" fill="#20243A">Human / QC Gate</text>
+  <rect x="1120" y="38" width="12" height="12" rx="3" fill="#CF4545" />
+  <text x="1138" y="49" font-size="12" fill="#20243A">Exception Loop</text>
+  <rect x="1235" y="38" width="12" height="12" rx="3" fill="#16865B" />
+  <text x="1253" y="49" font-size="12" fill="#20243A">Verified</text>
+
+  <!-- Row 1: Intake -> Validation -> Classification -> Extraction -->
+  <!-- Node 1 -->
+  <rect x="36" y="130" width="210" height="96" rx="10" fill="#FFFFFF" stroke="#555ED6" stroke-width="2" />
+  <rect x="36" y="130" width="210" height="26" rx="10" fill="#EEF0FC" />
+  <text x="50" y="148" font-size="11" font-weight="700" fill="#555ED6">01 · SUBMISSION &amp; UPLOAD</text>
+  <text x="50" y="176" font-size="14" font-weight="700" fill="#20243A">Individual or Batch ZIP</text>
+  <text x="50" y="196" font-size="12" fill="#667085">Portal, Broker SFTP, Email, API</text>
+  <text x="50" y="214" font-size="11" fill="#667085">Autosave + FEIN Duplicate Check</text>
+
+  <line x1="246" y1="178" x2="292" y2="178" stroke="#555ED6" stroke-width="2" marker-end="url(#arrow)" />
+
+  <!-- Node 2 -->
+  <rect x="296" y="130" width="210" height="96" rx="10" fill="#FFFFFF" stroke="#3678C8" stroke-width="2" />
+  <rect x="296" y="130" width="210" height="26" rx="10" fill="#EAF2FC" />
+  <text x="310" y="148" font-size="11" font-weight="700" fill="#3678C8">02 · VALIDATION &amp; DEDUP</text>
+  <text x="310" y="176" font-size="14" font-weight="700" fill="#20243A">Format &amp; SHA-256 Check</text>
+  <text x="310" y="196" font-size="12" fill="#667085">Virus scan, PDF decryption check</text>
+  <text x="310" y="214" font-size="11" fill="#667085">Preserves immutable original file</text>
+
+  <line x1="506" y1="178" x2="552" y2="178" stroke="#555ED6" stroke-width="2" marker-end="url(#arrow)" />
+
+  <!-- Node 3 -->
+  <rect x="556" y="130" width="220" height="96" rx="10" fill="#FFFFFF" stroke="#555ED6" stroke-width="2" />
+  <rect x="556" y="130" width="220" height="26" rx="10" fill="#EEF0FC" />
+  <text x="570" y="148" font-size="11" font-weight="700" fill="#555ED6">03 · AI CLASSIFICATION &amp; OCR</text>
+  <text x="570" y="176" font-size="14" font-weight="700" fill="#20243A">Doc Type + Layout Parse</text>
+  <text x="570" y="196" font-size="12" fill="#667085">ACORD 125/140, SOV, Loss Runs</text>
+  <text x="570" y="214" font-size="11" fill="#667085">Outputs bounding-box tokens</text>
+
+  <line x1="776" y1="178" x2="822" y2="178" stroke="#555ED6" stroke-width="2" marker-end="url(#arrow)" />
+
+  <!-- Node 4 -->
+  <rect x="826" y="130" width="220" height="96" rx="10" fill="#FFFFFF" stroke="#555ED6" stroke-width="2" />
+  <rect x="826" y="130" width="220" height="26" rx="10" fill="#EEF0FC" />
+  <text x="840" y="148" font-size="11" font-weight="700" fill="#555ED6">04 · EXTRACTION &amp; RULES</text>
+  <text x="840" y="176" font-size="14" font-weight="700" fill="#20243A">Schema &amp; Cross-Doc Check</text>
+  <text x="840" y="196" font-size="12" fill="#667085">Confidence score + evidence cite</text>
+  <text x="840" y="214" font-size="11" fill="#667085">Detects variances &amp; missing docs</text>
+
+  <line x1="1046" y1="178" x2="1084" y2="178" stroke="#C78B20" stroke-width="2" marker-end="url(#arrow-warn)" />
+
+  <!-- Node 5 -->
+  <rect x="1088" y="130" width="196" height="96" rx="10" fill="#FFFFFF" stroke="#C78B20" stroke-width="2" />
+  <rect x="1088" y="130" width="196" height="26" rx="10" fill="#FDF5E6" />
+  <text x="1102" y="148" font-size="11" font-weight="700" fill="#C78B20">05 · PROCESSOR REVIEW</text>
+  <text x="1102" y="176" font-size="14" font-weight="700" fill="#20243A">3-Panel Evidence Check</text>
+  <text x="1102" y="196" font-size="12" fill="#667085">Accept, Edit, Flag (J/K/A/E)</text>
+  <text x="1102" y="214" font-size="11" fill="#667085">Original AI output preserved</text>
+
+  <!-- Vertical connector from Processor Review to Row 2 -->
+  <path d="M 1186 226 L 1186 270 L 1186 300" fill="none" stroke="#C78B20" stroke-width="2" marker-end="url(#arrow-warn)" />
+
+  <!-- Exception Branch Box (Middle Left) -->
+  <rect x="296" y="264" width="480" height="72" rx="10" fill="#FCECEC" stroke="#CF4545" stroke-width="1.5" stroke-dasharray="5,4" />
+  <text x="314" y="290" font-size="12" font-weight="700" fill="#CF4545">EXCEPTION &amp; MISSING INFORMATION LOOP (Workflows C &amp; D)</text>
+  <text x="314" y="310" font-size="12" fill="#20243A">Encrypted PDF · Low Confidence (&lt;75%) · Revenue Variance -&gt; Customer-Visible Secure Request or Human Override</text>
+  <path d="M 401 226 L 401 260" fill="none" stroke="#CF4545" stroke-width="2" marker-end="url(#arrow-err)" />
+  <path d="M 936 226 L 936 296 L 780 296" fill="none" stroke="#CF4545" stroke-width="2" marker-end="url(#arrow-err)" />
+
+  <!-- Row 2: Right-to-Left flow: QC -> Underwriting -> Approval -> Archive -->
+  <!-- Node 6 (Right) -->
+  <rect x="1088" y="304" width="196" height="96" rx="10" fill="#FFFFFF" stroke="#C78B20" stroke-width="2" />
+  <rect x="1088" y="304" width="196" height="26" rx="10" fill="#FDF5E6" />
+  <text x="1102" y="322" font-size="11" font-weight="700" fill="#C78B20">06 · QUALITY CONTROL</text>
+  <text x="1102" y="350" font-size="14" font-weight="700" fill="#20243A">Critical Field Audit</text>
+  <text x="1102" y="370" font-size="12" fill="#667085">4-pt completeness checklist</text>
+  <text x="1102" y="388" font-size="11" fill="#667085">Defect tracking &amp; return</text>
+
+  <line x1="1088" y1="352" x2="1050" y2="352" stroke="#555ED6" stroke-width="2" marker-end="url(#arrow)" />
+
+  <!-- Node 7 -->
+  <rect x="826" y="358" width="220" height="96" rx="10" fill="#FFFFFF" stroke="#555ED6" stroke-width="2" />
+  <rect x="826" y="358" width="220" height="26" rx="10" fill="#EEF0FC" />
+  <text x="840" y="376" font-size="11" font-weight="700" fill="#555ED6">07 · UNDERWRITING</text>
+  <text x="840" y="404" font-size="14" font-weight="700" fill="#20243A">Risk &amp; Exposure Review</text>
+  <text x="840" y="424" font-size="12" fill="#667085">Facts vs Derived vs Advisory AI</text>
+  <text x="840" y="442" font-size="11" fill="#667085">Subjectivities &amp; referrals</text>
+
+  <line x1="826" y1="406" x2="780" y2="406" stroke="#555ED6" stroke-width="2" marker-end="url(#arrow)" />
+
+  <!-- Node 8 -->
+  <rect x="556" y="358" width="220" height="96" rx="10" fill="#FFFFFF" stroke="#C78B20" stroke-width="2" />
+  <rect x="556" y="358" width="220" height="26" rx="10" fill="#FDF5E6" />
+  <text x="570" y="376" font-size="11" font-weight="700" fill="#C78B20">08 · APPROVAL CENTRE</text>
+  <text x="570" y="404" font-size="14" font-weight="700" fill="#20243A">Authority &amp; Segregation</text>
+  <text x="570" y="424" font-size="12" fill="#667085">Tier limits ($10M / $25M+)</text>
+  <text x="570" y="442" font-size="11" fill="#667085">Explicit confirmation modal</text>
+
+  <line x1="556" y1="406" x2="510" y2="406" stroke="#16865B" stroke-width="2" marker-end="url(#arrow-ok)" />
+
+  <!-- Node 9 -->
+  <rect x="296" y="358" width="210" height="96" rx="10" fill="#FFFFFF" stroke="#16865B" stroke-width="2" />
+  <rect x="296" y="358" width="210" height="26" rx="10" fill="#E9F7F1" />
+  <text x="310" y="376" font-size="11" font-weight="700" fill="#16865B">09 · DECISION &amp; ARCHIVE</text>
+  <text x="310" y="404" font-size="14" font-weight="700" fill="#20243A">Bind, Notify &amp; WORM Audit</text>
+  <text x="310" y="424" font-size="12" fill="#667085">7–10 yr retention + Legal Hold</text>
+  <text x="310" y="442" font-size="11" fill="#667085">Full correlation ID traceability</text>
+
+  <line x1="296" y1="406" x2="250" y2="406" stroke="#16865B" stroke-width="2" marker-end="url(#arrow-ok)" />
+
+  <!-- Node 10: Customer / Broker Portal Visibility -->
+  <rect x="36" y="358" width="210" height="96" rx="10" fill="#FFFFFF" stroke="#3678C8" stroke-width="2" />
+  <rect x="36" y="358" width="210" height="26" rx="10" fill="#EAF2FC" />
+  <text x="50" y="376" font-size="11" font-weight="700" fill="#3678C8">10 · BROKER / CUSTOMER</text>
+  <text x="50" y="404" font-size="14" font-weight="700" fill="#20243A">Live Tracking &amp; Docs</text>
+  <text x="50" y="424" font-size="12" fill="#667085">Internal notes strictly hidden</text>
+  <text x="50" y="442" font-size="11" fill="#667085">Download approved policy docs</text>
+
+  <!-- Footer Governance Strip -->
+  <rect x="36" y="486" width="1248" height="48" rx="8" fill="#20243A" />
+  <text x="56" y="515" font-size="12.5" font-weight="600" fill="#EDF0FA">CONTINUOUS GOVERNANCE LAYER:   RBAC &amp; Field Masking   |   RAG Copilot with Clickable Page Evidence   |   Append-Only Audit Trail   |   Configurable SLA &amp; Workflow Versioning</text>
+</svg>

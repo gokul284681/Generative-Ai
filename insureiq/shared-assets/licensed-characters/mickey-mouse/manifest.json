@@ -1,0 +1,8 @@
+{
+  "franchise": "Mickey Mouse and Friends",
+  "slug": "mickey-mouse",
+  "total_registered_characters": 5,
+  "licensing_status": "requires_authorized_asset",
+  "expected_asset_structure": "<character_id>/{idle.riv, animation.lottie.json, portrait.png, model.glb}",
+  "note": "Place commercially licensed Rive, Lottie, 2D illustration, or glTF 3D files here and update licensing_registry.json."
+}

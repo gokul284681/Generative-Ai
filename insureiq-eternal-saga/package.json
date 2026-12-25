@@ -1,0 +1,13 @@
+{
+  "name": "insureiq-eternal-saga",
+  "version": "1.0.0",
+  "private": true,
+  "description": "INSUREIQ - The Eternal Saga: Unified Cinematic AI Commercial Insurance Platform",
+  "scripts": {
+    "dev:frontend": "cd frontend && npm run dev",
+    "dev:backend": "uvicorn app.main:app --app-dir backend --reload --port 8000",
+    "build:frontend": "cd frontend && npm run build",
+    "test:backend": "pytest backend/tests -v",
+    "typecheck": "cd frontend && npm run typecheck"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "kpis": {
+    "total_tokens": 2127,
+    "prompt_tokens": 1737,
+    "completion_tokens": 390,
+    "total_cost_usd": "0.000000",
+    "avg_latency_ms": 17.66
+  },
+  "time_series_daily": [
+    { "date": "2026-10-18", "tokens": 420, "cost": 0.0, "requests": 1 },
+    { "date": "2026-10-19", "tokens": 680, "cost": 0.0, "requests": 2 },
+    { "date": "2026-10-20", "tokens": 1027, "cost": 0.0, "requests": 2 }
+  ],
+  "agent_breakdown": [
+    { "agent": "Carrier Intelligence RAG", "tokens": 537, "percentage": 25.2, "cost": "$0.0000" },
+    { "agent": "Loss Run Fact Summary", "tokens": 570, "percentage": 26.8, "cost": "$0.0000" },
+    { "agent": "Placement Studio Explainer", "tokens": 665, "percentage": 31.3, "cost": "$0.0000" },
+    { "agent": "Evaluation Benchmark Runner", "tokens": 355, "percentage": 16.7, "cost": "$0.0000" }
+  ],
+  "rate_cards": [
+    { "model_id": "llama3.2:1b", "provider": "Ollama (Local)", "input_rate": 0.0, "output_rate": 0.0, "status": "Active / Local" },
+    { "model_id": "qwen2.5:1.5b", "provider": "Ollama (Local)", "input_rate": 0.0, "output_rate": 0.0, "status": "Active / Local" },
+    { "model_id": "insureiq-deterministic-demo-v1", "provider": "In-Process", "input_rate": 0.0, "output_rate": 0.0, "status": "Active / Free" }
+  ]
+}

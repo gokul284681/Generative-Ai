@@ -1,0 +1,33 @@
+{
+  "brand": {
+    "name": "INSUREIQ",
+    "tagline": "Ancient Wisdom. Modern Insurance.",
+    "subtagline": "The Kingdom of Intelligence \u2014 AI-Powered Document Processing"
+  },
+  "colors": {
+    "bgPrimary": "#060B19",
+    "bgSecondary": "#0B142B",
+    "glassSurface": "rgba(13, 25, 56, 0.55)",
+    "glassBorder": "rgba(0, 212, 255, 0.28)",
+    "accentCyan": "#00D4FF",
+    "accentBlue": "#2563EB",
+    "accentGold": "#F5B731",
+    "accentGoldGlow": "rgba(245, 183, 49, 0.45)",
+    "alertEmber": "#FF5722",
+    "statusSuccess": "#10B981",
+    "statusWarning": "#F59E0B",
+    "statusError": "#EF4444",
+    "textPrimary": "#F8FAFC",
+    "textSecondary": "#94A3B8"
+  },
+  "typography": {
+    "display": "'Cinzel', 'Playfair Display', Georgia, serif",
+    "ui": "'Plus Jakarta Sans', 'Inter', system-ui, sans-serif",
+    "mono": "'JetBrains Mono', monospace"
+  },
+  "effects": {
+    "glassBackdrop": "blur(16px) saturate(160%)",
+    "cyanGlow": "0 0 24px rgba(0, 212, 255, 0.35)",
+    "goldGlow": "0 0 24px rgba(245, 183, 49, 0.35)"
+  }
+}
